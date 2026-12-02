@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import re
 from dataclasses import asdict, dataclass
 from datetime import datetime
@@ -54,6 +55,15 @@ def formatar_timestamp(segundos: int | float) -> str:
     minutos = (total % 3600) // 60
     segs = total % 60
     return f"[{horas:02d}:{minutos:02d}:{segs:02d}]"
+
+
+def _aplicar_opcoes_ssl_ytdlp(ydl_opts: dict[str, Any]) -> dict[str, Any]:
+    """Configura yt-dlp para respeitar SSL_CERT_FILE do ambiente quando presente."""
+    if os.environ.get("SSL_CERT_FILE"):
+        compat_opts = set(ydl_opts.get("compat_opts") or ())
+        compat_opts.add("no-certifi")
+        ydl_opts["compat_opts"] = compat_opts
+    return ydl_opts
 
 
 def _extrair_data_do_titulo_ou_meta(title: str, upload_date_raw: str | None) -> str:
@@ -129,12 +139,12 @@ class YouTubeClient:
 
         logger.info("Consultando transmissões do canal: %s", url_canal)
 
-        ydl_opts = {
+        ydl_opts = _aplicar_opcoes_ssl_ytdlp({
             "quiet": True,
             "no_warnings": True,
             "extract_flat": True,
             "playlist_items": f"1:{max(max_resultados * 10, 80)}",
-        }
+        })
 
         with yt_dlp.YoutubeDL(ydl_opts) as ydl:
             info = ydl.extract_info(url_canal, download=False)
@@ -217,11 +227,11 @@ class YouTubeClient:
         """Obtém metadados de um vídeo específico do YouTube."""
         import yt_dlp
 
-        ydl_opts = {
+        ydl_opts = _aplicar_opcoes_ssl_ytdlp({
             "quiet": True,
             "no_warnings": True,
             "skip_download": True,
-        }
+        })
 
         try:
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:

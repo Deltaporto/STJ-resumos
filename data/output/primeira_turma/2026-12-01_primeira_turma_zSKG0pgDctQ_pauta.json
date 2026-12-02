@@ -1,0 +1,1373 @@
+{
+  "seq_sessao": 2050236447,
+  "orgao_slug": "primeira_turma",
+  "cod_orgao_stj": "T1",
+  "nome_orgao": "Primeira Turma",
+  "data_iso": "2026-12-01",
+  "data_br": "01/12/2026",
+  "tipo_sessao": "Ordinária",
+  "hora_inicio": "",
+  "url_pauta_pdf": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411344242/pdf",
+  "seq_doc_pauta": 411344242,
+  "tem_pdf_original": true,
+  "url_ata_pdf": "",
+  "documentos": [
+    {
+      "seq_documento": 411344242,
+      "cod_tipo": 40,
+      "tipo": "PAUTA DE JULGAMENTOS",
+      "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411344242/pdf"
+    },
+    {
+      "seq_documento": null,
+      "cod_tipo": 0,
+      "tipo": "SUST. ORAL",
+      "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/2050236447/sustentacoes-orais"
+    }
+  ],
+  "total_itens": 34,
+  "total_sustentacoes": 9,
+  "itens": [
+    {
+      "item": 1,
+      "num_registro": "202404732513",
+      "registro_formatado": "2024/0473251-3",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "2188967",
+      "numero_formatado": "2188967",
+      "uf": "RJ",
+      "processo": "AgInt no REsp 2.188.967/RJ",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2188967 - RJ (2024/0473251-3)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Responsabilidade Civil do Servidor Público / Indenização ao Erário",
+      "resultado_oficial": "PEDIDO DE VISTA",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "TARCISIO JORGE CALDAS PEREIRA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "CASA DA MOEDA DO BRASIL - CMB"
+        }
+      ],
+      "advogados": [
+        "TADEU RABELO PEREIRA - DF009747",
+        "LUCIANA PEREIRA DIOGO - RJ122433"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "TADEU RABELO PEREIRA",
+          "partes": "BENEDITO GOULART DE SOUZA"
+        }
+      ]
+    },
+    {
+      "item": 2,
+      "num_registro": "202002266356",
+      "registro_formatado": "2020/0226635-6",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "1919169",
+      "numero_formatado": "1919169",
+      "uf": "PR",
+      "processo": "AgInt no REsp 1.919.169/PR",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 1919169 - PR (2020/0226635-6)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Desapropriação Indireta",
+      "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "UNIÃO"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "FLORIANO GALEB"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "GLENI GALEB"
+        }
+      ],
+      "advogados": [
+        "ROBSON JOSÉ EVANGELISTA - PR013142"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "THIAGO CANTARIN MORETTI PACHECO",
+          "partes": "AXIOM CORPORATION; LAUDIAS MARTINS DOS SANTOS"
+        }
+      ]
+    },
+    {
+      "item": 3,
+      "num_registro": "202503547430",
+      "registro_formatado": "2025/0354743-0",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "2234854",
+      "numero_formatado": "2234854",
+      "uf": "PA",
+      "processo": "AgInt no REsp 2.234.854/PA",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2234854 - PA (2025/0354743-0)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Paulo Sérgio Domingues",
+      "vistor": "",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Desapropriação Indireta",
+      "resultado_oficial": "PEDIDO DE VISTA",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "EGLAIR BERALDINI"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "DORALICE GLORIA ABRANTES BERALDINI"
+        }
+      ],
+      "advogados": [
+        "EDMAR TEIXEIRA DE PAULA - GO002482"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "LUÍSA BOAVENTURA TEIXEIRA BRZEZINSKI CUNHA",
+          "partes": "MINISTÉRIO PÚBLICO DO ESTADO DE SANTA CATARINA; MARCO ANTONIO BRAGA VALLADAO"
+        },
+        {
+          "advogado": "ANDRE LOPES DE SOUSA",
+          "partes": "MAÚRICIO OLSEN"
+        }
+      ]
+    },
+    {
+      "item": 4,
+      "num_registro": "202504877501",
+      "registro_formatado": "2025/0487750-1",
+      "sg_classe": "RMS",
+      "classe_completa": "AgInt no RMS",
+      "num_proc_classe": "78081",
+      "numero_formatado": "78081",
+      "uf": "RS",
+      "processo": "AgInt no RMS 78.081/RS",
+      "cabecalho_pdf": "AgInt no RECURSO EM MANDADO DE SEGURANÇA Nº 78081 - RS (2025/0487750-1)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Concurso para serventia extrajudicial",
+      "resultado_oficial": "CONHECEU PARCIALMENTE DO RECURSO, MAS LHE NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "CINTIA POMMERENING"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "ESTADO DO RIO GRANDE DO SUL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "JEVERSON LUIS BOTTEGA"
+        }
+      ],
+      "advogados": [
+        "MAURO FONSECA DE MACEDO - PR019777",
+        "RAFAEL DA CÁS MAFFINI - RS044404"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "JAIRO LEMOS NETO JUNIOR",
+          "partes": "CINTIA POMMERENING"
+        }
+      ]
+    },
+    {
+      "item": 5,
+      "num_registro": "202400180574",
+      "registro_formatado": "2024/0018057-4",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2119696",
+      "numero_formatado": "2119696",
+      "uf": "RJ",
+      "processo": "REsp 2.119.696/RJ",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2119696 - RJ (2024/0018057-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Multas e demais Sanções",
+      "resultado_oficial": "PEDIDO DE VISTA",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "BANCO SANTANDER (BRASIL) S.A."
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "AGENCIA NACIONAL DE TELECOMUNICACOES"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "OI S.A. - EM RECUPERACAO JUDICIAL - SUCESSORA DE"
+        }
+      ],
+      "advogados": [
+        "MARIA ZULEIKA DE OLIVEIRA ROCHA - DF010407",
+        "LUIZ AUGUSTO MOOJEN DA SILVEIRA - RS047694"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "HELENO TAVEIRA TORRES",
+          "partes": "BANCO SANTANDER (BRASIL) S.A."
+        }
+      ]
+    },
+    {
+      "item": 6,
+      "num_registro": "202602603784",
+      "registro_formatado": "2026/0260378-4",
+      "sg_classe": "AREsp",
+      "classe_completa": "AREsp",
+      "num_proc_classe": "3307052",
+      "numero_formatado": "3307052",
+      "uf": "GO",
+      "processo": "AREsp 3.307.052/GO",
+      "cabecalho_pdf": "AGRAVO EM RECURSO ESPECIAL Nº 3307052 - GO (2026/0260378-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Gurgel de Faria",
+      "vistor": "",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Fundo de Participação dos Municípios",
+      "resultado_oficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "MUNICIPIO DE MINACU"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "ESTADO DE GOIAS"
+        }
+      ],
+      "advogados": [
+        "THIAGO SANTOS AGELUNE - GO027758",
+        "ALEXANDRE FELIX GROSS - GO040240"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "NEMUEL KESSLER GONCALVES DOS SANTOS",
+          "partes": "MUNICIPIO DE MINACU"
+        }
+      ]
+    },
+    {
+      "item": 7,
+      "num_registro": "202201894452",
+      "registro_formatado": "2022/0189445-2",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2009910",
+      "numero_formatado": "2009910",
+      "uf": "DF",
+      "processo": "REsp 2.009.910/DF",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": true,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+      "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": [
+        {
+          "advogado": "ERIC DINIZ CASIMIRO",
+          "partes": "DEFENSORIA PÚBLICA DO ESTADO DE SÃO PAULO"
+        },
+        {
+          "advogado": "CAMILLA GAMBARRA MOREIRA",
+          "partes": "DEPARTAMENTO NACIONAL DE PRODUÇÃO MINERAL - DNPM"
+        }
+      ]
+    },
+    {
+      "item": 8,
+      "num_registro": "202201894452",
+      "registro_formatado": "2022/0189445-2",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2009910",
+      "numero_formatado": "2009910",
+      "uf": "DF",
+      "processo": "REsp 2.009.910/DF",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": true,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+      "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": [
+        {
+          "advogado": "ERIC DINIZ CASIMIRO",
+          "partes": "DEFENSORIA PÚBLICA DO ESTADO DE SÃO PAULO"
+        },
+        {
+          "advogado": "CAMILLA GAMBARRA MOREIRA",
+          "partes": "DEPARTAMENTO NACIONAL DE PRODUÇÃO MINERAL - DNPM"
+        }
+      ]
+    },
+    {
+      "item": 9,
+      "num_registro": "202003119114",
+      "registro_formatado": "2020/0311911-4",
+      "sg_classe": "AREsp",
+      "classe_completa": "AREsp",
+      "num_proc_classe": "1795627",
+      "numero_formatado": "1795627",
+      "uf": "AM",
+      "processo": "AREsp 1.795.627/AM",
+      "cabecalho_pdf": "AGRAVO EM RECURSO ESPECIAL Nº 1795627 - AM (2020/0311911-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Prioritários",
+      "ind_categoria": "PR",
+      "assunto": "Violação dos Princípios Administrativos",
+      "resultado_oficial": "PEDIDO DE VISTA",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "WASHINGTON LUIZ GUEDES COELHO"
+        },
+        {
+          "papel": "Agravante",
+          "nome": "SAMARA FRANCO TRAVESSA GUEDES"
+        },
+        {
+          "papel": "Agravante",
+          "nome": "JERONIMO PARAGUASSU SANCHES DE OLIVEIRA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+        }
+      ],
+      "advogados": [
+        "DIEGO D'AVILLA CAVALCANTE - AM006905",
+        "LETÍCIA VIEIRA MAGALHÃES - RS114263",
+        "ANTONIO FÁBIO BARROS DE MENDONÇA - AM002275",
+        "DEFENSORIA PÚBLICA DA UNIÃO"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 10,
+      "num_registro": "202501072515",
+      "registro_formatado": "2025/0107251-5",
+      "sg_classe": "AgInt nos EDcl no REsp",
+      "classe_completa": "AgInt nos EDcl no REsp",
+      "num_proc_classe": "2205669",
+      "numero_formatado": "2.205.669",
+      "uf": "",
+      "processo": "AgInt nos EDcl no REsp 2.205.669",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Prioritários",
+      "ind_categoria": "PR",
+      "assunto": "Dano Ambiental",
+      "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 11,
+      "num_registro": "202501072515",
+      "registro_formatado": "2025/0107251-5",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2205669",
+      "numero_formatado": "2.205.669",
+      "uf": "",
+      "processo": "REsp 2.205.669",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Prioritários",
+      "ind_categoria": "PR",
+      "assunto": "Dano Ambiental",
+      "resultado_oficial": "QUESTÃO DE ORDEM",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 12,
+      "num_registro": "202401603113",
+      "registro_formatado": "2024/0160311-3",
+      "sg_classe": "EDcl no AgInt nos EDcl no AREsp",
+      "classe_completa": "EDcl no AgInt nos EDcl no AREsp",
+      "num_proc_classe": "2642152",
+      "numero_formatado": "2642152",
+      "uf": "RS",
+      "processo": "EDcl no AgInt nos EDcl no AREsp 2.642.152/RS",
+      "cabecalho_pdf": "EDcl no AgInt nos EDcl no AGRAVO EM RECURSO ESPECIAL Nº 2642152 - RS (2024/0160311-3)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Preferências de Julgamento",
+      "ind_categoria": "PJ",
+      "assunto": "ICMS/ Imposto sobre Circulação de Mercadorias",
+      "resultado_oficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "IRANI PAPEL E EMBALAGEM S.A."
+        },
+        {
+          "papel": "Embargado",
+          "nome": "ESTADO DO RIO GRANDE DO SUL"
+        }
+      ],
+      "advogados": [
+        "CARLOS EDUARDO DOMINGUES AMORIM - RS040881"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 13,
+      "num_registro": "202600667414",
+      "registro_formatado": "2026/0066741-4",
+      "sg_classe": "AREsp",
+      "classe_completa": "AgInt no AREsp",
+      "num_proc_classe": "3193357",
+      "numero_formatado": "3193357",
+      "uf": "DF",
+      "processo": "AgInt no AREsp 3.193.357/DF",
+      "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 3193357 - DF (2026/0066741-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Benedito Gonçalves",
+      "vistor": "",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Preferências de Julgamento",
+      "ind_categoria": "PJ",
+      "assunto": "Funcionamento de Comércio de Derivados de Petróleo",
+      "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "AGENCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MUNICÍPIO DE SÃO SEBASTIÃO"
+        }
+      ],
+      "advogados": [
+        "VINÍCIUS PEIXOTO GONÇALVES - MG082884"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 14,
+      "num_registro": "202400120456",
+      "registro_formatado": "2024/0012045-6",
+      "sg_classe": "AREsp",
+      "classe_completa": "AgInt no AREsp",
+      "num_proc_classe": "2549759",
+      "numero_formatado": "2549759",
+      "uf": "SP",
+      "processo": "AgInt no AREsp 2.549.759/SP",
+      "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2549759 - SP (2024/0012045-6)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Benedito Gonçalves",
+      "vistor": "",
+      "ministro_sessao": "Min. Regina Helena Costa",
+      "categoria": "Preferências de Julgamento",
+      "ind_categoria": "PJ",
+      "assunto": "Indenização por Dano Material",
+      "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "FAZENDA DO ESTADO DE SÃO PAULO"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "ALTOCAPITAL AJAX FUNDO DE INVESTIMENTO DE ACOES"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "ALVARO LUIZ ALVES DE LIMA DE ALVARES OTERO"
+        }
+      ],
+      "advogados": [
+        "MARCO ANTONIO GOMES - SP245543",
+        "CLAUDIO CHAVES - DF034478",
+        "FLAVIO MAIA FERNANDES DOS SANTOS - SP270686",
+        "MARCUS VINICIUS VITA FERREIRA - DF019214"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 15,
+      "num_registro": "202502151474",
+      "registro_formatado": "2025/0215147-4",
+      "sg_classe": "AREsp",
+      "classe_completa": "AgInt no AREsp",
+      "num_proc_classe": "2962254",
+      "numero_formatado": "2962254",
+      "uf": "RJ",
+      "processo": "AgInt no AREsp 2.962.254/RJ",
+      "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2962254 - RJ (2025/0215147-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Benedito Gonçalves",
+      "vistor": "Min. Paulo Sérgio Domingues",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Desapropriação por Utilidade Pública / DL 3.365/1941",
+      "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "CONCESSIONÁRIA RIO BARRA S/A"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "GUILHERME GALLART ZACZAC"
+        }
+      ],
+      "advogados": [
+        "PAULO HENRIQUE BARROS BERGQVIST - RJ081617",
+        "LÉO BOSCO GRIGGI PEDROSA - RJ074101"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 16,
+      "num_registro": "202402058232",
+      "registro_formatado": "2024/0205823-2",
+      "sg_classe": "AgInt no AgInt no AREsp",
+      "classe_completa": "AgInt no AgInt no AREsp",
+      "num_proc_classe": "2662915",
+      "numero_formatado": "2662915",
+      "uf": "DF",
+      "processo": "AgInt no AgInt no AREsp 2.662.915/DF",
+      "cabecalho_pdf": "AgInt no AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2662915 - DF (2024/0205823-2)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Benedito Gonçalves",
+      "vistor": "Min. Paulo Sérgio Domingues",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Funcionamento de Comércio de Derivados de Petróleo",
+      "resultado_oficial": "CONHECEU DO RECURSO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "AGENCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MUNICIPIO DE PARAIPABA"
+        }
+      ],
+      "advogados": [
+        "BRUNO GOMES DE MOURA - PE022558"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 17,
+      "num_registro": "202501270054",
+      "registro_formatado": "2025/0127005-4",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "2207685",
+      "numero_formatado": "2207685",
+      "uf": "RN",
+      "processo": "AgInt no REsp 2.207.685/RN",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2207685 - RN (2025/0127005-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Gurgel de Faria",
+      "vistor": "Min. Regina Helena Costa",
+      "ministro_sessao": "Min. Regina Helena Costa",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Multas e demais Sanções",
+      "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "CONSELHO ADMINISTRATIVO DE DEFESA ECONÔMICA-CADE"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "SOCEL SOCIEDADE OESTE LTDA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "FREDIANO JALES ROSADO"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "GREGORIO JALES ROSADO"
+        }
+      ],
+      "advogados": [
+        "FRANCISCO MARCOS DE ARAÚJO - RN002359"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 18,
+      "num_registro": "201403105015",
+      "registro_formatado": "2014/0310501-5",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "1499833",
+      "numero_formatado": "1499833",
+      "uf": "PE",
+      "processo": "AgInt no REsp 1.499.833/PE",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 1499833 - PE (2014/0310501-5)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "Min. Gurgel de Faria",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Intervenção no Domínio Econômico",
+      "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "USINA PETRIBU S/A"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "UNIÃO"
+        }
+      ],
+      "advogados": [
+        "HELENO TAVEIRA TORRES - PE013189"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 19,
+      "num_registro": "202002680750",
+      "registro_formatado": "2020/0268075-0",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "1900817",
+      "numero_formatado": "1900817",
+      "uf": "RJ",
+      "processo": "AgInt no REsp 1.900.817/RJ",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 1900817 - RJ (2020/0268075-0)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Regina Helena Costa",
+      "vistor": "Min. Gurgel de Faria",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "DIREITO AMBIENTAL",
+      "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "HARSCO METALS LTDA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MUNICÍPIO DE VOLTA REDONDA"
+        }
+      ],
+      "advogados": [
+        "FELIPE GOULART BASTOS - RJ122082",
+        "BRUNO CALFAT E OUTRO(S) - RJ105258",
+        "REINALDO FREDERICO AFONSO SILVEIRA",
+        "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 20,
+      "num_registro": "202101603691",
+      "registro_formatado": "2021/0160369-1",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "1962117",
+      "numero_formatado": "1962117",
+      "uf": "RJ",
+      "processo": "AgInt no REsp 1.962.117/RJ",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 1962117 - RJ (2021/0160369-1)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Regina Helena Costa",
+      "vistor": "Min. Gurgel de Faria",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "DIREITO AMBIENTAL",
+      "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "HARSCO METALS LTDA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MUNICÍPIO DE VOLTA REDONDA"
+        }
+      ],
+      "advogados": [
+        "ADRIELE PINHEIRO REIS AYRES DE BRITTO - DF023490",
+        "YASMIN ARBEX RIBEIRO - RJ171814"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 21,
+      "num_registro": "202501315022",
+      "registro_formatado": "2025/0131502-2",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2208220",
+      "numero_formatado": "2.208.220",
+      "uf": "",
+      "processo": "REsp 2.208.220",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Acidente de Trânsito",
+      "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 22,
+      "num_registro": "202402581757",
+      "registro_formatado": "2024/0258175-7",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "2158555",
+      "numero_formatado": "2158555",
+      "uf": "CE",
+      "processo": "AgInt no REsp 2.158.555/CE",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2158555 - CE (2024/0258175-7)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Benedito Gonçalves",
+      "vistor": "Min. Paulo Sérgio Domingues",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Desapropriação Indireta",
+      "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "ESTADO DO CEARA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "INDUSTRIA BRASILEIRA DE SAL SA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "CIA. ADMINSTRADORA DE IMOVEIS"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "LUIZ GENTIL JUNIOR"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MARCELO MARTINS GENTIL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "DANIELA GENTIL AGUIAR"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "SERGIO ANDRE GENTIL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "BIANCA LOUISE GENTIL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "JOSE GENTIL JUNIOR"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "SILVIA LIMA GENTIL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MARIA BEATRIZ GENTIL FIGUEIREDO"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "JOAO GENTIL JUNIOR - ESPÓLIO"
+        }
+      ],
+      "advogados": [
+        "JOÃO RÉGIS NOGUEIRA MATIAS - CE009663",
+        "FERNANDO NEVES DA SILVA - DF002030"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 23,
+      "num_registro": "202403000742",
+      "registro_formatado": "2024/0300074-2",
+      "sg_classe": "AREsp",
+      "classe_completa": "AgInt no AREsp",
+      "num_proc_classe": "2720037",
+      "numero_formatado": "2720037",
+      "uf": "RJ",
+      "processo": "AgInt no AREsp 2.720.037/RJ",
+      "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2720037 - RJ (2024/0300074-2)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Destaques",
+      "ind_categoria": "DM",
+      "assunto": "Transporte Terrestre",
+      "resultado_oficial": "PEDIDO DE VISTA",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "SUPERVIA CONCESSIONARIA DE TRANSPORTE FERROVIARIO S"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "SILVIA LETICIA DA SILVA TREVA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "SILVANI MARIA DA SILVA"
+        }
+      ],
+      "advogados": [
+        "NALU YUNES MARONES DE GUSMÃO - RJ093492",
+        "JONATHAN DE ANDRADE FERREIRA - RJ204084"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 24,
+      "num_registro": "202502718862",
+      "registro_formatado": "2025/0271886-2",
+      "sg_classe": "AREsp",
+      "classe_completa": "AgInt no AREsp",
+      "num_proc_classe": "3005181",
+      "numero_formatado": "3005181",
+      "uf": "DF",
+      "processo": "AgInt no AREsp 3.005.181/DF",
+      "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 3005181 - DF (2025/0271886-2)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Gurgel de Faria",
+      "vistor": "",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Destaques",
+      "ind_categoria": "DM",
+      "assunto": "Multas e demais Sanções",
+      "resultado_oficial": "PEDIDO DE VISTA",
+      "segredo_justica": true,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "M T DA C P"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MINISTÉRIO PÚBLICO DO DISTRITO FEDERAL E TERRITÓRIOS"
+        }
+      ],
+      "advogados": [
+        "ADRIANO SOARES BRANQUINHO - DF019172"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 25,
+      "num_registro": "202401422117",
+      "registro_formatado": "2024/0142211-7",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "2138434",
+      "numero_formatado": "2138434",
+      "uf": "MG",
+      "processo": "AgInt no REsp 2.138.434/MG",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2138434 - MG (2024/0142211-7)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Paulo Sérgio Domingues",
+      "vistor": "",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Destaques",
+      "ind_categoria": "DM",
+      "assunto": "Acidente de Trânsito",
+      "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "MAPFRE SEGUROS GERAIS S.A."
+        },
+        {
+          "papel": "Agravado",
+          "nome": "AUTOPISTA FERNAO DIAS S.A."
+        }
+      ],
+      "advogados": [
+        "JOCIMAR ESTALK - SP247302",
+        "CÁSSIO RAMOS HAANWINCKEL - RJ105688"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 26,
+      "num_registro": "202404379920",
+      "registro_formatado": "2024/0437992-0",
+      "sg_classe": "EDcl nos EDcl no AgInt no AREsp",
+      "classe_completa": "EDcl nos EDcl no AgInt no AREsp",
+      "num_proc_classe": "2807151",
+      "numero_formatado": "2807151",
+      "uf": "RO",
+      "processo": "EDcl nos EDcl no AgInt no AREsp 2.807.151/RO",
+      "cabecalho_pdf": "EDcl nos EDcl no AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2807151 - RO (2024/0437992-0)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Enquadramento",
+      "resultado_oficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "SALMO MATEUS DOS SANTOS"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "UNIÃO"
+        }
+      ],
+      "advogados": [
+        "VALERIO CESAR MILANI E SILVA - RO003934"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 27,
+      "num_registro": "202501697621",
+      "registro_formatado": "2025/0169762-1",
+      "sg_classe": "EDcl no AgInt no AREsp",
+      "classe_completa": "EDcl no AgInt no AREsp",
+      "num_proc_classe": "2934272",
+      "numero_formatado": "2934272",
+      "uf": "DF",
+      "processo": "EDcl no AgInt no AREsp 2.934.272/DF",
+      "cabecalho_pdf": "EDcl no AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2934272 - DF (2025/0169762-1)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Enquadramento",
+      "resultado_oficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "EFIGENIA DOS SANTOS GUSMAO"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "UNIÃO"
+        }
+      ],
+      "advogados": [
+        "VALERIO CESAR MILANI E SILVA - RO003934"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 28,
+      "num_registro": "202500563484",
+      "registro_formatado": "2025/0056348-4",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "2198480",
+      "numero_formatado": "2198480",
+      "uf": "RJ",
+      "processo": "AgInt no REsp 2.198.480/RJ",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2198480 - RJ (2025/0056348-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Violação dos Princípios Administrativos",
+      "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "PAULO GOMES DOS SANTOS FILHO"
+        },
+        {
+          "papel": "Agravante",
+          "nome": "VALDEIR DIAS PINNA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+        }
+      ],
+      "advogados": [
+        "JONAS LOPES DE CARVALHO NETO - RJ129019"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 29,
+      "num_registro": "202401312707",
+      "registro_formatado": "2024/0131270-7",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "2136563",
+      "numero_formatado": "2136563",
+      "uf": "SC",
+      "processo": "AgInt no REsp 2.136.563/SC",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2136563 - SC (2024/0131270-7)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Salário-Educação",
+      "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "FAZENDA NACIONAL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "HELIO ROSINA"
+        }
+      ],
+      "advogados": [
+        "GIAN CARLO POSSAN - SC012812"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 30,
+      "num_registro": "202505049400",
+      "registro_formatado": "2025/0504940-0",
+      "sg_classe": "AREsp",
+      "classe_completa": "AgInt no AREsp",
+      "num_proc_classe": "3150164",
+      "numero_formatado": "3150164",
+      "uf": "DF",
+      "processo": "AgInt no AREsp 3.150.164/DF",
+      "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 3150164 - DF (2025/0504940-0)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Descontos Indevidos",
+      "resultado_oficial": "DEU PARCIAL PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "SINDICATO NACIONAL DOS PROCURADORES DA FAZENDA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "UNIÃO"
+        }
+      ],
+      "advogados": [
+        "HUGO MENDES PLUTARCO - DF025090"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 31,
+      "num_registro": "202503262483",
+      "registro_formatado": "2025/0326248-3",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2246863",
+      "numero_formatado": "2246863",
+      "uf": "DF",
+      "processo": "REsp 2.246.863/DF",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2246863 - DF (2025/0326248-3)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Regina Helena Costa",
+      "vistor": "",
+      "ministro_sessao": "Min. Regina Helena Costa",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Atualização de Conta",
+      "resultado_oficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "WALTENCIR POLICARPO CORREIA"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "BANCO DO BRASIL SA"
+        }
+      ],
+      "advogados": [
+        "ADRIANO JOSÉ BORGES SILVA - DF048251",
+        "JORGE DONIZETI SANCHEZ - SP073055"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 32,
+      "num_registro": "202602017179",
+      "registro_formatado": "2026/0201717-9",
+      "sg_classe": "AREsp",
+      "classe_completa": "AREsp",
+      "num_proc_classe": "3272873",
+      "numero_formatado": "3272873",
+      "uf": "RJ",
+      "processo": "AREsp 3.272.873/RJ",
+      "cabecalho_pdf": "AGRAVO EM RECURSO ESPECIAL Nº 3272873 - RJ (2026/0201717-9)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Gurgel de Faria",
+      "vistor": "",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Multas e demais Sanções",
+      "resultado_oficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "PETRÓLEO BRASILEIRO S A PETROBRAS"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "ANG SERVICOS DE LIMPEZA DE TERRENOS LTDA"
+        }
+      ],
+      "advogados": [
+        "ÉSIO COSTA JÚNIOR - RJ059121",
+        "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 33,
+      "num_registro": "202602388040",
+      "registro_formatado": "2026/0238804-0",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2280217",
+      "numero_formatado": "2280217",
+      "uf": "MG",
+      "processo": "REsp 2.280.217/MG",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2280217 - MG (2026/0238804-0)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Gurgel de Faria",
+      "vistor": "",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Ambiental",
+      "resultado_oficial": "DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "MINISTÉRIO PÚBLICO DO ESTADO DE MINAS GERAIS"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "MUNICÍPIO DE SANTA LUZIA"
+        }
+      ],
+      "advogados": [
+        "TIAGO COELHO DOS REIS - MG173633"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 34,
+      "num_registro": "202402608222",
+      "registro_formatado": "2024/0260822-2",
+      "sg_classe": "REsp",
+      "classe_completa": "AgInt no REsp",
+      "num_proc_classe": "2158163",
+      "numero_formatado": "2158163",
+      "uf": "RS",
+      "processo": "AgInt no REsp 2.158.163/RS",
+      "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2158163 - RS (2024/0260822-2)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Paulo Sérgio Domingues",
+      "vistor": "",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "AFRMM/Adicional ao Frete para Renovação da Marinha Mercante",
+      "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "FAZENDA NACIONAL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "REUE COMERCIAL LTDA"
+        }
+      ],
+      "advogados": [
+        "ALINE JULIANA BARBOSA AMORIM - PR086487"
+      ],
+      "sustentacoes_orais": []
+    }
+  ]
+}

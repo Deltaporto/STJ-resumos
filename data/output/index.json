@@ -1,6 +1,28 @@
 {
   "videos": [
     {
+      "video_id": "zSKG0pgDctQ",
+      "title": "Primeira Turma - STJ - 01/12/2026",
+      "upload_date": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+      "duration": 14035,
+      "orgao": "primeira_turma",
+      "manifestacoes_explicitas": true,
+      "processado_em": "2026-12-02T06:36:55.675198",
+      "arquivos": {
+        "pauta_json": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_pauta.json",
+        "pauta_md": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_pauta.md",
+        "pauta_pdf": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_pauta.pdf",
+        "transcricao_bruta": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_transcricao_bruta.md",
+        "transcricao_revisada": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_transcricao_revisada.md",
+        "transcricao_revisada_docx": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_transcricao_revisada.docx",
+        "resumo_bruto": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_resumo_bruto.md",
+        "resumo": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_resumo.md",
+        "resumo_meta": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_resumo_meta.json",
+        "classificacao_flash": "primeira_turma/2026-12-01_primeira_turma_zSKG0pgDctQ_classificacao_flash.json"
+      }
+    },
+    {
       "video_id": "bhUql0_xOKM",
       "title": "Primeira Turma - STJ -  17/11/2026",
       "upload_date": "2026-11-17",
@@ -168,6 +190,6 @@
       }
     }
   ],
-  "ultima_atualizacao": "2026-11-19T19:52:00",
-  "total_videos": 8
+  "ultima_atualizacao": "2026-12-02T06:36:55.675208",
+  "total_videos": 9
 }
