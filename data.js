@@ -79,6 +79,4365 @@ const materiasGabinete = [
 
 const resumosData = [
   {
+    "id": "2026-12-01_primeira_turma",
+    "title": "Primeira Turma — 01/12/2026",
+    "date": "01/12/2026",
+    "isoDate": "2026-12-01",
+    "orgao": "Primeira Turma",
+    "orgaoSlug": "primeira_turma",
+    "videos": [
+      {
+        "label": "Sessão Completa",
+        "title": "Primeira Turma - STJ - 01/12/2026",
+        "url": "https://www.youtube.com/watch?v=zSKG0pgDctQ"
+      }
+    ],
+    "videoUrls": [
+      "https://www.youtube.com/watch?v=zSKG0pgDctQ"
+    ],
+    "transcriptUrl": "transcricoes/2026-12-01_primeira_turma_transcricao_revisada.docx",
+    "transcriptDocxUrl": "transcricoes/2026-12-01_primeira_turma_transcricao_revisada.docx",
+    "transcriptMdUrl": "transcricoes/2026-12-01_primeira_turma_transcricao_revisada.md",
+    "transcriptMarkdown": "# Transcrição Revisada e Saneada — Primeira Turma (01/12/2026)\n\n- **Órgão Julgador:** Primeira Turma — Superior Tribunal de Justiça\n- **Data da Sessão:** 01/12/2026\n- **Duração da Transmissão:** 3h 53min\n- **Vídeo Original:** [Primeira Turma - STJ - 01/12/2026](https://www.youtube.com/watch?v=zSKG0pgDctQ)\n- **Processamento:** Saneamento estrutural e revisão textual assistida (gerado em 02/12/2026)\n\n---\n\n## Transcrição Organizada por Minutagem\n\n### [00:23:10] Abertura da Sessão, Leitura da Ata e Aprovação do Bloco\n\n**[00:23:10] Min. Sérgio Kukina (Presidente):** Boa tarde a todas e todos. Declaro abertos os trabalhos deste primeiro dia de dezembro de 2026 da Primeira Turma do Superior Tribunal de Justiça. Solicito à senhora Secretária que proceda à leitura da ata e preste as informações de estilo.\n\n**[00:23:34] Dra. Andrea Gonçalves Fujishima (Secretária):** Ata de julgamento, Primeira Turma, ata da 24ª Sessão Ordinária, em 17 de novembro de 2026. Presidente, Excelentíssimo Senhor Min. Sérgio Kukina. Subprocurador-Geral da República, Excelentíssimo Senhor Dr. Ronaldo Meira de Vasconcelos Albo. Secretária, Dra. Andrea Gonçalves Fujishima. Às 14h21, presentes os Excelentíssimos Senhores Ministros Herman Benjamin, Regina Helena Costa, Gurgel de Faria e Paulo Sérgio Domingues, foi aberta a sessão.\n\n[00:23:59] Lida e não impugnada, foi aprovada a ata da sessão anterior. Encerrou-se a sessão às 17:59, tendo sido julgados os oito processos, ficando adiado o julgamento de dos demais feitos. Adiado pelo senhor Min. Paulo Sérgio Domingues o agravo interno no REsp 2.158.555 e uma preferência de julgamento sem destaque, embargos de declaração no agravo interno nos embargos de declaração no AREsp 2.642.152. A primeira turma, por unanimidade, rejeitou os embargos de declaração, nos termos do voto do senhor ministro\n\n[00:24:39] Relator.\n\n**[00:24:42] Min. Sérgio Kukina (Presidente):** Pois não, já\n\n[00:24:50] Pois não. Eu quero também agora nesse momento declarar aprovados os processos que constam do bloco itens 26 a 34 da nossa ordem do dia em que não houve destaque dos pares. O colegiado acompanhou os respectivos relatores, né? Eh, quero aqui cumprimentar aos eminentes colegas, Min. Herman Benjamin, Min. Regina Helena Costa, Min. Gurgel de Faria, Min. Paulo Sérgio Domingues e hoje conosco, né, retornando a ao Heleninho, né, subprocurador geral da República, Dr. Humberto Jacques de Medeiros, sempre bem-vindo. Eh, também a cumprimentando ao corpo de servidores desta sessão na pessoa da Dra. Andrea Gonçalves Fujishima, não é? Também a todos os presentes, advogados, advogadas, né? Ah, e aos que nos acompanham pelo canal do YouTube.\n\n### [00:26:05] AREsp 1.795.627/AM (Item 9 da pauta) — Questão de ordem sobre nulidade de intimação\n\n**[00:26:05] Min. Sérgio Kukina (Presidente):** Eu vou solicitar aqui, antes de ingressarmos no bloco das sustentações orais, vou solicitar a a apreciação de duas questões de ordem que estão sendo trazidas, uma por mim e outra pelo ilustre Min. Herman Benjamin, né? a que diz respeito à minha relatoria está aqui no item nove da ordem do dia,\n\n[00:26:26] Né? Tem nove da ordem do dia. Essa sim, e há há um destaque, né, nessa\n\n[00:26:34] Questão de ordem apontado pelo eminente Min. Paulo Sérgio Domingues, né? Eh, aqui é uma situação em que um dos um dos réus litisconsortes eh deixou, não é, de ter o nome da sua procuradora registrado para fins de acompanhamento processual nesta Corte, não é? Julgado o processo, certificou-se o trânsito em julgado em relação a todos os réus, mas em relação a essa parte específica, né, houve uma uma alteração de procurador e não se fez o registro competente, né, quando aqui o feito chegou.\n\n[00:27:30] H, devolvidos os autos, a instância ordinária, não é? Eh, lá essa causídica, né, eh, compareceu aos autos e se deu conta dessa circunstância, né, ela não havia sido intimada no resultado, né, não pôde acompanhar o processo nesta instância. E nessa medida, né, o que fez o juiz após essa intervenção, né, dando conta da omissão, o juiz encaminhou os autos a esse de STJ. E e eu examinando, né, a o contexto, não é, eh, achei por bem trazer essa questão de ordem, né, na qual eu estou eh rejeitando a pretensão de que processo no Superior Tribunal de Justiça\n\n[00:28:30] Possa ser reaberto com prazo, hã, também reaberto, Hã, possibilitando a que essa parte, por sua advogada, pudesse retomar a os atos de seu interesse, né? Mas assim eu faço, tendo em mira, né, eh, julgados que indico, né, deste colegiado, eh, dando conta de que não seria possível mais dentro da nova ordem processual de 2015, né, não seria mais possível eh o acolhimento desse pleito. Por quê? Porque a os o dispositivo de regência, né, acerca dessa dessa matéria, né, eh ele ele hoje traz um encaminhamento no sentido de que me refiro o artigo ao\n\n[00:29:27] Artigo 272, § 8º, a parte arguirá a nulidade da intimação em capítulo preliminar do próprio ato que lhe caiba praticar, o qual será tido por tempestivo, se o vício for reconhecido. Então, da exegese desse artigo, pelo menos de acordo com julgados já proferidos e aqui cito, né, julgados da segunda sessão, de acordo com o dispositivo, então não bastaria a parte denunciar o vício ocorrido aqui na na em nossa instância, né? Ela deve sim denunciar a presença do vício em preliminar do ato processual que lhe coubesse praticar. E neste caso, né, o\n\n[00:30:18] Que lhe caberia praticar no momento seguinte a decisão monocrática que foi alvo de agravo interno pelos outros litisconsortes, caberia essa parte, em tese, também manejar o competente agravo interno e em preliminar, não é, suscitar o vício para, daí ocorrer-lhe a o pressuposto recursal da tempestividade, né? E como não houve, não é, ah, a observância dessa forma anotada no 272, § 8º, é que entendi por bem, né, na esteira, como disse, de julgados que registro no voto, né? Eh, entendo, portanto, que é o caso de, apreciando\n\n[00:31:07] Essa questão de ordem, né, ser negada a possibilidade, né, de reabertura de prazo por conta, especificamente de inobservância do quanto previsto no § 8º do art. 272. É, é como expus aqui o\n\n[00:31:26] Conteúdo do meu voto, eu passo a palavra ao Min. Paulo Sérgio Domingues e claro atento a que no âmbito da nossa primeira turma ou da primeira sessão, não localizei julgados anteriores sobre essa mesma controvérsia, né? Tem a palavra a Vossa Excelência.\n\n**[00:31:55] Min. Paulo Sérgio Domingues:** Obrigado. senhor presidente. Eh, tô com vista. Só para lhe lembrar que eu tô com vista de um caso desse.\n\n**[00:32:03] Min. Paulo Sérgio Domingues:** É, [risadas] senhor presidente, obrigado. Eu cumprimento Vossa Excelência, todos os eminentes pares, ilustre representante do Ministério Público Federal, todos os servidores advogados aqui presentes.\n\n[00:32:12] Presidente, eu eu coloquei o destaque aqui exatamente porque eh essa é uma questão bastante interessante que aqui nós não tínhamos precedente da primeira turma,\n\n[00:32:25] Né? E é uma daquelas situações que me parece que o o legislador processual não consegue pegar todas as situações em que realmente acontecem no mundo real, né? Eh, a norma do § 8º, ela é muito clara e ela me parece muito mais feita para situações em que algo acontece na mesma instância em que os atos foram praticados. processo caminhou com alguma nulidade e não foi eh realizado alguma eh dirigência necessária ou mesmo um recurso interno no segundo grau e que se exigiria a que a o ato fosse praticado com alegação de\n\n[00:33:04] Uma preliminar de nulidade. Eh, não, nesse caso eh eh os autos já tinham baixado a primeira a instância de origem há mais de um ano, estavam lá e não aqui. E aí eu realmente fico pensando como é que nós aqui iríamos receber um agravo interno, né? E nesse agravo interno analisar essa nulidade sem os autos estarem aqui para que depois lá embaixo fôssemos buscar os autos em reconhecendo uma nulidade para que tr trouesse de volta e e retomássemos a marcha. Eu acho que então nessas situações, ainda que o processo seja totalmente eletrônico, eh é eu acho\n\n[00:33:40] Razoável nós aplicarmos o § 9º e permitirmos a a arguição de nulidade da intimação e eventual devolução dos autos, devolução do prazo a partir deste momento em que reconhecida esta nulidade. E eu me lembro aí que eh eu trouxe um caso desses recentemente aqui à turma é o 2082763. E o Min. Gurgel de Faria pediu vista, exatamente, dizendo: \"Olha, tô achando um pouco estranho que a gente, por simples petição, possa superar o trânsito e julgado. Não sei se é esse o caso, vou analisar melhor.\" Então, eu quis chamar atenção por essas duas\n\n[00:34:17] Circunstâncias, né? Para que a gente pudesse analisar, analisar aqui, eh, chegando a uma conclusão, eh, para que possamos assentar o entendimento da turma. É, foi essa a razão do destaque, Min. Kukina.\n\n**[00:34:34] Min. Sérgio Kukina (Presidente):** Eh, Vossa Excelência bem pontuou, né, que aqui hoje com esse novo formato, né, processo eletrônico, ah, a parte não teria dificuldade de atender a disposição do § 8º, né? Evidentemente que o juiz em primeiro grau recebida essa petição, agravo interno para ele haveria de promover, né, a devolução, a o encaminhamento\n\n**[00:35:07] Min. Paulo Sérgio Domingues:** Ou ele teria que ele teria esse agravo interno em tese teria que ser apresentado aqui, né?\n\n**[00:35:13] Min. Sérgio Kukina (Presidente):** Se fosse em processo físico, lá\n\n**[00:35:15] Min. Paulo Sérgio Domingues:** Se fosse em processo físico, ele teria que, eu acho que ele peticionaria lá, eu imagino, né?\n\n**[00:35:21] Min. Sérgio Kukina (Presidente):** Pois é. Veja, é,\n\n[00:35:22] Diz, olha, tem que tem que trazer em preliminar essa matéria, né?\n\n**[00:35:26] Min. Paulo Sérgio Domingues:** É muito é muito interessante. Então, não sei que se o Min. Gurgel de Faria também acha, como a Min. Regina sugeria, se o Min. Gurgel de Faria não gostaria de cuidar dos dois ao mesmo tempo. [risadas]\n\n**[00:35:40] Min. Gurgel de Faria:** Comentando aqui, vai pedir vista também. Eu digo, eu em princípio não pediria, mas eu eu acho que é importante o colegiado examinar eh de maneira conjunta e eu eu vou pedir vista. Olha aquele lado ali, Min. Herman Benjamin, você tá notando, a ministra Regina que às vezes disse Min. Gurgel de Faria, peça vista, agora o ministro Paulo Sérgio. [risadas] A gente tem que ter cuidado, senão a gente vai ficando cheio de processo com o pedido.\n\n**[00:36:02] Min. Paulo Sérgio Domingues:** Eu fiz uma pausa esperando, né, a manifestação [risadas] vi.\n\n**[00:36:05] Min. Gurgel de Faria:** Quem pede, quem pede a primeira vista fica prevento.\n\n**[00:36:09] Min. Paulo Sérgio Domingues:** Tudo bem. Eu vou, eu\n\n**[00:36:10] Min. Gurgel de Faria:** Essa, essa só pra gente tentar uniformizar, né? Eu peço\n\n**[00:36:14] Min. Paulo Sérgio Domingues:** Proximidade, né, da\n\n**[00:36:16] Min. Gurgel de Faria:** Do tema, né, da\n\n**[00:36:17] Min. Paulo Sérgio Domingues:** E se ficarmos com com essa solução do oitavo, tudo bem. Não, problema nenhum, só pra gente tentar.\n\n**[00:36:21] Min. Paulo Sérgio Domingues:** Mas acho que é importante, né, um olhar, né, cuidadoso aí, como sempre do Min. Gurgel de Faria, né, colocar os dois na mesma pauta. Eu até já liberei o outro para pautar.\n\n**[00:36:33] Min. Gurgel de Faria:** Ah, tá.\n\n**[00:36:33] Min. Gurgel de Faria:** Mas assim, com certeza pela data é fevereiro, né?\n\n[00:36:37] E aí já vou\n\n[00:36:38] Programar para esse também. Perfeito. Então, obrigado.\n\n**[00:36:42] Min. Sérgio Kukina (Presidente):** Após o o voto do relator, né, no sentido de não de indeferir, né, o pleito da parte, eh, solicitou vista, né? Então, vou dizer que não é nem antecipada, né, uma vista outorgada. [risadas] Temos aí\n\n**[00:37:03] Min. Gurgel de Faria:** Por terceiro, né?\n\n**[00:37:04] Min. Paulo Sérgio Domingues:** Atribuído.\n\n**[00:37:05] Min. Gurgel de Faria:** Atribuída, [risadas] só não vale dizer com coação, né, presidente, que eles olham ali pra gente. [risadas] Ai, então fica assim proclamado o resultado parcial. Perfeito.\n\n**[00:37:18] Min. Sérgio Kukina (Presidente):** Muito obrigado, Min. Gurgel de Faria, pela atenção com este caso. Eh, então chamo\n\n### [00:37:24] AgInt nos EDcl no REsp 2.205.669/SP e REsp 2.205.669/SP (Itens 10 e 11 da pauta) — Questão de ordem\n\n**[00:37:24] Min. Sérgio Kukina (Presidente):** Já de seguida a próxima questão de ordem que está indicada no item nove da nossa ordem do dia. 9...\n\n**[00:37:34] Min. Herman Benjamin:** 9 e 10, né?\n\n**[00:37:36] Min. Sérgio Kukina (Presidente):** São dois recursos dentro do mesmo processo, né? Trata-se do agravo interno no recurso especial 2.205.669 do Estado de São Paulo. É relator o Min. Paulo Sérgio Domingues. Mas quem nos traz essa questão é o Min. Herman Benjamin, que tem a palavra. Min. Herman Benjamin.\n\n**[00:38:01] Min. Herman Benjamin:** Presidente, aqui...\n\n**[00:38:04] Min. Sérgio Kukina (Presidente):** Ah, perdão, relator Min. Gurgel de Faria.\n\n**[00:38:06] Min. Herman Benjamin:** Não, isso, o relator é o Min. Gurgel de Faria.\n\n**[00:38:08] Min. Sérgio Kukina (Presidente):** Mas quem tá com a vista é o ministro, é ele que apresenta a questão de ordem.\n\n**[00:38:11] Min. Herman Benjamin:** Eu pedi vista e neste período o Supremo afetou.\n\n**[00:38:20] Min. Herman Benjamin:** Então por isso a questão de ordem para devolver a sua excelência e eu sei que ele vai receber esses dois processos com muito gosto. Vejam como agora o Min. Paulo Sérgio pede vista e agora o Min. Herman que devolve dois processos.\n\n**[00:38:30] Min. Gurgel de Faria:** Tô de acordo, presidente. É como disse o Min. Herman Benjamin, após o pedido de vista, houve a repercussão geral e a gente já tá sobrestando esses casos.\n\n**[00:38:44] Min. Sérgio Kukina (Presidente):** Perfeito. Então, Min. Paulo Sérgio Domingues não vai pedir vista?\n\n**[00:38:47] Min. Paulo Sérgio Domingues:** Não, não. Para mim tá tudo bem,\n\n**[00:38:48] Min. Sérgio Kukina (Presidente):** Tá ótimo. Eu proclamo ao colegiado a unanimidade nos termos ah encaminhados, né, propostos pelo Min. Herman Benjamin,\n\n[00:38:57] Acolheu a questão de ordem. os os autos serão encaminhados, devolvidos ao relator.\n\n### [00:39:07] AgInt no REsp 2.188.967/RJ (Item 1 da pauta) — Ação regressiva da Casa da Moeda\n\n**[00:39:07] Min. Sérgio Kukina (Presidente):** Muito bem. Vamos então agora para o bloco das sustentações orais. Eu apregoo o item um, né, da ordem do dia. Trata-se do agravo interno no recurso especial 2.188.967 do Rio de Janeiro. Eh, é parte agravante. Tarcísio Jorge Caldas Pereira, parte agravada, Casa da Moeda do Brasil. É de minha relatoria este feito. Ah, tenho aqui, não é, a indicação de sustentação oral no interesse da parte agravante, né? a cargo do Dr. Tadeu Rabelo Pereira.\n\n[00:39:58] Seja bem-vindo, Vossa Excelência. Consulto se dispensa a leitura do relatório. Pois não. Então, sendo assim, Dr. Tadeu, dispõe do tempo regimental de 15 minutos. A palavra de Vossa Excelência.\n\n**[00:40:20] Dr. Tadeu Rabelo Pereira (Advogado):** Excelentíssimo senhor presidente, excelentíssimos senhores ministros, eminente representante do Ministério Público, temos na origem uma ação regressiva por meio da qual a Casa da Moeda busca ressarcimento do valor que dispendeu em decorrência da reintegração de um empregado, cuja demissão, segundo Alega, teria decorrido de a retaliação promovida pela direção da\n\n[00:40:42] Empresa. à época. O pedido foi julgado improcedente em primeiro grau por sentença confirmada em sede de apelação por maioria de votos, tendo em vista a ausência dos requisitos próprios para o direito de regresso no caso concreto. Esse acordão, todavia, foi reformado em virtude do acolhimento de embargos de declaração em completo desvirtuamento dos pressupostos de cabimento e do âmbito de cognição próprio dessa via recursal de natureza integrativa. Por isso, a primeira questão trazida no recurso especial diz respeito à violação\n\n[00:41:26] Do art. 1.022 CPC pelo provimento dos embargos com efeitos infringentes para promover a uma verdadeira reapreciação do mérito da decisão embargada, de modo a fazer prevalecer o voto que restou vencido no julgamento. da apelação à míngua de qualquer dos vícios a cujo suprimento se destina a estreita via dos embargos de declaração. Para a adequada compreensão da controvérsia, é é oportuno fazer uma rápida lembrança das decisões proferidas no Tribunal de Origem, começando pelo acórdão que negou provimento à apelação, cujo voto condutor\n\n[00:42:21] Examinou expressa e fundamentadamente e rejeitou a alegação da Casa da Moeda de que a sentença proferida pela Justiça do Trabalho onde foi condenada, conteria a prova do elemento subjetivo da conduta do recorrente. Nesse ponto, como eu disse, o acordo não tem uma fundamentação robusta, mas eu vou pedir licença para recordar apenas o breve trecho que sintetiza a conclusão acolhida pela maioria naquele julgamento. Tendo isso em mente, destaco alguns pontos que me permitem concluir que a condenação trabalhista dirigida à pessoa\n\n[00:43:00] Jurídica não traz nenhum elemento concreto para demonstrar a conduta dolosa do réu, pressuposto para a ação regressiva. Fecho aspas. Essa conclusão que acabei de recordar, na verdade, divergiu do entendimento do eminente relator, que o relator originário que ficou vencido, ao vislumbrar na decisão da Justiça do Trabalho e no parecer que encaminhou o ajuizamento da presente demanda, indícios de dolo conduta do recorrente. Os embargos opostos, quanto a esse ponto ou quanto ao mérito, limitou-se a insistir na reapreciação do mesmo tema.\n\n[00:43:43] Se a justiça do trabalho como sustenta teria reconhecido uma retaliação disso, a casa da moeda extrai por consequência lógica, a existência de dolo na conduta do recorrente. A vista da manifesta inexistência de qualquer omissão, o relator designado da apelação rejeitou os embargos, esclarecendo que todas as questões relevantes para o julgamento da causa foram enfrentadas no acórdão embargado, inclusive e especialmente a o tema da suposta extração da do elemento subjetivo da culpa do da conduta dolosa do recorrente a a partir da sentença proferida na\n\n[00:44:31] Reclamação trabalhista, onde condenada a Casa da Moeda. Apesar disso, um dos desembargadores vencidos no julgamento da apelação houve por bem acolher os embargos para pura e simplesmente reiterar o seu posicionamento, ratificar o voto vencido. E aqui peço licença, uma vez mais para recordar um breve trecho do voto. condutor do acórdão recorrido, que bem ilustra isso, aspas. Com efeito, o voto vencedor procurou descaracterizar a legitimidade das conclusões da justiça trabalhista por não ter o réu participado daquela demanda, quando na\n\n[00:45:09] Verdade o que buscou a autora foi que se reconhecesse o valor probatório da instrução e das decisões proferidas na reclamação trabalhista número tal, consoante acertadamente analisado pelo ilustre relator originário em seu voto do evento 17, cujos fundamentos ora colhaono como razões de decidir dois pontos fechos. E aqui o desembargador segue transcrevendo integralmente o voto vencido da apelação para acolher os embargos com efeitos modificativos, dando provimento ao apelo da autora. Desse breve relato, eminentes jogadores,\n\n[00:45:47] Se extrai com clareza que não se tratou aqui do suprimento de qualquer omissão, mas na verdade houve o reexame de uma matéria que tinha sido discutida com tanta profundidade que sobre ela se instaurou divergência. O que o acórdão recorrido fez foi eh extrapolando largamente os estreitos limites da via declaratória, fazer modificar o entendimento, uma vez que a composição da turma havia sido alterada, modificar o entendimento consagrado na na primeira sentada para fazer prevalecer o voto vencido. Na verdade, julgou-se os embargos de declaração de\n\n[00:46:30] Declaração ao arrepio do da do dos trilhos estabelecidos pelo 102, como se fossem os extintos embargos infringentes. Nesse ponto, chamo atenção e recordo aqui um precedente desse agrégio tribunal, recurso especial 1.23256, relatado pelo eminente ministro Vilas Boas Cueva. Também vou apenas destacar alguns trechos da ementa rapidamente. Especial processo civil em barros declaratórios a ausência dos vistos elencados no artigo 535 do CPC, concessão de efeitos infringentes, ofensa caracterizada. A simples mudança de entendimento do\n\n[00:47:09] Tribunal de origem acerca da matéria anteriormente apreciada, ausente erro material, omissão, contradição obscuridade não autoriza a atribuição de efeitos infringentes aos embargos de declaração precedentes. Fecho aspas. Embora esse julgado tenha apreciado a questão à vista do artigo 535 da legislação pretérita, a a o seu espírito obviamente me parece é aplicável ao caso concreto e e o seu entendimento acho que orienta a aplicação do art. 1.022 do Código Vigente, né, que evidentemente foi violado pela decisão que, conforme demonstrado anteriormente,\n\n[00:47:52] Extrapolou os estreitos estritos limites desse recurso de natureza integrativa para promover uma revisão do mérito do julgado, fazendo prevalecer o voto vencido. Seguindo com até em homenagem ao princípio da eventualidade, com relação ao mérito, ao reformar o acórdão e prover a apelação, o aresto recorrido violou também os artigos 504 e 506 do CPC, né? Afinal, o acordão submeteu o recorrente ao juízo consagrado na sentença proferida pela Justiça do Trabalho, onde ele não foi parte, o juízo acerca da veracidade da dos fatos ali debatidos.\n\n[00:48:50] É sabido, né? o os e as normas referidas consagram de forma expressa a o a os fundamentos da decão não fazem coisa julgada e essa obviamente não pode prejudicar, não pode alcançar a pessoa que não integrou a relação processual. No caso concreto, o recorrente não foi parte na no processo trabalhista e está se impondo a ele a pecha de conduta dolosa extraída da fundamentação de uma sentença no processo trabalhista, onde a Casa da Moeda foi condenada. E aqui, excelências, peço licença para destacar dois aspectos que tornam ainda mais\n\n[00:49:37] Candente essa violação. O primeiro deles é que o reconhecimento dessa retaliação perante a Justiça do Trabalho decorreu da ausência de impugnação desse fato pela Casa da Moeda na sua defesa. A contestação não impugnou essa alegação do reclamante naquele feito, que por isso a sentença reconheceu a retaliação como fato incontroverso. E para eh para aumentar um pouco a complexidade do caso, verifica que essa sentença em que se apoia a Casa da Moeda não transitou em julgado. Ela foi reformada pelo Tribunal Superior do Trabalho que\n\n[00:50:18] Deu provimento a recurso de revista da Casa da Moeda para julgar em procedente a reclamação. A pretensão do empregado só veio a ser acolhida e essa decisão que transitou em julgado posteriormente em juízo de adequação na sistemática da repercussão geral, tendo em vista a mudança de entendimento do Supremo Tribunal Federal quanto à necessidade de motivação da dispensa de empregados de estatais. Então, ao fim e ao cabo, a decisão que efetivamente transitou em julgado no processo que que deu origem à regressiva tem por fundamento\n\n[00:50:56] A existência de um vício formal. Vício formal esse que no momento em que praticado o ato não a luz da jurisprudência sulada do TST não existia. A jis do TST entendia que era desnecessária e o Supremo tinha algum julgado dos espaços nesse mesmo sentido, era desnecessária a motivação. Anos depois, quando foi julgado esse eh eh o recurso extraordinário do do reclamante, houve a mudança do entendimento e a adequação. E essa a decisão que transitou em julgado. A suposta retaliação reconhecida por ausência de impugnação dos fatos jamais\n\n[00:51:30] Transitou em julgado. E a por fim, excelências, um outro aspecto que também foi abordado no acórdão, no voto vencido, que era vencedor e se tornou vencido, é é a violação aos artigos 187 422 do Código Civil, tendo em vista que ofende claramente a boa fé a conduta da Casa da Moeda, que não se defendeu na reclamação trabalhista, deixou de levar, isso tá registrado no acordo, deixou deixou de levar aquele processo os elementos e circunstâncias relevantes que vieram somente a esses autos e que eh se opunham a alegação de que teria havido\n\n[00:52:16] Uma reclamação e especialmente de que que essa retaliação ou essa perseguição teria sido promovida pelo presidente da empresa que apenas aprovou o ato que lhe foi encaminhado pela diretoria. Então assim, à vista desse contexto que está registrado no nos votos vencidos no acórdão recorrido, me parece também manifesta a afronta ao princípio da boa fé pela Casa da Moeda, que não se defende, mas depois pretende se eh se valer da autoridade de coisa julgada, daquela decisão que reconheceu o fato controverso para imputar\n\n[00:52:57] Conduta dolosa ao recorrente. E com essas breves considerações, eminentes ministros, o agravante recorrente pede o provimento do seu agravo para que seja conhecido provido o recurso especial. Muito obrigado.\n\n**[00:53:15] Min. Sérgio Kukina (Presidente):** Pois não, Dr. Tadeu Rabelo Pereira. O colegiado agradece pela sustentação. Eh, bem, aqui no exame que faço, né, nesse agravo interno oposto contra a anterior decisão monocrática, né, ah, estou concluindo a que pese todos os argumentos e argumentos bastante ponderáveis, né, estou concluindo no sentido de se manter provimento monocrático. Tenho aqui também já sinalização de que há um pedido de vista, né, por parte do Min. Gurgel de Faria, né, a razão pela qual, até em atenção à pauta que tá extensa, eu vou me limitar a a\n\n[00:54:01] Reproduzir aqui o quanto exposto ou quanto colocado na ementa, H para eventualmente aprofundarmos em outra oportunidade. Digo aqui no item um, a, e aqui estou transcrevendo a decisão da eminente Min. Regina Helena Costa, aspas. A jurisprudência desta corte considera que quando a arguição de ofensa ao dispositivo de lei federal é genérica, sem demonstração efetiva da contrariedade, aplica-se por analogia o entendimento da súmula 284 do Supremo Tribunal Federal. Sigo no item dois. também me louvando aqui de de julgado desta corte, né, de\n\n[00:54:47] Lavra do eminente Min. Teodoro Silva Santos, que disse, aspas, pela preclusão consumativa, é inviável a tentativa de se corrigir ou complementar na insurgência interna as razões do recurso especial, como no caso em que no agravo interno a parte agravante indicou os dispositivos de lei federal que entendia violados, fecho aspas também. me louvando em julgado, não é, deste de deste tribunal, desta turma, né? Digo, doutrina e jurisprudência admitem a modificação do julgado por meio de embargos de declaração. Não obstante\n\n[00:55:30] Eles produzam, em regra tão somente efeito integrativo. Essa possibilidade de atribuição de efeitos infringentes sobrevém como resultado da presença de um ou mais vícios que sejam sua oposição e, por conseguinte, provoquem alteração substancial do pronunciamento, né, nessa linha que foi trazida, né, que teria havido um descompasso na apreciação dos aclaratórios na origem. Quatro. A, o Supremo Tribunal Federal já assentou que a Casa da Moeda do Brasil executa e presta serviço público mediante outorga da União, sendo-lhe\n\n[00:56:12] Constitucionalmente deferido em regime de monopólio o encargo de emitir moeda. O Supremo já atribuiu à Casa da Moeda prerrogativas de fazenda pública como imunidade tributária e no presente caso execução pelo regime de precatórios, tá? Precedente supremo. Cinco. Por se tratar de empresa pública, aplicam-se à casa da moeda do Brasil os prazos prescricionais estabelecidos no decreto 20.910 de 1932. Nesse sentido, né, menciono eh também julgados, né, na Min. Regina Helena Costa e também no Min. Herman Benjamin. Seis. Como consignado no acordão recorrido, a\n\n[00:57:00] Condenação imposta à Casa da Moeda na sentença trabalhista amparou-se na conclusão submetida à coisa julgada, né, de que a demissão do ex-empregado público não esteve vinculada a um eventual exercício do poder discricionário do empregador para romper o vínculo empregatício, pois se consubstanciou em uma situação ilícita de retaliação promovida pelo agravante. Sete, a questão concernente a existência de culpa ou dolo na conduta imputada ao recorrente foi definida ainda na sentença trabalhista transitada em julgado, motivo pelo qual não poderia\n\n[00:57:43] Turma julgadora dela se afastar. A modificação dessa premissa é inviável em recurso especial por força do óbice da Súmula 7 desta casa, né? cito julgados também desta turma. Oito, a tese da culpa concorrente da Casa da Moeda em razão de eventual falha em sua defesa na ação trabalhista por demandar o revolvimento de matéria fático-probatória esbarra na vedação da Súmula 7. Portanto, concluo, né, no sentido de que o agravo interno é parcialmente conhecido e nessa extensão desprovido. Eu proclamo, portanto, o resultado\n\n[00:58:26] Parcial após o voto do relator, negando provimento ao agravo interno, solicitou vista antecipadamente o Min. Gurgel de Faria, né? Eh, colegiado agradece a presença do Dr. Tadeu Rabelo Pereira. Sempre bem-vindo. Ótimo final do dia, né?\n\n**[00:58:50] Dr. Tadeu Rabelo Pereira (Advogado):** Até lá.\n\n### [00:58:54] AgInt no REsp 1.919.169/PR (Item 2 da pauta) — Desapropriação indireta e prescrição\n\n**[00:58:54] Min. Sérgio Kukina (Presidente):** Chamo agora o feito de número dois da ordem do dia. Trata-se do agravo interno no recurso especial 1.919.169 do Estado do Paraná. É relator, sua excelência o Min. Herman Benjamin. Figura como parte agravante a União. Agravados Floriano Galeb e Gleni Galeb. H, tenho aqui, Min. Herman Benjamin, a anotação de que a haverá sustentação oral, né, no interesse dos agravados. sustentação a cargo do Dr. Thiago Cantarin Moretti Pacheco, que fará, né, a a sua fala por vídeo. Ele já se encontra entre nós.\n\n[00:59:58] Dr. Thiago Cantarin Moretti Pacheco, seja bem-vindo, né, nesta sessão. Ah, consulta a Vossa Excelência se dispensa a leitura do relatório.\n\n**[01:00:13] Dr. Thiago Cantarin Moretti Pacheco (Advogado):** Perfeitamente, senhor presidente.\n\n**[01:00:16] Min. Sérgio Kukina (Presidente):** Pois não. Sendo assim, Vossa Excelência tem a palavra pelo tempo regimental de 15 minutos.\n\n**[01:00:25] Dr. Thiago Cantarin Moretti Pacheco (Advogado):** Muito obrigado, senhor presidente, na pessoa de quem cumprimento todos os ministros integrantes do órgão julgador, os presentes, os que nos acompanham aqui. Eu pretendo ser muito breve, até porque eh o recurso da União que se volta contra a decisão do então relator que deu provimento ao nosso recurso especial, ele conta com apenas duas laudas. é um recurso muito curto, muito eh resumido, em que na verdade não há a impugnação devida dos fundamentos aí da\n\n[01:00:54] Decisão recorrida. Então nós, em nossas contrarraões, eh invocamos eh os dispositivos regimentais que obrigam a parte que maneja o agravo interno a impugnar especificamente a decisão, porque se está diante de uma situação em que obviamente isso não aconteceu. Eh, requeremos, portanto, o desprovimento ou, aliás, que esse recurso sequer seja conhecido. Eh, na questão de mérito, que é um pouquinho mais extensa e um pouco mais interessante, nós temos um caso concreto que era regido pelo Código Civil de 1916 de uma desapropriação para construção da\n\n[01:01:31] BR16 aqui no Paraná, eh, com a construção da primeira pista lá nos anos 60, construção de uma segunda pista eh no meio da década de 70, em 1974, um segundo decreto de desapropriação. Eh, e neste caso concreto, e vários eh desdobramentos interessantes acontecendo lá desde 1960 que redundaram em três interrupções de prescrição para a pretensão do meu constituinte, que era uma coisa que era possível no Código Civil anterior, no Código Bevilaco se admitia tantas quantas interrupções de prescrição de prescrição acontecessem\n\n[01:02:08] Diferentemente do código vigente, em que se só admite isso uma vez. Então, essas três interrupções, elas haviam sido eh não haviam sido eh corretamente apreendidas pelo acordão do TRF4, que entendia que eh se contava lá desde a primeira pista em 1960, sem parar até o ajuizamento da ação. Já teriam se passado lá os 20 anos. Porém, não. Entre 60 e 74, nós temos uma interrupção que é a mais importante em discussão aqui. Por quê? Porque eh aquele decreto, um decreto de 1941, me foge agora o número exato dele, o artigo\n\n[01:02:44] 10º diz lá que entre a desapropriação e o pagamento de indenização eh não correrão mais do que 5 anos. Caso este este prazo seja eh alcançado sem o pagamento da indenização, o decreto fica, ele caduca, né? Ou seja, eh, o decreto lá de 1960, como nunca houve pagamento espontâneo e e nem pela via administrativa da indenização devida ou desapropriado, ele caducou. E o decreto de 74, esta a primeira interrupção de prescrição que nós sustentamos aqui, que o TRF4 havia entendido que não era não é não não teria este efeito, né? Eh, então ela\n\n[01:03:24] Interrompe por uma primeira vez. Eh, depois ela interrompe por uma segunda vez lá eh pelo ingresso de pedido administrativo feito pelos meus constituintes, que foi eh não chegou ao seu termo, mas houve uma manifestação da União lá em que ela reconhece eh eh que a indenização era devida. enfim, um ato de reconhecimento de direito também tem efeitos de interrupção de prescrição. Enfim, eh mais para frente, eh eu creio que logo depois da da desta e do do problema ter sido enfrentado na via administrativa, lá uma terceira\n\n[01:04:04] Interrupção de prescrição. Eh, e aí, como corretamente reconheceu a decisão objeto aqui do agravo regimental, eh, com as três interrupções, a prescrição nunca aconteceu, né? Eh, embora a causa seja uma questão morente de direito, o relator devolveu o seu julgamento ao juízo de origem porque eh ele não havia enfrentado mérito, ele havia decidido pela prescrição desde lá da sentença originária e reconhecendo que não há prescrição, agora é oportunizado, enfim, ao juízo de origem que julgue o mérito dessa questão. De todo modo, o nosso\n\n[01:04:46] Agravo regimental aqui, e eu eh reitero as razões, as nossas contra razões, enfim, eh não comporta conhecimento porque ele se limitou a transcrever alguns trechos ali do do acordão do TRF4. não impugnou especificamente, aliás, não impugnou nem genericamente a decisão eh que deu provimento ao nosso recurso especial, pelo que reitero, não seja conhecido ou se conhecido for, seja integralmente desprovido. Esse é o nosso requerimento, desde já agradecendo a todos.\n\n**[01:05:19] Min. Sérgio Kukina (Presidente):** Pois não,\n\n[01:05:21] Dr. Thiago Pacheco, o colegiado agradece por vossa exposição, não é? E\n\n[01:05:26] Eu então passo a palavra de logo ao eminente relator, anunciando a inexistência de destaques no sistema, né?\n\n**[01:05:40] Min. Herman Benjamin:** Presidente, eh, eminentes pares, eh, caríssimo, eminentíssimo representante do Ministério Público Federal, eh, senhoras e senhores, eh, advogados, nossos servidores, eu saúdo em o Dr. Thiago Cantarin Moretti Pacheco pela pela sustentação oral. Eu vou ler apenas a ementa, mas do voto um parágrafo eh que cuida eh da preliminar de não conhecimento, que foi suscitada tanto nas contrarrazões como aqui eh pelo ilustre advogado.\n\n**[01:06:18] Min. Herman Benjamin:** Eu digo que a decisão agravada assentou-se em dois fundamentos. A eficácia interruptiva da Declaração de Utilidade Pública de 1974 e a do requerimento administrativo de 1984. A agravante pugnou ambos de forma específica. Tamanho da petição inicial não é indicação de adequação aos requisitos do Código Processo Civil. Ao contrário, eh, a prolixidade que impera hoje nos nos atos processuais no Brasil não se não encontra precedentes e nenhum outro país minimamente é preocupado com o bom uso do tempo e do papel eh dos de todos os\n\n**[01:07:13] Min. Herman Benjamin:** Os integrantes do sistema judiciário. Passo agora a leitura eh do da ementa. Eu digo que na vigência do Código Civil 16, a pretensão indenizatória por desapropriação indireta prescreve em 20 anos, trago a nossa súmula, contados do efetivo apossamento e o prazo pode ser interrompido por ato inequívoco da administração que importe reconhecimento do direito do proprietário nos termos do artigo do então eh código de 1916, artigo 172, inciso V. Sobre o Código Civil de 2002, o prazo prescricional da pretensão indenizatória por desapropriação\n\n**[01:08:04] Min. Herman Benjamin:** Indireta passou a ser de 10 anos, quando o poder público realiza obras no local ou atribui ao imóvel destinação de utilidade pública ou de interesse social. Artigo 1238, parágrafo único, e o tema 109 do STJ. Observada a regra de transição do artigo 2028 do Código Civil, que preserva o prazo vintenário quando eh em 11 de janeiro de 2003 já houver transcorrido mais da metade dele. No caso específico, iniciado o prazo em 1960 e segundo a premissa da origem consumada em 1980, aplica-se integralmente o regime de 1916.\n\n**[01:08:57] Min. Herman Benjamin:** Em qualquer dos regimes, o termo inicial é o apossamento administrativo, segundo o princípio da actio nata, e não a declaração de utilidade pública. A a caducidade da declaração anterior, nos termos do artigo 10 do decreto lei 3365, que apenas limita no tempo o poder expropriar, não reabre nem interrompe esse prazo. Finalizo dizendo que eventual efeito interruptivo decorre de nova declaração que importe reconhecimento do direito sobre a área apossada. Hipótese em que o Tribunal de Origem, com base em laudo pericial e no exame da\n\n**[01:09:43] Min. Herman Benjamin:** Cadeia dominial, assentou que o apossamento remonta no mínimo a 1960, mais antigo do que dois dos nossos integrantes. A Min. Regina Helena Costa vai dizer que ela também da nossa eh da nossa turma. Eu, infelizmente não estou na mesma categoria. Pois bem, eh, o apossamento remonta no mínimo a 1960 e que a Portaria DNER 136 de 1974 se destinou ao projeto de duplicação da rodovia executado na margem oposta ao imóvel dos autores, não alcançando a área em discussão. afirmar o contrário, que o ato abrangeu a faixa apossada e, por isso configurou\n\n**[01:10:37] Min. Herman Benjamin:** Reconhecimento do direito, exige o reexame das plantas, dos desenhos técnicos e da perícia providência vedada pela Súmula 7 do STJ. Ou seja, essa duplicação foi do outro lado e não do lado da faixa eh que margeia a propriedade. O requerimento administrativo de 5 de julho de 1984, formulado pelos próprios proprietários, não interrompe a prescrição, pois o reconhecimento apto a produzir esse efeito há de partir do devedor, nos termos do artigo 172/5º do Código Civil de 1916, já mencionado. Ademais, mantida a premissa de que a\n\n**[01:11:22] Min. Herman Benjamin:** Prescrição se consumou no mais tardar em 1980, a interrupção seria inviável. porque pressupõe prazo em curso e não haveria mais prazo em curso. E ainda que a a se atribuísse eficácia interruptiva à portaria de 1974, o novo prazo vintenário teria se esgotado em 28/11/1994, antes do ajuizamento da ação. Os recorrentes invocam o despacho administrativo de 12 de julho de 93, exclusivamente como segunda interrupção do prazo prescricional subsequente a que teria ocorrido com a portaria de 1974. afastada a eficácia interruptiva desta,\n\n**[01:12:12] Min. Herman Benjamin:** Em conclusão insuscetível de revisão, nesta instância, a prescrição consumou-se em 1980 e ato posterior não poderia interrompê-la. agravo interno provido para, reconsiderando a decisão agravada, conhecer parcialmente do recurso especial e, nessa extensão, negar-lhe provimento, restabelecendo-se o acórdão que reconheceu a prescrição da pretensão indenizatória. É como voto,\n\n**[01:12:44] Min. Sérgio Kukina (Presidente):** Pois não. E então, Min. Herman, né, e dá provimento ao agravo interno para os fins que acaba de indicar. Como disse, não há destaques no sistema, razão pela qual eu proclamo, né, esse mesmo resultado, agravo interno provido, né, para os fins indicados no dispositivo lido pelo relator. Nós queremos aqui agradecer a presença eh do Dr. Thiago Pacheco, né? Sempre bem-vindo. Um ótimo final de dia para o doutor.\n\n**[01:13:23] Min. Sérgio Kukina (Presidente):** Boa tarde.\n\n**[01:13:23] Dr. Thiago Cantarin Moretti Pacheco (Advogado):** Obrigado, excelência. Boa tarde a todos.\n\n### [01:13:25] AgInt no REsp 2.234.854/PA (Item 3 da pauta) — Base de cálculo de honorários em desapropriação\n\n**[01:13:25] Min. Sérgio Kukina (Presidente):** Boa tarde. Vamos agora apregoar o item três da ordem do dia. Trata-se do agravo interno no recurso especial 2.234.854. É do estado do Pará. E relator, sua excelência e o ministro Paulo Sérgio Domínguez. Ah, figura como parte agravante o Instituto Nacional de Colonização e Reforma Agrária. Parte agravada ou agravados agravadas Eglair Beraldini e Doralice Glória Abrantes Beraldini. Tenho aqui, ministro relator, não é, a notação de que haverá sustentação oral, não é, no interesse de nos interesses das duas partes, não é?\n\n[01:14:22] Pela pelo INCRA, né? Sustentação a cargo do Dr. André Lopes de Sousa, que já está na tribuna. Seja bem-vindo. E a pelas partes agravadas, eh, Dra. Luísa Boaventura Teixeira Brzezinski Cunha. Ah, está por vídeo, né? Seja bem-vinda, Dra. Luísa. Indago aos causídicos se dispensam a leitura do relatório.\n\n**[01:14:49] Dr. André Lopes de Sousa (Procurador Federal):** Sim, excelência.\n\n**[01:14:50] Min. Sérgio Kukina (Presidente):** Dispensa. Pois não. Excelência. Pois não. Então, nessa medida, né, vou passar a palavra ao Dr. André Lopes de Sousa, né, para que faça sua sustentação no tempo regimental de 15 minutos. Tem a palavra Vossa Excelência.\n\n**[01:15:10] Dr. André Lopes de Sousa (Procurador Federal):** Excelentíssimo presidente, Min. Sérgio Kukina, excelentíssimo relator, ministro Paulo Sérgio, em nome de quem cumprimento os demais ministros, ilustre representante do Ministério Público, Dr. Humberto, todos os colegas advogados aqui na sessão. Eh, trata-se de um um feito eh singular. A, a questão é muito\n\n[01:15:30] Peculiar e trata de honorários advocatícios, sobretudo no que se refere à base de cálculo sobre a qual devem incidir os honorários advocatícios fixados eh por ocasião do cumprimento de sentença em que o INCRA se sagra vencedor porque consegue eh eh apresentar uma conta que basicamente revela o seu acerto e, de certo modo, acolhido pela parte exequente. Eh, no ambiente do Tribunal Regional Federal de Primeira Região, a o acórdão da lavra do desembargador Leão Naves, a concepção de que o artigo 85, parágrafo 2º, rege a espécie e\n\n[01:16:15] Essencialmente aponta que deve ser naturalmente firmada a incidência à base de cálculo como sendo a diferença entre o valor principal e o que foi homologado pelo juiz. juízo, eh, conforme o que foi demonstrado pelo INCRA e acolhido pela parte exequente. Não houve divergência a respeito do valor apontado pelo INCRA, de modo que o valor principal da parte exequente equivocado a seria um referencial que imporia a diferença em relação ao valor eh homologado, firmando ali a base sobre a qual incidiriam os honorários advocatícios. Contudo, ali\n\n[01:16:55] Ainda no tribunal, eh, ministro, eh, houve a uma posição singular no sentido de que se adotou de forma excepcional o valor subsidiário apontado pela parte exequente como forma de gerar a base de cálculo para a incidência dos honorários, que na ocasião foi fixado no percentual de 10%. e a fixação eh a partir do valor subsidiário, do pedido subsidiário da parte exequente, é algo que de certo modo surpreende a norma processual, porque o legislador não deu espaço para que houvesse a manipulação eh dessa fórmula matemática consignada no artigo 85,\n\n[01:17:41] Parágrafo 2º, para de alguma forma diminuir a conta em desfavor do INCRA, no caso, aquele que foi vencedor na no no plano da discussão sobre os valores no cumprimento de sentença. argumentou-se por ocasião do julgado no tribunal que a parte exequente estaria e laborando de boa fé e sobretudo a partir de divergências que de certo modo seriam consideradas e evidentes a partir da discussão sobre os percentuais de 12 e 6% normalmente aplicados no âmbito das desapropriações eh eh eh por interesse social para fins de reforma agrária e por ocasião da da\n\n[01:18:24] Da do do julgado da ADI 2.332. E naturalmente isso foi algo extremamente eh discutido, debatido e um um um tema complexo que durou 17 anos para ser julgado. Quando foi julgado ainda restou de certo modo eh algo suscetível de ausência de clareza. Mas na essa ausência de clareza não retirou do INCRA todos os as consequências de litigar nos juízos aqui no STJ, no Supremo, sempre se valendo de boa fé e nem por isso tendo qualquer benefício no que se refere a honorários advocatícios. Ah, quando o Tribunal Regional Federal\n\n[01:19:04] Compreendeu, eh, eh, Min. Gurgel de Faria, que a incidência deveria ser a partir do pedido eh subsidiário, e aí nesse aspecto, a gente denuncia a violência, a norma do artigo 85, parágrafo 2º do CPC, assim como a do artigo 292, inciso o do CPC, o argumento da boa fé, eh, ele está se servindo, ele está se prestando a punir o Incra que se sagrou o vencedor no ambiente do cumprimento de sentença, da execução de valor, quando na verdade deveria ser o incra prestigiado. Ah, e a questão da divergência nunca poderia ser um instrumento que tivesse que ser\n\n[01:19:46] Utilizado para para fixar um elemento novo no ambiente jurídico. caso, ministro Paulo, a a a o pedido subsidiário, o legislador não decidiu assim, ele não quis, sobre qualquer argumento de ordem subjetiva ou postura que dissesse respeito ao ao exequente eh eh fixar outro parâmetro que não fosse a diferença entre o pedido principal e o valor firmado em juízo. O pedido secundário, o pedido subsidiário, não esteve dentro da teleologia da norma do artigo 85, parágrafo 2º, em nenhum momento, nem na jurisprudência desse\n\n[01:20:26] Tribunal, nem no Supremo, nem nos diversos juízos e tribunais do país, na doutrina, como fosse um elemento considerado para essa finalidade. Por isso que causa de certo modo uma estranheza ao INCRA que ele considerado vencedor na demanda, dig na na da na demanda executiva, no ambiente da do cumprimento de sentença, tivesse que arcar, já está recebendo depois de todo o esforço para para diminuir o valor que era apontado, Min. Herman Benjamin, no no valor da conta do exequente. todo o esforço, todo o trabalho da contabilidade da advocacia geral da\n\n[01:21:02] União e da supervisão feita pelos procuradores federais já foi um esforço completo e recebeu 10% por isso. Ainda assim fixar a partir do pedido subsidiário, que era significativamente inferior ao pedido de escolha, o pedido principal definido pela parte exequente. A partir exequente, não, não fosse, Min. Herman Benjamina impugnação do INCRA, não fosse, ministra Regina, a impugnação do INCRA, teria valido o valor principal, ministro Paulo Sérgio, não, não haveria discussão a respeito de boa fé, discussão a respeito de divergência\n\n[01:21:37] Sobre percentuais no ambiente das desapropriações para fins de reforma agrária por interesse social. essa discussão não estaria acontecendo aqui, né? A a e logo esse elemento subjetivo que diz respeito apenas a parte exequente não poderia nunca, por uma exigência do legislador gerar uma punição para a parte executada, no caso o Incra. Ele, na verdade, deveria ser aquele chancelado pela norma jurídica. A norma jurídica é clara, objetiva e não dá espaço para uma interpretação diferente, como aconteceu no ambiente do\n\n[01:22:18] Tribunal Regional Federal e também eh pela decisão monocrática que nós recorremos eh da lavra do eminente ministro Paulo Sérgio, que sei bem professor de processo civil, eu também sou e me sinto seu aluno, por isso que me estranhou bastante essa essa compreensão da norma e é por isso que postulo aqui uma revisão dessa dessa dessa compreensão. Eh, para apenas eh chamar atenção a dois aspectos importantes, o juízo também definiu e eh enfatizando o teor código de processo, mas julgando em desfavor do INCRA, apontando o valor subsidiário como\n\n[01:22:59] Referencial, mas não fundamentou com base nem na boa fé, nem com base na divergência. por ocasião o o o do parecer do Ministério Público foi da lavra do Dr. Brasil Pereira. Dr. Brasilino, ele fez um parecer e eu tive a oportunidade de ler o parecer e no parecer ele alavanca uma argumentação que é exatamente no sentido da norma, no sentido da prevalência da norma, no no sentido da prevalência da jurisprudência. eh cita o EREsp 616 919 de Minas Gerais da relatoria do ministro Carlos Castro Meira, mas ao final ele pede pelo\n\n[01:23:38] Desprovimento do do recurso especial do Incra e eh e também no no por ocasião do juízo de admissibilidade do Tribunal Regional Federal da Primeira Região, a desembargadora Gilda quando remete processo, curiosamente ela faz menção de que a decisão estaria em dissonância. Essa expressão ela usa no juízo de admissibilidade em dissonância com a própria jurisprudência do STJ, Min. Herman Benjamin. E é por essa razão que o Incra pugna porque pelo para que o o o o o boa fé, divergências a respeito da compreensão da aplicação de percentuais eh a título\n\n[01:24:21] De juros compensatórios que dizem respeito à subjetividade da parte exequente, muito mais a respeito da dúvida da parte exequente do que propriamente representam um elemento jurídico a ser considerado. para mitigar a situação de quem perdeu, no caso ela, seja algo objeto de revisão. É por isso que o Incra pede, ministro Paulo Sérgio, o provimento do agravo para o provimento do recurso especial. Pela atenção, obrigado, senhores. Excelência.\n\n**[01:24:53] Min. Sérgio Kukina (Presidente):** Pois não, Dr. André Lopes de Sousa, né? O colegiado agradece a Vossa Excelência pela exposição eh aqui no rumo da nossa mitigação, né, técnica da mitigação.\n\n**[01:25:07] Min. Herman Benjamin:** Presidente, eu gostaria, se possível, de ouvir a outra sustentação oral, porque eu não havia destacado, mas diante da sustentação oral, eu gostaria de pedir vista.\n\n**[01:25:25] Min. Sérgio Kukina (Presidente):** Pois não. Então, ouviremos aqui a Dra. Luísa Boaventura, que como disse, né, está por vídeo, acompanha por vídeo. Dra. Luísa.\n\n[01:25:38] Então, Vossa Excelência dispõe do tempo regimental igualmente de 15 minutos. Tem a palavra.\n\n**[01:25:50] Dra. Luísa Boaventura Teixeira Brzezinski Cunha (Advogada):** Excelentíssimo senhor ministro presidente, excelentíssimo ministro relator, na pessoa de quem eu estendo os meus cumprimentos aos demais ministros dessa primeira turma, excelentíssimo senhor subprocurador geral da República, ilustre procurador federal, parabéns pela eloquente sustentação oral, senhores servidores e demais presentes, eh, em primeiro lugar, eu quero agradecer a oportunidade de estar aqui sustentando para vossas excelências\n\n[01:26:15] Ainda enquanto jovem advogada e enquanto também terceira geração do escritório que defende esse caso. Pois bem, eh gostaria nesse primeiro momento de eh delimitar a controvérsia em alguns sentidos. Eh, em primeiro lugar, no presente julgamento, nós estamos versando, como bem sustentou o ilustre procurador federal, exclusivamente sobre o a base de cálculo dos honorários de de sucumbência no cumprimento de sentença em ação de desapropriação. É, sabemos, né, pela leitura também e que tem uma controvérsa em relação a esse percentual também dos honorários\n\n[01:26:59] Fixados que devem ser corrigidos ao artigo 27 do decreto que delimita eh em relação à ação de desapropriação, mas que está essa discussão, ela está em outro recurso especial no agravo interno nos embargos de declaração do REsp [...]259.519/DF. Então essa adequação do percentual, só fazendo essa delimitação, é de outro REsp. Esse REsp vamos tratar exclusivamente quanto a base de cálculo do os honorários de sucumbência arbitrados e também para verificar qual que foi a verdadeira extensão do do prestígio e suposta punição do INCRA\n\n[01:27:38] Sobre o percentual eh hora estabelecido. Eu falo em nome dos agravados Eglair Beraldini e Doralice Glória Abrantes Beraldini, que há mais de 20 anos são expropriados da fazenda São Jorge em Baião, no estado do Pará e que a ação tramita há mais de 20 anos. Inclusive o Sr. Eglair faleceu e sequer viu a sua verba eh paga pela autarquia. delimitada a controvérsia exclusivamente em relação à base de cálculo dos honorários de sucumbência, eu trago aqui, excelências, eh uma distinção que o ilustre procurador eh não trouxe a vossas excelências. em primeiro lugar,\n\n[01:28:18] Porque a vitória que ele gostaria de ser remunerado, na verdade não existiu. A impugnação do INCRA, el não foi a quem ensejou eh a a homologação do cálculo, muito pelo contrário, quando nós eh instauramos o cumprimento de sentença nesse nesse caso, nós tivemos uma dúvida genuína, dúvida tão genuína em relação à à ADI 2.332 que virou o tema 1429 do STF. Qual que foi a dúvida dos eh dos expropriados ou agravados que não pode ser minimizada eh no presente caso eh para eh eh gerar remuneração à suposta vitória do INC? A dúvida é que o título\n\n[01:29:06] Executivo eh executado no cumprimento de sentença, ele transitou em julgado com um percentual de 12% ao ano. Quando nós advogados nos deparamos com essa situação, nós tivemos um questionamento. O trânsito em julgado do título executivo é de 12% ao ano, mas sobreveio agora a ADI 2.332 estabelecendo que o percentual dos juros compensatórios é 6% ao ano. O que fazer nesse cumprimento de sentença? Isso virou tema de de repercussão geral, repito, do STF. O que nós fizemos então para com muita clareza, transparência e sim,\n\n[01:29:42] Excelências, boa fé no presente processo, nós apresentamos dois cálculos. O primeiro obedecendo o título executivo judicial transitado em julgado. E aqui eu faço uma observação que jamais pairou sobre esse título executivo judicial uma ação rescisória. Então, em tese, ele seria o o título principal para conduzir o cumprimento de sentença. Esse cálculo com juros compensatórios de 12% ao ano totalizou aproximadamente 26 milhões. Contudo, nós já tínhamos conhecimento da ADI 2.332. Diante disso, nós levamos a ao magistrado da época o questionamento,\n\n[01:30:15] Excelências, estamos seguindo aqui o título executivo judicial transitado em julgado de 12% ao ano, mas deixamos um pedido subsidiário justamente em questionamento a Vossa Excelência: o que fazer diante do julgamento da ADI 2.332, quando o título executivo que nós estamos executando aqui, na verdade tem um percentual de 12% ao ano? O que nós fazemos? Levamos a vossa excelência esse questionamento? Se Vossa Excelência entender por bem seguir o título executivo, seguimos com cálculo de 12%. Se Vossa Excelência entender por bem\n\n[01:30:46] Seguir a ADI 2.332, seguimos o cálculo de 6%. E foi assim que começou esse cumprimento de sentenças, excelências. Nessa toada, o INCRA apresentou sim uma impugnação. Eu ressalto que o nosso pedido subsidiário, ele calculou aproximadamente, com já os 6% ao ano, 17,8 milhões o nosso cálculo. O INCRA apresentou uma impugnação e a impugnação do Incra o cálculo foi de 15,1 milhões. Veja, sua excelência, que o cálculo homologado de 15,1 milhões é homologado, foi apresentado pelo Incra e ele foi homologado justamente porque nós no\n\n[01:31:23] Objetivo de encerrar o processo que tramita há mais de 20 anos, cujo nosso cliente faleceu e não recebeu dinheiro, com esse objetivo nós concordamos com o cálculo do INCRA para pedir que fosse expedido precatório, imigrado e a família finalmente recebesse esse valor. Mas não foi isso que aconteceu. A autarquia, ela recorreu da decisão que homologou os cálculos e pediu que fosse majorado os seus honorários para que o pedido para que para que o cálculo da base do cumprimento de sentença fosse na verdade calculado sobre os 12%.\n\n[01:31:54] Excelência, com toda a velha, o o pedido principal dos 12%, ele não foi afastado pela atuação do Incre, excelências, ele foi afastado pela ADI 2.332, excelências. E e aí sim, pela concordância dos exequentes, com o cálculo do INCRA, que saiu de 17,8 milhões dos exec dos expropriados para 15,1 milhões do do INCRA, aí sim esse cálculo que nós concordamos e para ver celeridade, para encerrar o processo, esse cálculo sim, esse cálculo nós concordamos e aí sim, nessa diferença, nesse percentual houve sim uma sucumbência do INCRA, cujo\n\n[01:32:36] Percentual ainda precisa ser adequado no outro R. Então, excelências, com a Devida Venia, eu eu peço licença aqui para dizer que a o a vitória do ela não se sagrou no pedido principal, ela se sagrou e, portanto, no pedido subsidiário. E aqui eu peço licença também para ler o a decisão agravada que o o excelentíssimo ministro relator trouxe com perfeição eh ele ratificou um contexto fático estabelecido no ainda no Tribunal Regional e trouxe o esclarecimento sobre a divergência entre esse caso e o caso que autorizou a\n\n[01:33:16] Admissão do REsp. Peço licença para ler. Abre aspas. Não se desconhece a possibilidade de que, na hipótese de acolhimento de pedido subsidiário, seja considerado principal para fins de caracterização da sucumbência. Contudo, a a finalidade dessa interpretação é a de coibir que o autor estabeleça discrepância suficiente entre os pedidos para, de maneira artificial e, em violação à boa fé processual, reduzir eventual sucumbência. Eu continuo. Esse contudo, não é o cenário, já que tanto havia divergência legítima quanto\n\n[01:33:54] Ao patamar de juros a ser utilizado, do que decorre em atenção ao princípio da eventualidade, necessidade de que a parte a presencial o poder judiciário, quanto tão logo foram apresentados os cálculos considerados acertados pela parte recorrente, os recorridos concordaram sem o estabelecimento de controvérsia e sem a necessidade de pereça judicial. Excelências, eu reforço que esse que esse que essa discussão que essa dúvida, conforme eh eh a eh trazido aqui pelo pelo brilhantemente trazido pelo ministro relator, que esse presente\n\n[01:34:27] Caso diverge dos precedentes trazidos pela autarquia no seu agravo, nos seus memoriais e também no recurso que foi que no na jurisprudência que causou a admissão desse desse recurso especial. E essa a divergência é que nos casos em que eles trouxeram para justificar a utilização do pedido principal eh como base de cálculo da sucumbência, houve da parte uma verdadeira tentativa artificial de violar a boa fé e de reduzir eventual sucumbência. e que reforço esse contexto fático de que não aconteceu isso no presente caso, ele foi\n\n[01:35:02] Ratificado pelo ministro relator aqui, mas ele foi assentado inicialmente no Tribunal Regional. E aí, excelências, é por esse motivo que nós também pugnamos pelo não conhecimento do do agravo e do recurso, porque essa esse cenário fático específico que foi assentado em todos os tribunais até agora não foi impugnado pelo INCRA. E aí, nesse sentido, nós pedimos que seja aplicado por analogia a súmula 182 do STJ, por falta de impugnação específica. E eu justifico porque que não foi impugnado. Não foi impugnado porque para alterar essa\n\n[01:35:36] Verdade fática da boa fé, da relevân da verdadeira dúvida, da genuína divergência de entendimento que o próprio STF considera que não há uniformidade na doutrina, tanto tanto é que virou repercussão geral. É por esses motivos que eles não eles não eles não enfrentaram diretamente essa premissa fática, porque se essa premissa fática fosse enfrentada também demandaria Súmula 7 e não tem como a gente mudar a verdade dos fatos. São nesses termos, excelência, que eu que nós pugnamos pelo não conhecimento do agravo interno, do recurso especial e se\n\n[01:36:12] Conhecido que não seja provido, né? São nesses temas que pedimos deferimento.\n\n**[01:36:17] Min. Sérgio Kukina (Presidente):** Pois não, Dra. Luísa Boaventura Teixeira Brzezinski Cunha, colegiado agradece por sua exposição. Ah, eu vou aqui passar a palavra, portanto, ao eminente relator, Min. Paulo Sérgio Domingues.\n\n**[01:36:35] Min. Paulo Sérgio Domingues:** Obrigado, senhor presidente. Cumprimento Dr. André e Dra. Luísa, pelas sustentações orais. Eh, bom, a questão aqui já está suficientemente posta, presidente. Eh, eu vou apenas mencionar que de fato e vou fazer essa inclusão aqui no voto, que eu acabei não pondo que essa essa questão da eh de que o trânsito emjulgado ocorreu com base nos 12% e depois com a alteração da jurisprudência da do Supremo Tribunal Federal, o que ocorreu foi que a parte apresentou esta alternatividade em relação ao percentual que seria adotado, né? e a base de cálculo seria\n\n[01:37:16] Adotada. Na verdade, eu estou sim mantendo a decisão agravada, presidente, dizendo que a situação é diversa, né, daquela que é colocado eh com pelo INCRA, né? Não se não houve um critério indevido da fixação dos honorários advocatícios, tá? Eh, então não é exatamente um pedido subsidiário, onde a parte formula diversos pedidos e em não sendo acolhido um determinado pedido ou sendo vencida em certos pedidos, os próximos pedidos que sendo acolhidos, né? Isso deve ser levado em consideração. Aqui nós estamos falando do cumprimento da sentença e não pedido\n\n[01:37:57] Da ação de conhecimento. E não estamos falando da da do pedido de aplicação de determinados critérios que deixaram de ser aplicados, né? porque o juiz não os acolheu. Aqui se trata de dizer, olha, o que é que vai ser eh apresentado, o que é que vai ser acolhido a partir dessas alterações da própria jurisprudência do Supremo Tribunal Federal? Então aqui quando se fala em boa fé, o que se quer dizer aqui é o não conflito. Se quer dizer o desejo de se obter um verdadeiro cumprimento da sentença, que é por isso que se estabeleceu\n\n[01:38:33] Sucumbência recursal, por exemplo, porque a sucumbência recursal diz respeito a o desejo ou de se fazer com que as partes eh não fiquem eh discutindo por coisas pequenas e quem o fizer será penalizado por um aumento da sucumbência. É por isso que a sucumbência na fase de cumprimento de sentença também se estabelece para evitar que também nessa fase se instaure um dissenso, um discenso artificial onde a parte pleiteia um valor muito grande e por isso a ou haja uma resistência indevida e por isso então se evita se evitando isso, se se estimula as partes\n\n[01:39:06] A apresentar um valor adequado. Então, por essa razão é que é que se busca aqui deixar claro isso, que esta boa fé é o desejo de estabelecer o verdadeiro cumprimento de sentença a partir de algo que não foi causado por nenhuma das partes. A transitou em julgado em 12%. A parte apresentou, olha, o Supremo mudou de ideia, a gente transitou 200, tá aqui o cálculo, mas se se interpretar a partir daqui o Supremo, do que o Supremo decidiu que isso se aplique imediatamente ao caso, são 6%, né? Então isso se essa é esse é o\n\n[01:39:38] Retrato dessa boa fé aqui. Se não fosse assim, a parte não ganharia nada em apresentar esse pedido alternativo. Era melhor ela brigar até o fim. Apresenta só os 12, né? Se perder, perdeu. Vai ter que pagar sucumbência mesmo. Então, se a ideia é deixar de termos a a a disputa, o prolongamento do litígio em nome da boa fé, foi isso que a parte fez. Então, creio que não é o caso, já que estamos falando de uma interpretação jurídica do 12 ou do 6, que ela disse: \"Ó, aceito dessa maneira\", né? Então, eu entendo que é o caso de tendo eles recorridos\n\n[01:40:16] Aceitados imediatamente, né? Eh, então, ã, essa divergência legítima sobre o patamar foi solucionada, né? Eh, então, logo foram apresentados os cálculos acertados, então, pela parte frequente, eles concordaram, não se estabeleceu controvérsia alguma, né, nem necessidade de uma perícia judicial, né? Então, com isso, eh, vejam, não acho que isso há de ser prestigiado e não desprezado, né? e com e eh se o trabalho do do do Incra de fazer a conta, de analisar foi grande, eh certamente maior ainda, foi o trabalho da parte ao ficar 20 anos\n\n[01:40:58] Aguardando eh o litígio, o recebimento da indenização. Acho que essa é a questão eh que ainda eh talvez vha vale a destacar. Então, entendo que não houve violação aos dispositivos alegados, eh, não tendo havido irregularidades na fixação nem do valor da causa, nem da forma como os honorários advocatios foram calculados, presidente. Então, por isso estou eh, negando provimento a grave interno. É o voto.\n\n**[01:41:22] Min. Sérgio Kukina (Presidente):** Pois não. Então, eminente relatou fazer\n\n**[01:41:25] Min. Paulo Sérgio Domingues:** Alguns acréscimos da fundamentação ao que está aqui para refletir isso que eu acabo de de colocar aqui na sessão, presidente.\n\n**[01:41:31] Min. Sérgio Kukina (Presidente):** Perfeitamente. Então, eminente relator encaminha voto, né, no sentido de desprover o agravo interno do INCRA. Ah, Min. Herman Benjamin havia sinalizado, né? Confirma.\n\n**[01:41:48] Min. Herman Benjamin:** Sim. E agora com o voto e complementado pelo ministro Paulo Sérgio, que sua excelência iria pedir vista regimental para fazer esse acréscimo, fez o acréscimo oralmente, vai incorporá-lo ao ao voto escrito e é com base nisso que\n\n**[01:42:03] Min. Herman Benjamin:** Eu peço vista.\n\n**[01:42:04] Min. Sérgio Kukina (Presidente):** Pede vista. Então, vou proclamar o resultado parcial após o voto do em relator, negando provimento ao agravo interno, solicitou vista na sequência o eminente Min. Herman Benjamin. Aguardam os demais. Ah, o colegiado agradece pelas contribuições trazidas, né, pelo Dr. André Lopes de Sousa, pelo INCRA e pela Dra. Luísa Boaventura Teixeira Brzezinski Cunha, pelas expropriadas. né? Sempre bem-vindos. Um ótimo final de dia. Obrigado.\n\n**[01:42:41] Dra. Luísa Boaventura Teixeira Brzezinski Cunha (Advogada):** Obrigada, excelência.\n\n### [01:42:43] AgInt no RMS 78.081/RS (Item 4 da pauta) — Concurso de serventias extrajudiciais\n\n**[01:42:43] Min. Sérgio Kukina (Presidente):** Pois não. Vamos aqui em sequência apregoar o item quatro da nossa ordem do dia. Trata-se do agravo interno no recurso e mandado de segurança 78.081. É do estado do Rio Grande do Sul. É de minha relatoria. Há aqui também um impedimento registrado, né, de parte do eminente Min. Gurgel de Faria. É parte recorrente Cíntia Pommerening, parte recorrida o estado do Rio Grande do Sul e também recorrido a Jeverson Luís Bottega, né? Eh, onde tenho aqui a anotação de que haverá sustentação oral, né, no interesse da\n\n[01:43:41] Recorrente, da agravante, portanto, Cíntia Pommerening. A sustentação a cargo do Dr. Jairo Lemos Neto Júnior, que está entre nós por vídeo. Dr. Jairo, seja bem-vindo. Consulto a Vossa Excelência. se dispensa a leitura do relatório.\n\n**[01:44:03] Dr. Jairo Lemos Neto Júnior (Advogado):** Dispenso, senhor presidente.\n\n**[01:44:05] Min. Sérgio Kukina (Presidente):** Pois não. Sendo assim, não é, concedo a palavra a Vossa Excelência para fazer uso no tempo regimental de 15 minutos.\n\n**[01:44:15] Dr. Jairo Lemos Neto Júnior (Advogado):** Obrigado, excelentíssimo Obrigado, excelentíssimo presidente. Eu desejo inicialmente uma boa tarde todos os integrantes desta primeira turma, bem como as autoridades, servidores, colegas aqui presentes. Excelências, eu falo em nome da Agravante, que é candidata aprovada no concurso de delegações notariais e registrais do estado do Rio Grande do Sul. O concurso em questão foi aberto em 2019, eh, quando houve a\n\n[01:44:43] Publicação do edital de sementias vagas que seriam ofertadas pro concurso público. Naquela época foi aberta a fase de impugnações e correções da lista de serventias vagas. Houve diversas impugnações que culminaram numa publicação de uma lista definitiva das serventias ofertadas no concurso. E desde o edital inaugural já era expresso de que os prazos de impugnação eram preclusivos. Após isso, as a lista de serventias, prevendo o critério de oferta de cada serventi seria ofertada pro concurso de provimento ou pro concurso de remoção,\n\n[01:45:19] Permaneceu estável por mais de 5 anos. Então, em 2024, depois de homologado o resultado do concurso e convocada a audiência de escolhas para os candidatos aprovados, um dos candidatos apresentou um requerimento de correção na data de criação de uma das serventias que alteraria a ordem que essa serventia constava da lista. O juiz corregedor que relatou o pedido à época votou pelo não conhecimento do pedido em razão da intempestividade do requerimento e da decadência administrativa e foi acompanhada pela presidente da comissão de concursos, a\n\n[01:45:53] Época corregedora geral da justiça do estado do Rio Grande do Sul. Porém, eles estaram vencidos. A comissão do concurso por maioria aprovou o pedido, determinou a reordenação daquela serventia na lista de vacâncias e que provocou um efeito cascata nas serventias subsequentes, que também mudaram a ordem delas. E houve em algumas serventias a troca do critério de oferta, ou seja, algumas serventias que durante todo o concurso foram ofertadas pro concurso de provimento, passaram a ser ofertadas pro pro critério de remoção. E daí, ministros,\n\n[01:46:27] Que nasceu o prejuízo da impetrante, que já que é candidata, que foi aprovada em terceira colocação no concurso de provimento e durante todo o concurso eh teve a sua serventia de interesse, o terceiro tabelionato de protestos de Porto Alegre, que foi uma das serventias que teve essa troca de oferta eh às vésperas da audiência de escolha. O cartório em questão, posteriormente, numa na audiência de escolhas que foi realizada, foi escolhido por pelo pelo próprio candidato que fez o requerimento de reordenação da lista, que fez a\n\n[01:46:59] Escolha sabendo que a serventia estava sub judice, aceitando os riscos dessa escolha. Enfim, ministros, no recurso ordinário, no no mandado de segurança, eh a impetrante demonstrou a impossibilidade da alteração do critério de oferta das serventias, principalmente tão tardiamente, as vésperas da audiência de escolha. Dentre os diversos eh argumentos que foram trazidos no mandato de segurança, os quais eu não vou repetir todos aqui por amor à brevidade, eh eu queria destacar o da imutabilidade da lista de vacâncias no âmbito do\n\n[01:47:33] Concurso público de cartórios. e a impossibilidade de sua alteração tardia. A esse respeito, eu queria chamar a atenção de vossas excelências sobre o conteúdo do provimento 219 do CNJ. Ele é um provimento do CNJ que foi publicado nesse ano de 2026. Ele foi apresentado no aqui no agravo interno como fato superveniente que ainda que o provimento seja posterior ao ato coator, ele apenas confirma as teses de direito aventadas pela parte impetrante desde a inicial e no recurso ordinário, excelências. Eu gostaria só de fazer alguns destaques\n\n[01:48:09] A respeito do provimento 219. O artigo primeiro, que traz diversas conceituações, ele distingue como coisas diferentes a relação geral de vacâncias. E aí o provimento traz diversas listas do que os tribunais de justiça, diversas listas não, diversas critérios que os tribunais de justiças devem observar nessa relação geral de vacâncias, que ela é permanente, ela é infinita e deve sempre ser atualizada. e ela tem um objetivo, conforme o artigo primeiro, de gestão, controle e publicidade. Então, é como se fosse uma lista cadastral e de\n\n[01:48:43] Gestão do próprio Tribunal de Justiça, né? Por outro lado, o a lista de vacâncias para efeitos de edital de concurso, ela é diferente. Ela traz as vagas serventias exclusivas na data de publicação do edital e conforme o parágrafo primeiro, expressamente não está adistrita ao método dinâmico sequencial. previsto no provimento. Esse método dinâmico eh sequencial, apenas para esclarecer, ele é esse método de alternância da do critério de oferta, né? duas para provimento, uma para remoção. Então o CNJ ele vem comolida\n\n[01:49:18] Esse entendimento de que a lista para fins de concurso público, ela possui uma natureza distinta e é justamente a lógica jurídica que a impetrante traz desde o início do mandado de segurança, excelências. E enfim, eh, especificamente a respeito da lista para fins do concurso público, o CNJ positivou algumas regras que inclusive já estavam previstas nas resoluções 80 e 81 de 2009, mas expressamente traz que uma vez decorrido o prazo de impugnação da lista do edital de concurso, o edital se consolida, abre aspas, de forma\n\n[01:49:55] Definitiva e imodificável para quaisquer fins a composição e a ordem das serventias. Ou seja, ainda que haja alguma correção a ser vista na relação geral de vacâncias, que é essa lista de eh administrativa de gestão, a lista do edital de concurso, ela é imodificável para quaisquer fim, eh inclusive para eventual correção de data de serventia, ou seja, vincula a lista do o do edital ao concurso público e aos candidatos e à comissão à comissão de concurso. A decisão agravada também na esteira do do acórdão do Tribunal de\n\n[01:50:34] Do Rio Grande do Sul, que foi recorrido, ela entendeu que a reordenação eh feita pela Comissão de Concurso seria para entender o artigo 16 da lei 8935, que prevê essa alternância entre provimento e remoção. Mas o o próprio CNJ também respondeu essa esse dilema. No artigo 4º do parágrafo 4º do mesmo provimento, ele traz expressamente que o desequilíbrio momentâneo da lista de vacância para efeitos de edital não afeta a verificação do cumprimento da regra de alternância, ou seja, eventual desequilíbrio da regra de alternância na\n\n[01:51:09] Lista de do concurso público não afeta o a regra que deve ser observada do artigo 16 na relação de vacâncias lá nessa lista eh administrativa do tribunal. Ou seja, e corrigir eventual erro material na relação de vacâncias, ela não exige alterar e desmontar a lista do edital que já foi consolidada há muitos anos. Dessa forma, ainda que houvesse a correção a ser feita, poderia ser feita na relação geral de vacâncias, mantendo-se para fins de concurso a lista que foi consolidada. E o artigo 10 do mesmo provimento prevê a aplicação\n\n[01:51:46] Dessas regras imediatas. Enfim, excelências, eu eu queria destacar esses pontos do Provimento 219. Ele, apesar de ser posterior ao coator, ele não traz uma regra inovadora em relação ao que tinha no provimento 8081, que é a imutabilidade da lista de vacâncias no concurso público. Eh, e o CNJ com essa resolução buscou evitar injustiças como a a presente, no caso da impetrante, nas quais alguns candidatos, após ter o conhecimento do resultado do concurso, após o conhecimento de sua própria colocação no concurso, possam\n\n[01:52:21] Apresentar requerimentos eh intempestivos com o fim de avaliar a possibilidade de alteração na lista de serventias ofertadas para o próprio proveito, que foi o que ocorreu. E isso sim, ministros, com todo respeito ao entendimento do Tribunal do do Rio Grande do Sul, também há decisão agravada, na visão da impetrante, seria colocar o interesse individual dos candidatos acima do interesse público, da segurança jurídica do certame e dos direitos de todos os candidatos, não a escolher, não somente escolher determinadas servintas X ou Y, mas sim\n\n[01:52:55] De terem um concurso vinculado ao edital ao quais eles se submeteram. E dessa forma, excelências, a a impetrante entende que foi demonstrada a ilegalidade do ato quator, confirmado pelo provimento do CNJ. E por fim, para encerrar, eu queria apenas destacar que com eventual concessão da segurança, não há que se falar que isso vai produzir qualquer efeito dominó ou desfazimento de outras escolhas ou de delegações. Apenas a serventia, hora em discussão, foi escolhida na sessão de escolhas na condição de sub judice, na qual quem o\n\n[01:53:27] Candidato que escolheu tinha ciência da da presente ação judicial, sendo que eventual construição de segurança não vai eh acarretar o o desfazimento de outras escolhas ou delegações realizadas sem qualquer questionamento judicial. Por isso, ministros, que espera-se o provimento do agrave interno e o provimento do recurso ordinário, reconhecendo a ilegalidade da alteração do critério de oferta. do terceiro tabelionato de protesto de Porto Alegre no concurso público de delegações notariais e regrais do Rio Grande do\n\n[01:53:56] Sul. E com isso eu devolvo a palavra ao excelentíssimo presidente. Muito obrigado.\n\n**[01:54:03] Min. Sérgio Kukina (Presidente):** Dr. Jairo Lemos Neto Júnior. O colegiado agradece por vossa exposição. Solicito a palavra, né, a eminente subprocurador geral da República, Humberto Jacques de Medeiros, que falará, né, em nome do Ministério Público Federal.\n\n**[01:54:20] Dr. Humberto Jacques de Medeiros (Subprocurador-Geral da República):** Senhores ministros, senhora ministra, muito boa tarde. Faço uso da palavra por conta da relevância da discussão e da dos fundamentos mais gravosos que eu acho que devem ser levados em consideração no julgamento do caso. É o que o Ministério Público gostaria de destacar do caso é primeiro a a natureza\n\n[01:54:45] Declaratória ou constitutiva desses ditos editais. E em segundo lugar a discussão sobre erro, a geração de direito a partir de erro. É dizer, se a administração nos termos da lei de processo administrativo chega a uma decisão de natureza constitutiva, gerando a partir dessa decisão constitutiva legítimos interesses de administrados ou servidores, isso isso é potencialmente protegido, inclusive pelo decurso do tempo. Mas estamos num campo de constituição diversamente.\n\n[01:55:37] E quando a administração no espaço da mera declaração, ela não constitui nada, ela não muda nenhuma realidade, ela exclusivamente declara alguma coisa que pré-existe, sem modificar a realidade e sem produzir qualquer efeito jurídico. Quem declara algo errado tem o dever de fazer a declaração correta. E a declaração errada não gera direito a quem quer que seja, porque é declaratório, a realidade não foi modificada pelo ato guerreado. Se declarou-se erradamente a data em que foi constituído, foi estabelecido o ofício,\n\n[01:56:30] A retificação é um dever. E esse edital se declara errado, gera o dever da sua retificação e não estabelece para a administração a possibilidade de adulterar a realidade, de constituir uma outra realidade pelo erro. Então, insiste o Ministério Público no cuidado que a bela e a e a e habilidosa sustentação do advogado parece dizer que não. Um é o edital que ordena todos os ofícios eh extrajudiciais do Estado e outra coisa o edital do concurso. Sim, isto é verdade. O CNJ diz isso no provimento. Mas daí ao CNJ ou a lei\n\n[01:57:22] Admitir que no edital do concurso o tribunal fabrique, constitua por erro uma outra realidade, é, ao ver do Ministério Público irmos por demais muito longe. A administração não tem compromisso com o erro. O erro declaratório não é constitutivo, negativo ou constitutivo. E o que a lei determina é os provimentos devem ser na ordem exata em que está foram criados os ofícios. Se houve um erro no edital, na declaração da ordem certa, é dever da administração fazê-lo. E se não o faz, aí sim teríos abuso, desvio de finalidade e ilegalidade. Mas cumprir a\n\n[01:58:11] Lei é um dever da administração. E se não se diversamente tivesse agido o ato guerreado, aí sim abuso, excesso e ilegalidade teríamos. A administração não tem compromisso com o erro. Ao contrário, tem o dever do acerto. Erros declaratórios não são erros constitutivos. Erros de quem declara uma realidade sem poder de modificá-la, essa declaração não modifica a realidade e ela pode e deve ser restaurada. Por isso entende o Ministério Público que não há ilegalidade ou abuso a serem reparados nesse caso. Muito obrigado.\n\n**[01:58:50] Min. Sérgio Kukina (Presidente):** Pois não. Agradecemos ao Dr. Humberto Jacques de Medeiros pela pelo pronunciamento, que aliás vai na mesma linha, né, do que já havia ah dito nosso Dr. José Bonifácio de Andrade, né? Ex, meu colega. Isso mesmo.\n\n[01:59:09] Foi na mesma linha. Então, eh, muito bem. Eh, como dito, né, é um caso que envolve a discussão, né, de em torno de um erro material constatado pela administração. E em decorrência desse erro, houve a a edição, não é, de uma nova lista serventias disponíveis, né, para esse concurso de ingresso, mas que também envolvia a remoção de cartários. a impetrante, né, eh, não teve êxito na instância ordinária no seu mandado de segurança que que interpôs o mandado originário, né, de competência originária do Tribunal de Justiça do Rio\n\n[02:00:01] Grande do Sul. Eu e sobreveio, portanto, o recurso em mandado de segurança. E no exame que fiz, não é, eh, por provimento monocrático, compreendi que o tribunal local eh decidiu de maneira correta, né? Vem então o agravo interno e eu na mesma linha, né, estou mantendo entendimento ah que vai, né, no sentido contrário ao que defendeu o nobre advogado, Dr. Jairo Lemos, né, a quem eu louvo pela sustentação. Eh, eu vou aqui sintetizar, me referindo aos termos da ementa, né, o raciocínio por mim construído.\n\n[02:00:56] Digo que a pretensão mandamental dirigida contrato administrativo que ao corrigir erro material existente na data de vacância de de determinada serventia ofertada em concurso público para ingresso e remoção dos serviços notariais e registrais do estado do Rio Grande do Sul, promoveu a reordenação da lista de vacâncias anteriormente consolidada, com repercussão sobre a alternância de provimento e remoção, alteração de critérios de ingresso, de diversas unidades e realização de novo sorteio das serventias subsequentes.\n\n[02:01:32] Dois, a estabilização da relação geral de vacâncias, como prevista no provimento CNJ 219 deste ano de 2026, não possui caráter de imutabilidade absoluta, devendo ser compreendida em harmonia com os princípios da cronologia real das vacâncias, da integridade dos registros e da atualização permanente das informações. 3. O artigo 2º, parágrafos primeiro e segundo do provimento mencionado no CNJ pressupõe a correta inserção da serventia na posição correspondente à sua realidade jurídica, destinando-se a preservar posição\n\n[02:02:14] Válidamente atribuída e não a convalidar erro material quanto à identificação da data ou do fato gerador da vacância. Quatro. A preclusão prevista no artigo 7º, parágrafo primeiro, desse mesmo provimento, visa impedir a rediscussão indefinida de critérios jurídicos, interpretações ou fatos controvertidos, não alcançando inexatidões objetivas passíveis de comprovação documental. Cinco. A interpretação sistemática do apontado ato normativo revela que a finalidade eh da relação geral de vacâncias é refletir fielmente o\n\n[02:02:55] Critério cronológico das vacâncias estabelecido pelo artigo 16 da Lei dos Cartórios, lei 8935. sendo incompatível com esse objetivo a perpetuação de erro material apenas em razão do decurso do prazo de impugnação. Se a consolidação da lista protege a estabilidade administrativa e a segurança jurídica contra alterações arbitrárias e impugnações intempestivas, mas não afasta o poder dever da administração de corrigir dados inexos que comprometam a fidelidade histórica e jurídica dos registros oficiais. Sete. A correção de erro material não configura\n\n[02:03:42] A alteração substancial da lista, mas simples restauração de sua conformidade com a realidade jurídica, especialmente quando demonstrado o equívoco objetivo na data de vacância da serventia. Oito. A manutenção de informação sabidamente incorreta compromete a integridade da relação geral, podendo repercutir indevidamente na ordem classificatória das serventias e na definição dos critérios de provimento e remoção. Nove. Os princípios constitucionais da legalidade, moralidade, publicidade, eficiência e segurança impõe a\n\n[02:04:22] Administração pública o permanente dever de assegurar a veracidade, exatidão e atualização dos registros e cadastros oficiais. Segurança jurídica não se confunde com preservação de erro material. A estabilidade administrativa protege situações legitimamente constituídas. não abrangendo informações objetivamente inexatas. 10. O poder dever de correção de erro material não se submete a à decadência administrativa quando inexistente invalidação de ato constitutivo de direito adquirido ou de situação jurídica favorável consolidada,\n\n[02:05:05] Tratando-se antes de mera adequação do registro à realidade jurídica. 11. De acordo com o artigo 1.021, § 1º, do CPC, constitui o ônus da parte agravante impugnar especificamente os pilares do decisório combatido, evidenciando o desacerto das decisões declinadas, das razões declinadas no julgamento monocrático. A Corte Especial, ao julgar o EREsp 1.424.404 de São Paulo, relator Min. Luis Felipe Salomão decidiu que em relação ao agravo interno manejado contra a decisão monocrática de elator, deverá a parte\n\n[02:05:46] Agravante refutar a todos os alicerces empregados no capítulo por ela impugnado sob pena de incidência do óbice previsto na Súmula 182 do STJ. Caso concreto em que a tese subsidiária suscitada no recurso ordinário deixou de ser examinada por estar ela vinculada ao próprio mérito administrativo. Tal argumento, todavia, não foi pontualmente enfrentado. Incidência do susodito enunciado sumular. Agravo interno parcialmente conhecido e nessa extensão desprovido, né? como disse na linha do que também sustentou o Ministério Público Federal.\n\n[02:06:34] Esse, portanto, é o resultado que fica aqui proclamado. Eu agradeço em nome do colegiado, né, a ao Dr. Jairo Lemos Neto Júnior pela contribuição que nos trouxe. Sempre bem-vindo. Um ótimo final de dia para o doutor. Muito obrigado.\n\n**[02:06:50] Dr. Jairo Lemos Neto Júnior (Advogado):** Obrigado. Boa tarde, excelência. Boa tarde.\n\n### [02:06:57] REsp 2.119.696/RJ (Item 5 da pauta) — Carta de fiança bancária e transação tributária\n\n**[02:06:57] Min. Sérgio Kukina (Presidente):** Vamos apregoar agora o recurso especial 2.119.696 do Rio de Janeiro. Eh, é parte recorrente Banco Santander SA, parte recorrida, Agência Nacional de Telecomunicações, também recorrida, Oi S.A. em recuperação judicial, não é? Ah, tenho aqui a anotação, né, já está entre nós, de que haverá sustentação oral pela parte recorrente, Banco Santander, sustentação a cargo do Dr. Heleno Taveira Torres.\n\n[02:07:43] Seja bem-vindo. Eh, eu consulto a Vossa Excelência se dispensa a leitura do relatório.\n\n**[02:07:54] Dr. Heleno Taveira Torres (Advogado):** Sim, excelência.\n\n**[02:07:56] Min. Sérgio Kukina (Presidente):** Pois não. Então tem a palavra pelo tempo regimental.\n\n**[02:08:00] Dr. Heleno Taveira Torres (Advogado):** Excelentíssimo senhor presidente, eh, Min. Sérgio Kukina, eh, excelentíssima Min. Regina Helena Costa, senhores ministros, eminente representante do Parquê Federal, eh senhores servidores, senhores e senhoras advogadas presentes, nós temos aqui eh um assunto de grande magnitude, excelência, nos últimos anos, desde 2020, a partir da entrada em vigor da Lei 13.988/2020, É, foram firmadas diversas execas transações tributárias em processos da maior complexidade e é indiscutível a\n\n[02:08:37] Importância desta lei de transação para o país e com a qual temos completa responsabilidade porque desde sua origem eh pugnamos pela importância da existência de uma lei com essas características. Algo que não veio previsto na lei, porém, é o que nos traz aqui, que é uma referência normativa a respeito das fianças, das garantias bancárias que estivessem vinculadas a essa as execuções ou as exigibilidades de tributos anteriores e que foram objeto da transação tributária. É exatamente este aspecto que vamos eh sobre o qual vamos nos debruçar. O\n\n[02:09:21] Artigo 12 da Lei 13.988/2020, senhor presidente, destaca com clareza que a proposta de transação aceita não implica novação dos créditos por ela abrangidos. Pontes de Miranda já dizia de há muito que a transação ela ela vem para eh uma finalidade bem marcada. Ela não extingue as dívidas. Esse é um ponto importante. A transação, ela não extingue as dívidas de modo que outra se ponha no seu lugar. E, portanto, não há novação. O próprio Pontes de Miranda já dizia isso desde sempre na doutrina, não é? Não há que se falar aqui em novação, porém tanto na\n\n[02:10:02] Transação quanto na novação, Min. Herman Benjamin, há uma regra objetiva em ambas. Se houver novação ou se houver transação entre credor e devedor, extingue-se a fiança, desobriga-se o fiador. E é aqui que nós estamos eh para eh estabelecer a importância de jurisprudência dessa corte a respeito destes aspectos. E por quê? Porque definir se o fiador da fiança bancária, após a transação celebrada eh permaneça eh vinculado a esta esta obrigação que surge agora com parcelamento, com alongamento, seria o mesmo que admitir que a transação tribut\n\n[02:10:48] Que, desculpe, que a fiança poderia ser mantida com a moratória da dívida. Afinal de contas, o que se tem efetivamente é um parcelamento, é um alongamento dessa dívida. E aí a pergunta é simples, é saber se o banco anuiu com a vontade, dado que há uma regra muito clara no artigo 819, Min. Gurgel de Faria, que a fiança dá sear por escrito e não admite interpretação extensiva. Não admitir interpretação extensiva, Min. Paulo Sérgio Domingues, é exatamente o cânone central da hermenêutica que se deve desenvolver\n\n[02:11:25] Aqui. Não se admitir interpretação extensiva significa também que há uma necessidade de se adotar aqui uma interpretação especificadora, onde a lei não estabeleceu a obrigação. Não se pode inovar com analogia, trazendo de outras formas ou de outras fontes a condição para estender aquela fiança bancária, para aquela fiança bancária, uma continuidade durante todo o período abrangido pelo parcelamento da moratória, a da da transação tributária. adotar uma interpretação eh especificadora, eu nem diria restritiva, mas as inúmeras decisões do Superior\n\n[02:12:03] Tribunal de Justiça nas Cortes, na nas turmas de direito privado, dizendo exatamente sobre essa interpretação eh restritiva das fianças bancárias, eh equivale também a reconhecer eh que na fiança bancária nós não podemos perceber que ela possa ser imputada sem uma expressa essa manifestação de vontade das partes. E o que houve aqui, excelências? A empresa Oi firma com a ANATEL um acordo. Eh, e Vossas Excelências têm acesso a isso. Eu não quero citar aqui o acordo, mas eu quero citar as páginas 500 do eh do acórdão recorrido, onde\n\n[02:12:47] Consta no acórdão recorrido justamente as referências a que as execuções fiscais foram oferecidas pelo grupo Oi, mas que a própria ANATEL, a própria ANATEL reconhece que eh a substituição das garantias deveriam ser feitas eh na nos processos judiciais, dado que no item Eh, 1.1.6 diz: \"Enquanto não ocorrer a revisão do presente termo para estabelecer a substituição das garantias, o grupo Oi compromete-se a manter todas as garantias regularmente ofertadas e aceitas em juízo.\" A preocupação clara é a seguinte: os bancos não anuíram com essa extensão,\n\n[02:13:25] Com essa continuidade. Então, aplicar aqui uma interpretação extensiva ou analógica no sentido de atribuir à Lei 13.988, a ideia de que por um ato eh vinculante ou mesmo por uma aplicação própria, né, de uma regra eh de interesse público, apenas, de que haveria o interesse público de justificar a continuidade das obrigações. Isso, sinceramente, ao nosso sentir, não pode prevalecer. E não pode prevalecer porque as próprias partes reconheciam isso nesse acordo, nesse nesse acordo como o acordão se refere. O acordo manifesta isso de forma tranquila\n\n[02:14:08] Em diversas passagens do seu texto. É nesse sentido que, ao nosso sentir, eh, a prevalecer esse entendimento, as garantias por fiança bancária vão se tornar caríssimas no Brasil. E vejam que as finanças bancárias hoje, as fianças bancárias hoje são uma forma de acesso, não é, ao poder judiciário para permitir que essas empresas, muitas vezes com cobranças bilionárias, com centenas de milhões, etc. e tal, possam efetivamente recorrer e defender os seus direitos. Esse sentido de de uma fiança bancária que simplesmente acompanha a dívida e\n\n[02:14:44] Depois se torna de forma obrigatória e vinculante, atrelada a a à continuidade durante a durante a transação tributária, foi muito bem percebida pelo eminente ministro eh Min. Gurgel de Faria, quando examinou em monocrática, no âmbito do recurso especial 2.980.136. Exatamente esse sentido de que a Lei 13.988/2020 não contém norma que imponha o fiador terceiro estranho, a relação obrigacional entre a administração pública e o devedor, a manutenção da garantia fidejussória prestada em negócio jurídico, distinto daquele que resulte\n\n[02:15:25] Da transação. Peço venha ao esse eminente ministro para citar esse voto que é imonocrático, mas logicamente trago aqui ao conhecimento para que os pares possam debater esta passagem, porque ela é exatamente a síntese de tudo que estamos aqui a defender. E agradeço a vossas excelências, claro, do eh em todos os despachos que fizemos, né, e apresentamos essas considerações de que, de fato não se justifica aqui uma lógica de especialidade da lei de transação sobre o Código Civil, porque ambos, ambas as fontes normativas, nesse\n\n[02:15:58] Diálogo das fontes que nós obrigatoriamente temos que fazer aqui, o Código Civil tem uma outra função. Ela ele rege a relação entre o fiador e as partes, mas ele não rege a relação entre o credor e o devedor. O credor que aceita uma transação com o devedor, logicamente ele precisa se acautelar de uma manifestação expressa dos fiadores sobre a continuidade daquela obrigação. Se os se a procuradoria da ANATEL não o fez, essa não é uma obrigação que se pode impor aos bancos que assumiram de boa fé a fiança bancária para uma\n\n[02:16:39] Execução, um ato de pagamento, se houvesse derrota na execução fiscal. Agora, se as execuções fiscais são pactuadas dentro de uma transação tributária, a continuação desta de eh desta obrigação assume contornos novos, assume prazos alongados, assume critérios de de eh de tratamento da dívida que efetivamente não estavam no primeiro eh negócio jurídico de de de fiança bancária. E é por isso que, sem a manifestação do fiador, não pode haver a continuidade desse fiador ao longo dessa eh dessa transação tributária. Quer se\n\n[02:17:17] Dizer o seguinte, excelências? Aqui nós não estamos atacando a lei de transação tributária, pelo contrário, nós estamos querendo reforçar o respeito e a importância dessa legislação no Brasil, a importância da da fiança bancária, porque todas as vezes que acontece acontece uma transação, pelo menos das que eu participei até hoje, os procuradores da Fazenda Nacional eh nos pedem o quê? a confirmação das fianças para a continuidade naquela transação tributária. E somente quando há uma manifestação expressa dos bancos sobre a\n\n[02:17:54] Contratação, então se chega com a carta de fiança para a transação tributária. Essa é uma formalidade imprescindível. Essa é uma uma formalidade que é exigida expressamente pelo Código Civil no artigo 819. E aí a pergunta, precisa a lei especial, a lei 13988 da transação, fazer referência expressa? Claro que não, porque nós temos um artigo expresso que é o artigo 109 do Código Tributário Nacional que diz que os conceitos, tipos e formas do direito privado prevalecem sobre a legislação tributária quando obviamente não houver termos diversos,\n\n[02:18:28] Termos especialmente tratados de forma diferente para cada caso concreto. E é nesses termos que nós reafirmamos aqui eh tudo o quanto já foi dito na jurisprudência da terceira e da quarta turma desse egrégio superior do Tribunal de Justiça, de que a a transação tributária, por exemplo, no REsp 1.374.184 não envolve eh parcelamento nem moratória de qualquer espécie, não é? E que estas obrigatoriamente extinguem as fianças. Eh, ou mesmo eh na doutrina de Orlando Gomes quando diz que transação tributária não pode prejudicar\n\n[02:19:07] Terceiros. Ela não pode ir ao encontro dos interesses de terceiro sem a sua manifestação e anuência expressa de forma objetiva. diga-se o mesmo na doutrina de Caio Tácito ou de Fran Martins quando diz que a fiança não admite interpretação extensiva e tampouco, né, afirmam um e outro, de que as na condição de fiador esses possam aceitar como regra impositiva eh de uma fonte obviamente diversa, mas que não tem disposição expressa sobre os efeitos da fiança, de que haja uma extensão, uma continuidade ade dessa fiança simplesmente porque eh se trata\n\n[02:19:50] De uma lei de uma lei especial. Não, aqui, e efetivamente já chegando para a conclusão, eu gostaria de destacar que de eh nesses termos a jurisprudência dessa corte é firme no interesse da afirmação do artigo 844, § 1º, do Código Civil, que neste caso concreto, Min. Regina Helena Costa, como Vossa Excelência já também examinou em casos anteriores, não pode admitir a continuidade indeterminada eh de uma garantia como essa garantia a fidejussória do eh das fianças. A fidej, o, o termo fidejussório é exatamente\n\n[02:20:29] Esse sentido, fides de confiança. Essa confiança tem que estar afirmada de em manifestação de vontade expressa no negócio jurídico. E é por isso que com toda eh com todas as venhas e em respeito, obviamente a ao entendimento da da Procuradoria da ANATEL, que em vez anterior se manifestou de forma clara aqui, mas todas as vênas, eu quero destacar, é uma falácia dizer que as obrigações anteriores elas prosseguem com todos os seus acessórios. Claro que não. Por quê? Porque quem os obsta essa continuidade de forma objetiva é o\n\n[02:21:05] Código Civil. é a lei maior das relações privadas, aquela que rege a fiança entre o fiador e o devedor que na relação jurídica se apresenta, né, eventualmente como devedor na na espécie. E, portanto, pedimos aqui o provimento do recurso especial. Muito obrigado, senhores presidente, senhor presidente, senhora ministra, senhores ministros.\n\n**[02:21:40] Min. Sérgio Kukina (Presidente):** Pois não. O colegiado agradece, Dr. Heleno Taveira Torres, não é, pela sustentação. Eh, aqui a presidência recebeu uma manifestação, né, de um possível requerimento para sustentar\n\n[02:21:49] no interesse da autarquia, do Dr. Fábio Monerá. No entanto, Dr. Fábio não solicitou a inscrição prévia até o início dos trabalhos, né? Temos essa dificuldade agora, eh, até até o Dr. Heleno Taveira fez a gentileza de dizer: \"Olha, já houve a sustentação, né? Logicamente que Mas temos essa dificuldade, Dr. Fábio.\n\n**[02:22:26] Min. Herman Benjamin:** É,\n\n**[02:22:27] Min. Herman Benjamin:** Presidente.\n\n**[02:22:28] Min. Sérgio Kukina (Presidente):** Sim.\n\n**[02:22:29] Min. Herman Benjamin:** Este processo é da maior relevância, mas no entanto, relevante ou não, não houve inscrição por parte da União. Nós juízes, por determinação expressa do Código de Processo Civil temos que zelar pelo contraditório, mas dever maior de zelar pelo contraditório tem as partes e especialmente a união. É lastimável que num processo, como o Dr. Heleno Taveira Torres disse expressamente na abertura da sua sustentação oral, que é da maior relevância, nós não tenhamos o contraditório estabelecido oralmente, está estabelecido nos autos. Eu, como\n\n**[02:23:19] Min. Herman Benjamin:** Juiz, deixo este meu inconformismo, cumprindo exatamente o que está estabelecido no Código de Processo Civil.\n\n**[02:23:29] Min. Sérgio Kukina (Presidente):** Só destinho que a ministra Regina quer fazer uso da palavra.\n\n**[02:23:31] Min. Regina Helena Costa:** Muito obrigada, senhor presidente. Só para anotar, senhor presidente, que isso isso quebra a isonomia, porque regimentalmente precisa fazer inscrição. Então, se nós admitimos, neste caso, teremos que admitir em outros tantos. Não podemos admitir.\n\n**[02:23:45] Min. Herman Benjamin:** Pois é, tô dizendo. Ex. Se nós admitimos neste caso, teremos que admitir em quaisquer outros em que o advogado tempo tempestivamente não tenha solicitado a inscrição. Então eu acho que,\n\n**[02:23:55] Min. Herman Benjamin:** Aliás, a união eh mais do que qualquer outra parte não pode trazer em sua defesa o fato de que está lá em Catolé do Rocha, distante, que caiu, eh, enfim, o o o mundo acabou. Não, não, não há justificativa alguma. Então, de um lado, nós temos o dever de zelar pela isonomia, perdão, pelo contraditório, mas, por outro lado, temos que zelar também pela isonomia.\n\n**[02:24:26] Dr. Fábio Monerá (Procurador Federal):** Muito rapidamente.\n\n[02:24:27] Muito rapidamente, presidente. Muito boa tarde. Muito boa tarde, senhores ministros, Min. Herman Benjamin, só para esclarecer, a Procuradoria-Geral Federal, na representação da ANATEL realizou sustentação oral neste feito no dia 20/10/2026. O motivo de do não pedido de inscrição nessa sessão foi o fato de a sustentação oral já ter sido realizada, o dispositivo ter sido inclusive proclamado e em debate a vossas eh de vossas excelências restou uma dúvida do colegiado no sentido se o dispositivo era para fins de não conhecimento do\n\n[02:25:04] Recurso ou se tratava de um julgamento de mérito, como por força do princípio da eventualidade. Eu na representação da ANATEL já havia sustentado neste feito, destacando a importância, no dia 20/10/2026 não foi feita uma nova inscrição. Até porque, Min. Herman, aprendi e vi vossa excelência falando isso para um advogado eh na corte especial quando da sua presidência. Em lugar nenhum do mundo o advogado fala depois de iniciado o julgamento. Esse é o motivo. Não, só para esclarecer isso, não vou adentrar no mérito, não vou falar das questões,\n\n[02:25:35] Mas a sustentação oral nesse feito, por favor, está registrada e foi feita no dia 20/10/2026. Com essas palavras eu agradeço\n\n**[02:25:42] Min. Herman Benjamin:** Perfeitamente.\n\n**[02:25:44] Min. Herman Benjamin:** É uma nova metodologia eh de contraditório. Faz uma vez e aí a partir daí não faz mais. Enfim, eh eh como cidadão brasileiro e como juiz, eu deixo o meu registro.\n\n**[02:25:55] Min. Sérgio Kukina (Presidente):** Dr. Fábio, que de fato, né, houve a conversão, né, em recurso especial, né, o caso foi pautado, né, regularmente. Então, pedimos aí vossa compreensão nesse sentido, mas a a sustenta, no momento pretérito, no âmbito de um agravo interno, né, o que é positivo, né, mas hoje efetivamente o colegiado compreende, né, que seria inoportuna, né, a essa fala, né, nós temos aqui a\n\n**[02:26:35] Min. Sérgio Kukina (Presidente):** Uma solicitação para que o Ministério Público, enquanto custos legis, faça uso da palavra. Eu vou franquear, como franquei agora em oportunidade anterior, né? Até porque de acordo com a lei processual, o Ministério Público fala depois das partes e, enfim, não é do nosso da nossa praxe que se exija do Ministério Público inscrição prévia para se pronunciar como custos legis, né? Então eu aqui autorizo, concedo a palavra ao procurador, né, Dr. Humberto Jacques de Medeiros, para que no tempo regimental se pronuncie.\n\n**[02:27:19] Dr. Humberto Jacques de Medeiros (Subprocurador-Geral da República):** Muito obrigado, senhor presidente. Serei breve apenas para qualidade do julgado que se aguarda deste caso. Como ressaltou o Min. Herman Benjamin, o caso é extremamente relevante. E por conta das teses sustentadas à tribuna brilhantemente pelo Dr. Taveira. Entendo que alguns pontos devem ser também levados em consideração no que diz respeito ao que chamamos diálogo de fontes. Eu entendo que o brilhante advogado fez uma carga por deveras fortes sobre uma supremacia do Código Civil, como se ele tivesse acima de qualquer eh regra jurídica, por mais que\n\n[02:27:54] Nós tenhamos sido catequisados por um Código Civil como sendo o direito e não apenas o direito civil. E esta é uma turma de direito público, tá? Que dialoga com outras turmas de direito penal e de direito privado. Eh, esses argumentos civilistas precisam ser eh olhados com carinho, tá? E para que nós não percamos a compatibilidade de toda a ordem jurídica que é una. Nesse ponto, eh, em termos de direito privado, e aí na linha do que argumenta o advogado, de fato, novação, novação não é transação. Quando temos uma nova tudo volta a\n\n[02:28:34] Estaca zero. É um uma nova obrigação estabelecida. Quando temos transação, as regras não são idênticas, não são as mesmas regras, mas há uma proximidade, mas não uma identidade entre o que é uma transação e o que é uma novação. O segundo ponto, e chegaremos, volto a isso daqui a pouco, o segundo ponto que eu gostaria de destacar é que o Código Civil é uma lei como qualquer lei, inclusive como a lei da transação do da da dos créditos da fazenda. Significa dizer que se a lei dos créditos da fazenda, da transação dos créditos da\n\n[02:29:12] Fazenda dissesse dissesse que a transação mantém as garantias e que a fiança se prorroga para a transação, isso vale acima do Código Civil, porque lei contra lei. Lei posterior revoga a lei anterior, lei especial prevalece sobre lei geral. Então, primeiramente, o Código Civil não está acima da lei da transação da transação tributária, transação administrativa. Porém, eu vou, porque esta é uma turma de direito público, eu preciso ir à lei de direito público e encontrar o fundamento pro argumento que o advogado sustenta da tribuna. E aí eu encontro\n\n[02:29:54] Este argumento no artigo 14 da lei, que diz: \"Compete ao procurador-geral da Fazenda Nacional observado disposto na lei complementar e ao secretário da Receita Federal quanto aos créditos contóprio. pois a possibilidade de condicionar a transação ao pagamento de entrada, a apresentação de garantia e a manutenção das garantias já existentes. Significa dizer que se a parte pública que está fazendo uma transação pode condicionar a transação à permanência da fiança, a contrário senso. Se não há esse condicionamento, essa fiança morre\n\n[02:30:47] Dentro da transação. Mas não é o Código Civil que tá resolvendo isso. Para mim, quem resolve isso é o artigo 14 da lei da da lei das das transações. Porque de fato o princípio geral não é o Código Civil. O princípio geral é que ninguém pode ninguém pode ser obrigado por um ato do qual não participou. Se o fiador não participa da transação, ele não pode estar obrigado por esse ato de um ato no qual ele não assinou. Mas isto é um princípio e a lei da transação poderia ter afastado. Então, ao vendo do Ministério Público, não se trata de\n\n[02:31:20] Supremacia dos institutos da inovação e da transação sobre o direito público, mas apenas um diálogo entre fontes do Código Civil e fonte de lei posterior do direito administrativo tributário, que diz que se a administração pode condicionar a transação, a manutenção das garantias, é porque a contrário senso, essas garantias não se não serão mantidas se a transação for celebrada pura, de modo puro e natural. É por esse fundamento do 14 que entende o Ministério Público que assiste em razão ao a tese sustentada de que as\n\n[02:32:01] Fianças não permanecem valendo, uma vez que para que elas estivessem mantidas, seria necessário que o procurador da fazenda, o secretário da Receita Federal tivessem condicionado à manutenção dessas garantias. E na lógica e aí sim princípio do princípio do direito como um todo, não só do direito civil. O fiador deve concordar com isso nos termos do artigo 14. Mas se o legislador público tivesse dito que a transação pública prorroga as fianças, não teríamos Código Civil a vencer a discussão aqui. É esse é esse acréscimo,\n\n[02:32:38] Essa achega que o Ministério Público gostaria de fazer nesse diálogo, porque estamos aqui numa turma de direito público e ali adiante a turma de direito privado também enfrentando eventualmente esse tipo de problema sobre inovações e transações. Muito obrigado, senhor presidente. Muito obrigado, senhores ministros.\n\n**[02:32:55] Min. Sérgio Kukina (Presidente):** Pois não, Dr. Humberto Jacques. Agradecemos pela pelo pronunciamento. Eh, eu tenho aqui, hã, a a existência de dois destaques no sistema, né? Um deles anotado pelo Min. Paulo Sérgio Domingues e outro pelo Min. Gurgel de Faria\n\n[02:33:13] De Faria, né? Por isso que vou de maneira sintética expor aqui o meu raciocínio, né? e me reservando para um debate maior adiante, né? Ah, quero aqui de início louvar a sustentação, né, de parte do Dr. Heleno Taveira Torres, no interesse da recorrente, né? E digo aqui na minha na minha ementa, né? Um, trata-se de apelo nobre manejado por instituição financeira fiadora, contra acórdão que, no âmbito de execução fiscal ajuizada pela ANATEL contra a empresa Oi S.A. em recuperação judicial indeferiu o pleito de desentranhamento de carta de fiança.\n\n[02:34:08] Dois, a aprovação do plano de recuperação judicial e a posterior transação do crédito submetem-se a regimes jurídicos específicos previstos respectivamente nas leis 11.101 e 13.988/2020, as quais preservam como regra as garantias prestadas por terceiro por terceiros e os direitos do credor em face de coobrigados e fiadores. É inviável invocar as regras gerais do Código Civil sobre novação extintiva quando a legislação específica de regência assegura a subsistência jurídica do crédito originário e das garantias a ele associadas. Quatro.\n\n[02:34:51] Permanecendo hígida a obrigação garantida e inexistindo causa específica de liberação da garantia, não há fundamento para determinar o desentranhamento da carta de fiança, sob pena de atribuir aos regimes especiais de recuperação judicial e da transação efeitos extintivos incompatíveis com a disciplina legal que lhes é própria. Recurso especial não provido, né? Portanto, essa é a minha o meu encaminhamento, né, no sentido do desprovimento do recurso especial. Eu ouço, né, aqui na como o sistema me aponta, né, a ministro\n\n[02:35:40] Min. Paulo Sérgio Domingues, em primeiro lugar.\n\n**[02:35:45] Min. Paulo Sérgio Domingues:** Obrigado, senhor presidente. Eu havia anotado destaque, né, eh, para que nós pudéssemos analisar a questão lá da admissibilidade lá atrás também, né? E houve aqui a nossa primeira apreciação quando o ministro, os os destaques eram do Min. Gurgel de Faria e da Min. Regina também naquela, naquele momento, se eu não me engano, foi em março na na sessão virtual, creio eu,\n\n**[02:36:12] Min. Sérgio Kukina (Presidente):** Agravo interno, né?\n\n**[02:36:13] Min. Paulo Sérgio Domingues:** É. E aqui houve aqui, aí houve aqui a eh o entendimento pelo conhecimento do recurso, né? operar as súmulas 5 e\n\n[02:36:22] Isso. E naquela ocasião é que creio que houve a sustentação do pelo Dr. Fábio, não é? Que adentrou o mérito do caso também, não é isso? Creio eu. E aí, quer dizer, de fato, né, não havia, creio, por sustentar novamente, mas naquele dia tinha havido a a sustentação. Eh, e eu tinha feito destaque por isso, que nós não temos eh a um precedente específico aqui da turma, né? E eu queria refletir mais porque tenho tenho processos semelhantes, tô elaborando voto também. Então foi por essa razão que fiz os destaques. Presidente, tenho medo de dizer que eu\n\n[02:36:58] Tenho processos semelhantes em elaboração, porque eu sei que o Min. Gurgel de Fariatá ouvindo. [risadas] Ai ai ai ai ai. Mas enfim, né?\n\n[02:37:10] Por horas\n\n**[02:37:10] Min. Sérgio Kukina (Presidente):** Ouvimos ouvimos então agora, né? O ministro Gurgal de Faria.\n\n**[02:37:15] Min. Gurgel de Faria:** Senhor presidente, conforme foi referido na tribuna quando da sustentação oral Dr. Heleno Torres, aproveito para cumprimentar também o Dr. Monerá para ambos que estão na tribuna. Eh, como foi referenciado, eu tenho decisão a respeito dessa matéria, eh, em sentido contrário ao que foi proposto por Vossa Excelência. Então eu também gostaria de, no caso, eh refletir um pouco mais a respeito agora dos fundamentos que são apresentados por\n\n[02:37:42] Vossa Excelência, mas irei refletir eh refletir, perdoe-me, irei fazer essa reflexão eh aguardando o voto vista do ministro Paulo Sérgio, porque ele antecipou que vai pedir, dessa vez não sou eu que vou pedir vista, não é?\n\n[02:37:56] [risadas]\n\n**[02:37:57] Min. Sérgio Kukina (Presidente):** Tem preferência.\n\n**[02:37:58] Min. Paulo Sérgio Domingues:** Na verdade, até para fazer o registro, ministro, é porque quem primeiro destacou na sessão foi o ministro Paulo, até a Dra. André, que é sempre muito diligente e cuidadosa, fez essa observação. Então, a primazia aí para o pedido de vista dele e eu irei aguardar.\n\n**[02:38:15] Min. Sérgio Kukina (Presidente):** É, não por acaso que ouvi primeiro ministro Paulo C primazia, né, do dos eu eu digo que posso fazê-lo, mas quero deixar registrado que eu sou ainda estava a fazê-lo também, [risadas] tá? Então, se os colegas estiverem de acordo, eu posso pedir vista assim,\n\n**[02:38:33] Min. Paulo Sérgio Domingues:** Ministro min presidente, jogo empatado.\n\n**[02:38:37] Min. Sérgio Kukina (Presidente):** Eu jogo empatado, né? Eu não quero não quero ficar com este débito, né? falando sobre reforma tributária, Dr. Heleno, fica com crédito e débito aqui.\n\n[02:38:50] Então, se não houver mais considerações, eu vou proclamar o resultado parcial, né, após o voto do relator. Negando provimento ao recurso especial, solicitou vista de modo antecipado o eminente Min. Paulo Sérgio Domingues. aguardam os demais, né? Ah, o colegiado agradece pela contribuição trazida pelo a Dr. Heleno Taveira Torres. Da mesma forma, Dr. eh,\n\n**[02:39:24] Dr. Fábio Monerá (Procurador Federal):** Obrigado,\n\n**[02:39:24] Min. Sérgio Kukina (Presidente):** Dr. Monerá, né? Já havia trazido a sua contribuição em momento anterior e também\n\n**[02:39:30] Min. Sérgio Kukina (Presidente):** Pela pelas considerações que nos trouxe hoje, né? Um bom final de dia a todos, sempre bem-vindos. Obrigado pelo diálogo das fontes.\n\n**[02:39:39] Min. Paulo Sérgio Domingues:** Diálogo [risadas] das fontes.\n\n### [02:39:58] AREsp 3.307.052/GO (Item 6 da pauta) — Repartição de ICMS (VAF) e usina hidrelétrica\n\n**[02:39:44] Min. Sérgio Kukina (Presidente):** Diálogo das fontes. Vamos então agora chamar o item seis da ordem do dia. Que aconteceu?\n\n[02:39:58] Ele não tá indo automaticamente, né? Item seis da ordem do dia. Eu chamo a trata-se do AREsp 3.307.052 do estado de Goiás. É relator o eminente Min. Gurgel de Faria. Ah, aqui a parte agravante, a parte agravante é é o município de Minaçu, né? Faltou cedido Minaçu. H, a parte agravada, o estado de Goiás, né? Ah, tenho aqui, Min. Gurgel de Faria, a indicação de que haverá sustentação pela parte agravante, município de Minaçu, a cargo do Dr. Nemuel Kessler Gonçalves dos Santos, que está entre nós por vídeo. Seja bem-vindo, Dr. Nemuel. Eh,\n\n[02:41:00] Consulto a Vossa Excelência se dispensa a leitura do relatório. Dr. Nemuel,\n\n**[02:41:09] Dr. Nemuel Kessler Gonçalves dos Santos (Advogado):** Dispensa.\n\n**[02:41:10] Min. Sérgio Kukina (Presidente):** Dispensa? Pois não. Sendo assim, eh, tem a palavra a Vossa Excelência pelo tempo regimental de 15 minutos para a sustentação.\n\n**[02:41:21] Dr. Nemuel Kessler Gonçalves dos Santos (Advogado):** Muito obrigado, excelência. Eminente ministro relator, eminentes ministras e ministros dessa colenda primeira turma do Superior Tribunal de Justiça. Ah, eu vou fazer um pequeno esforço do do que está em jogo eh a respeito da desse recurso, desse agrave, consequentemente se ultrapassado do recurso especial. Eh, trata-se de assunto envolvendo repartição de receita, aquela questão do 1/4 ou a cota parte do ICMS arrecadado pelo estado, que é destinada aos municípios eh da da sua do seu território. e excelências. O a questão se se define\n\n[02:42:09] A partir da leitura da Lei Complementar 63/190 em seu artigo 3º, § 1º e também, principalmente, claro, parágrafo parágrafo 14. Essa lei complementar eh define o valor adicionado eh como o valor das mercadorias saídas acrescido do valor da das prestações de serviço e deduzidos os valores de mercadorias que entraram no território municipal. num linguagem mais simples e direta, eh, mede-se a riqueza que foi efetivamente gerada naquele município no dado exercício, que é utilizado para computar essa famosa\n\n[02:42:52] Cota parte ou percentual a que cada município tem direito na repartição desse bolo dos 25% do ICMS. Nesse caso específico, nós estamos falando de um município que tem usinas hidrelétricas, que tem uma usina hidrelétrica que é a Serra da Mesa. E esse município foi afetado por uma edição da Lei Complementar 158 de 2017, que veio corrigir um um efeito que foi gerado por outra legislação ainda à época da do governo Dilma. editou editou-se uma medida provisória eh atinente a à prorrogações de concessões de de de geração de energia à época que\n\n[02:43:41] Estavam próximas de vencimento. E com isso, quem aderisse a essa a essa renovação da concessão teria os seus preços eh de de venda da energia daquelas concessionárias regulado pela ANE. Com isso, isso gerou um transtorno em municípios que estavam que eh que que essas usinas e cujas concessionárias foram eh aderiram, no caso, a a aos ditames dessa medida provisória e consequentemente também depois uma lei foi convertida em lei 12813/2013, salvo engano. Eh, me desculpe o erro da legislação caso eu tenha cometido, mas\n\n[02:44:21] Enfim. ah, pouco mais de 10% da da das usinas, das concessionárias, aliás, desculpe, eh aderiram a essa a essa legislação à época. Eh, desculpe, 10% dos municípios que abrigam usinas eh, foram afetados por essas por essa modificação. As usinas que são sediadas nesses 10% de municípios aderiram a essas a essa legislação e tiveram, obviamente, seu preço de comercialização de energia eh regulado pela ANEEL. Com isso, o a riqueza gerada nesses pouco poucos municípios caiu drasticamente, porque a a notícias que Megaw H era comercializado a R$ 120,\n\n[02:45:11] Caiu para oito. Então esses municípios tiveram problemas na no na sua repartição de receita, né, na sua nas suas receitas de CMS e com isso correram ao Senado. E em 2017 foi promulgada essa lei complementar 158 que acrescentou ao artigo terceº o parágrafo 14, que é o nosso foco aqui. E nele foi introduzido então um novo critério para regular como seria feito o cálculo dos municípios eh que tem usinas hidrelétricas. Ah, e um detalhe, excelências, a justificação, nós juntamos isso na na prova pré-constituída lá no primeiro grau, a\n\n[02:45:51] Justificação desse projeto de lei complementar eh trouxe de forma bem evidente que aquela intervenção legislativa visava corrigir a deturpação eh que ocorreu em razão daqueles municípios, poucos municípios que foram afetados pela legislação lá na época do governo Dilma. Então, esse esse parágrafo 14 trouxe eh um texto, eu vou me permita ler lê-lo aqui, é que o valor da produção de energia proveniente de usina hidrelétrica para fim de apuração do valor adicionado, né, eh corresponderá à quantidade de energia produzida\n\n[02:46:27] Multiplicada pelo preço médio da energia hidráulica comprada das geradoras pelas distribuidoras, calculado pela Agência Nacional de Energia Elétrica. Aqui a ANEEL entra mais uma vez na nessa situação. Eh, agora fazendo uma divulgação ano após ano de qual que seria o valor médio ah do do da compra e venda de energia gerada pelas distribuidoras. E aí nós temos o problema de Minaçu, porque essa intervenção legislativa aqui da lei complementar, que visava apenas corrigir eh um uma um problema gerado pela legislação anterior, expandiu o problema para os\n\n[02:47:07] Demais 90, 85, 90% dos municípios que abrigam usinas ah hidrelétricas, porque agora ao invés de se calcular a riqueza gerada nesses municípios que nada tinha a ver, como é o caso do município eh de Minaçu gerou-se também um uma redução do valor adicionado dos municípios que a gente coloca aqui no no nosso MS como não cotistas, né? Não não eh são concessionárias que não aderiram a esse regime de cotas lá de 2012, 2013. Portanto, eles continuaram eh eh comercializando a a energia. Excelência, me permita assim até esclarecer esse esse escopo\n\n[02:47:49] Aqui da do que está sendo discutido, porque eu acho que é um assunto que é um pouco mais eh raro de ser enfrentado aqui no no nesse Tribunal da Cidadania. E todos essa esses argumentos, como eu expus no argumentos e fatos e que eu expus no nosso agravo, eles estão amplamente debatidos e eu considero-os como fatos incontroversos. registrados inclusive no nos acórdãos, no tanto de no principal quanto de de embargos, declaração. Todos esses fatos estão lá narrados, tá? Então, eh agora, seguindo adiante, em primeiro grau, a segurança\n\n[02:48:29] Foi negada. Nós pedimos a não aplicação da Lei Complementar em seu artigo 3º, § 14, ao município de Minaçu, visto que lá eh não seria o destinatário dessa legislação. Então, a gente pediu a concessão da segurança para afastar a aplicação dessa legislação e que se computasse, no caso, o valor adicionado eh efetivo ou real comercializado pela usina serra da mesa naqueles exercícios que nós combatemos. A segurança foi denegada em primeiro grau. Tribunal de Justiça de Goiás manteve a sentença e rejeitou nosso\n\n[02:49:11] Embargo de declaração. E aí nós aviamos o recurso especial apontando violação do 489 ah 1022 371 do CPC e também batemos no artigo terceiro da Lei Complementar 63/90. A vice-presidência do do TJ negou o segmento com o único fundamento que seria a Súmula 7 dessa corte. eh, inclusive aplicando ela por duas vezes. E o que a gente pede aqui nessa turma é que o recurso especial seja examinado. E aí eu até trago aqui o as motivações do nosso agravo em em REsp, que o primeiro fundamento que seria reexame de provas, ele não subsiste porque, como eu\n\n[02:49:53] Disse assim, com a devida vênia, eh eh o resumo que a própria decisão faz lá no no acórdão, ela desmente essa conclusão de reexame de necessidade de reexame de prova, porque ela registra que o próprio tribunal local eh assentou a aplicação uniforme do parágrafo 14 a todas as usinas, independentemente do regime de comercialização. Então, trata-se de uma tese jurídica sobre o alcance eh dessa norma federal e foi eh que essa tese do recurso especial impugnou. os fatos necessários a a esse julgamento, eles se encontram eh estão no acordo e nenhum\n\n[02:50:29] Deles é é controvertido, como eu disse, a ementa, inclusive afirma que a usina Serra da Mesa não está submetida ao famoso regime de cotas que eu citei da MP 579/2012. E o voto, inclusive reconhece textualmente que o critério resulta eh em valores inferiores ao efetivamente praticados pela usina serra da Mesa, assim como eu expus na introdução, e que, segundo a relatoria, seria consequência da aplicação do critério de média nacional, que é justamente aquilo que a gente visa combater com o nosso recurso especial. Então aqui,\n\n[02:51:05] Excelência, o que se pede a leitura eh dessa situação e a tese é saber se a lei complementar autoriza substituir o valor real das operações por um critério de preço médio regulatório que é inclusive inferior. Eu diria que seria basicamente 1/4 do valor real do praticado pelas usinas, eh quando também essa usina não está submetida a isso que a gente nós que que nós nominamos de regime de cotas, tá? E o segundo fundamento da decisão agravada seria a negativa de prestação jurisdicional. E seria quanto ao artigos 489, 102.\n\n[02:51:43] A decisão agravada diz que a ferição desse vício encontraria óbice também na Súmula 7, eh, porque demandaria também reexame do acervo fático-probatório para definir quais argumentos seriam pertinentes à solução do litígio. E aqui nós reforçamos mais uma vez que a Súmula 7 ela não deve ser aplicada, pois para saber se houve omissão, basta colocar lá da lado as duas eh peças dos autos, os embargos de declaração e o acórdão que os rejeitou. Salvo engano, meus embargos de declaração tem 26 páginas apontando ponto a ponto onde foi eh as omissões,\n\n[02:52:18] Onde foram que ocorreram as omissões e contradições do acordo. E esse cotejo que eu sugeri revela o vício, mostrando que o acórdão de apelação eh decidiu a causa por dois caminhos que não se conciliam. De um lado, resolveu resolveu tudo no plano normativo, falando que a lei não distingue, logo não se aplicaria ah, logo se aplicaria a todas eh todas as usinas. E de outro lado, afirmou que a aplicação seletiva do critério feito pelo órgão estadual, embora mencionado genericamente, não foi demonstrado de forma eh convincente\n\n[02:52:57] Nos autos, invocou inclusive a exigência de prova pré-constituída. E dito isso, nós eh atravessamos ou pomos os embargos de declaração pedindo para que o tribunal esclarecesse quais seriam essas eh essa exigência de prova, quais seriam os documentos fiscais que foram desconsiderados e por aí vai. E porém o acórd de o acórdão dos embargos, declaração repetiu simplesmente as duas afirmações e não respondeu as perguntas que nós trouxemos com relação às omissões e contradições. Limitou simplesmente a dizer que mera alegação de de seletividade\n\n[02:53:31] Desacompanhada de prova eh préconstituída não autorizava a conclusão diversa. Então, excelências, esse aí eh é a exposição do nosso agravo. Eh, nós entendemos que o exame dessa questão não eh demanda a incursão ao acervo fático probatório. Todos os fatos e eh que nós alegamos estão sobejamente expostos, no acórdão. e nós pedimos o o afastamento desse do do da negativa de seguimento ao recurso especial e inclusive eh se superado o julgamento de mérito do recurso especial no sentido de afastar a aplicação dessa legislação eh\n\n[02:54:17] Que não deveria ser aplicada ao município de Minaçu pelo pelo que foi exposto ou subsidiariamente, aliás, em em primeiro lugar, né, devolução do do a cassação da da decisão para devolução ao tribunal, para que se analise eh o que foi pontuado no nossos embargos e declaração ou subsidiariamente a reforma do próprio acórdão para afastar a aplicação do parágrafo 14 eh do artigo 3º da Lei Complementar 63/90. Excelências, essa é a sustentação. Meu muito obrigado.\n\n**[02:54:52] Min. Sérgio Kukina (Presidente):** Pois não, o colegiado agradece Dr. Nemuel Kessler Gonçalves dos Santos pela sustentação, não é? Eu passo de imediato a palavra ao eminente relator, Min. Gurgel de Faria.\n\n**[02:55:05] Min. Gurgel de Faria:** Senhor presidente, eu inicialmente cumprimento o Dr. Nemuel Kessler Gonçalves dos Santos pela sustentação oral que foi feita. Pego até um gancho do da fala dele para fazer um registro, eh, Dr. Nemuel, que o senhor comentou que é um caso é raro, não é? Esses casos envolvendo repartição de receitas tributárias, eles não são tão comuns aqui no Superior Tribunal de Justiça, mas a a coincidência que em reunião que tive com a minha assessoria, não estou me recordando se foi na semana passada ou retrasada, mas agora a pouco, exatamente comentei como esses casos\n\n[02:55:38] Estão aumentando aqui no Superior Tribunal de Justiça. Todos devem se lembrar que há pouco julgamos um caso interessante envolvendo uma disputa sobre essa parcela do ICMS de município. Era um município onde havia a produção de de álcool e de açúcar e que na verdade esse produto era levado para uma cooperativa que a cooperativa era na capital do estado, que era em Maceió, em Alagoas e e o município dizendo: \"Olha, mas a produção é aqui, então parcela maior do ICMS tem que ser aqui.\" E a gente teve oportunidade de julgar isso\n\n[02:56:14] Não tem muito tempo. E há um outro caso que exatamente em breve deve vir eh eh aqui para exame da primeira turma, que aí eu ainda não julguei, então vou deixar de trazer os detalhes, mas que estávamos nessa reunião exatamente debatendo. Então são casos que tm chegado um pouco mais aqui no no STJ, mas nesse caso específico, como não houve nenhum eh eh digamos assim destaque, eu vou fazer um resumo a partir da ementa, eh iniciando pela alegação de negativa de prestação jurisdicional, senhor presidente, que foi no caso apresentada por óbvio, no\n\n[02:56:49] Recurso e também aqui eh trazida na sustentação oral, que aí eu no caso entendo que não está presente, né, que os vícios que são apontados, não ocorrem. Eu então observo que a alteração promovida pela Lei Complementar número 158 de 2017, artigo 3º da Lei Complementar 63 de 1990, acrescentando o § 14, instituir o preço médio da energia hidráulica, que aí eu vou passar agora só a usar a sigla PMEH, divulgado pela ANEEL, como critério objetivo e uniforme para a apuração do valor adicionado fiscal, o conhecido\n\n[02:57:27] VAF, da energia hidrelétrica na composição do índice de participação dos municípios na arrecadação do ICMS. A metodologia do PMEH aplica-se de modo indistinto e geral a todas as usinas hidroelétricas, independentemente de estarem submetidas ou não ao regime de cotas, tarifa regulada, instituído pela lei 12783/213. A instituição do PMEH pelo legislador complementar buscou recompor os critérios redistributivos da parcela do ICMS referente à geração de energia elétrica, buscando restaurar o equilíbrio sistêmico na distribuição das\n\n[02:58:04] Receitas tributárias entre os municípios. Eh, com essas breves considerações, eu estou conhecendo do agravo e conhecendo também do recurso especial, mas negando-lhe provimento. É esse o brevíssimo resumo do meu voto, senhor presidente.\n\n**[02:58:17] Min. Sérgio Kukina (Presidente):** Pois não, senhor Min. Gurgel de Faria, né? Conhece do agravo para conhecer do recurso especial, mas é ele negar provimento. Não vejo destaques, né, no sistema. Então eu proclamo, nos termos do voto do relator, agravo o conhecido para conhecer do recurso especial e negar-lhe provimento. Colegiado agradece Dr. Nemuel Kessler Gonçalves dos Santos pela vossa presença, contribuição que nos trouxe. Sempre bem-vindo. Um ótimo final de dia. Até logo.\n\n**[02:58:51] Dr. Nemuel Kessler Gonçalves dos Santos (Advogado):** Muito obrigado, excelência.\n\n### [02:58:53] REsp 2.009.910/DF (Itens 7 e 8 da pauta) — CFEM: base de cálculo e prescrição\n\n**[02:58:53] Min. Sérgio Kukina (Presidente):** Boa tarde. Agora aqui fechando o bloco das sustentações orais. Eh, eu vou apregoar o o recurso agravo interno no recurso especial 2.009.910 do Distrito Federal. É um feito de minha relatoria. Neste mesmo processo, né, no REsp que mencionei, há dois agravos internos, né? Ah, o primeiro deles é parte agravante o Departamento Nacional de Produção Mineral. Parte agravada, Mineração Corumbaense Reunida S.A., não é? Eh, e no segundo agravo, não é, dentro dos mesmos autos, é figura, é parte agravante aí, Mineração Corumbaense Reunida S.A. S, né? Parte\n\n[02:59:57] Agravada. Departamento Nacional de Produção Mineral. Eh, eu tenho aqui indicação de sustentação oral, né, no agravo interno interposto pela Mineração Corumbaense Reunida S.A.. Sustentação oral no interesse da Mineração Corumbaense Reunida S.A. a cargo do Dr. Eric Diniz Casimiro, né? seja bem-vindo, já está na tribuna. E no outro agravo interno, que é o agravo interposto pelo Departamento de Nacional de Produção Mineral, né, a indicação de sustentação oral pela Dra. Camila Gambarra Moreira, né, já se encontra presente, seja bem-vinda também, né?\n\n[03:00:47] Eh, eu vou convidar a que faça uso da palavra o Dr. Eric Diniz Casimiro, que falará no interesse da agravante Mineração Corumbaense Reunida S.A. Tem a palavra, Dr. Eric, pelo tempo regimental de 15 minutos.\n\n**[03:01:15] Dr. Eric Diniz Casimiro (Advogado):** Muito obrigado, excelentíssimo senhor ministro presidente e relator, Min. Sérgio Kukina. Boa tarde. Também cumprimento os demais integrantes da desta turma, ilustre representante do Ministério Público.\n\n**[03:01:25] Min. Sérgio Kukina (Presidente):** Dr. Eric, só abrindo o parênteses, desculpe, né? Vossa Excelência estará falando no interesse da sua cliente enquanto agravante e também no recurso da parte adversa, né?\n\n**[03:01:35] Dr. Eric Diniz Casimiro (Advogado):** Perfeitamente.\n\n**[03:01:40] Min. Sérgio Kukina (Presidente):** Interposto pelo Departamento Nacional de Produção Mineral. Ah, sim. Para que fique bem claro, né? Desculpe, eu farei uso da palavra apenas uma vez. Fique tranquilo.\n\n**[03:01:48] Dr. Eric Diniz Casimiro (Advogado):** Perfeitamente. Então, muito obrigado.\n\n[03:01:50] Então, renovo os cumprimentos e vou direto ao ponto. Eh, como a decisão foi por parcial provimento, então se justifica aqui os dois agravos internos em cada um, buscando em sua medida a reforma na parte que lhe interessa ao cliente, né? Estamos em discussão, nesse caso, excelências, de uma cobrança de diferenças envolvendo a compensação financeira por exploração mineral chamada de CFEM, né? Aquela a remuneração que é é devida à união por pelo produto minerário. E há dois pontos envolvidos no recurso especial que é do\n\n[03:02:28] Departamento Nacional de Produção Mineral. Eh, o primeiro capítulo é prescrição. Discute-se então qual a o normativo aplicável para para se definir a prescrição, o prazo prescricional para essas cobranças. E o segundo capítulo é em relação a a um pouco do mérito dessas notificações. Entende-se aqui se discute qual é a dedução devida para se apurar o valor eh correto de CFEM, que a partir de então vou vou usar a sigla, fica mais fácil. eh se a instrução normativa eh editada pelo departamento no ano 2000, a instrução normativa número seis eh deve\n\n[03:03:10] Ser aplicada ou a lei eh que dá suporte a essa instrução normativa? Quanto ao primeiro capítulo, organizando as ideias aqui da sustentação, envolvendo a prescrição, eh adiantamos que a deção agravada mantém o o prazo prescricional definido na no acórdão do TRF da Primeira Região, que é de 5 anos. Eh, a única distinção que o Vossa Excelência, o ministro eh Kukina traz na sua decisão é que enquanto o TRF aplica o decreto 20910, que é a a regra geral do prazo de 5 anos para todo período, Vossa Excelência traz atenção uma\n\n[03:03:49] Jurisprudência eh já pacificada aqui no STJ de que a partir da edição da lei que regula a a a remuneração patrimonial sobre os bens da União, a lei de 989636 se aplica essa norma que tende-se a ser um pouco mais específica. Nós não vamos adentrar muito nesse ponto, por mais que a a minera a mineradora não concorde com esses fundamentos, ainda acredita que o o decreto 20910 é mais justificável, mas o prazo é o mesmo, né? Muda-se a norma, mas tanto na lei nova quanto na anterior geral, a a discussão é a mesa, é 5 anos.\n\n[03:04:31] Então a gente eh eh parte do de uma de uma fala que, digamos assim, controversa de que são 5 anos a partir eh dos 5 anos anteriores, as notificações estaria cobertado pela prescrição. E quanto a isso, a a parte agravante mineradora não discute, né? A notificação foi no ano de novembro de 2003. Então, Vossa Excelência na decisão agravada faz um recorte que a partir de novembro de 98, período anterior prescrito, aplicouos 5 anos. Nós não questionamos esse ponto e se for necessário alterar o normativo, mas o prazo prescricional é o mesmo. O\n\n[03:05:09] Que nos interessa mesmo é o segundo capítulo, é o mérito, é a discussão dessa diferença. Qual que é a questão aqui que vale a pena? Eh, uma reflexão da turma. O departamento editou no ano 2000, essa instrução normativa número seis que a pretexto de regulamentar a lei da CEFM de qual era a dedução devida para definir a base de cálculo dessa compensação financeira, a instrução normativa, a nosso ver, foi além do que a lei permitiu. A lei é a 8001 de 90. O artigo 2º dessa lei, até repetido no decreto 1 de 91, lá no artigo 14, inciso\n\n[03:05:55] 2, define que a CFEM vai incidir sobre o faturamento líquido da receita de vendas, que abre o aspas, excluídos os tributos incidentes. Então, é, é possível pela lei e pelo decreto deduzir os tributos incidentes sobre a comercialização do produto mineral. Tributo incidente é tributo pago. Essa é a discussão, porque vem a instrução normativa no ano 2000 e altera essa expressão tributos e incidentes para uma outra frase. Abro aspas, qual é a frase contida na instrução normativa? é possível a exclusão dos tributos efetivamente apurados\n\n[03:06:41] Conforme escrituração fiscal, ou seja, saldo que sobra depois de abatidos os créditos. fazendo uma comparação simples, um exemplo até simplório pra gente explicar. Se vendeu-se R$ 100 de produto mineral, incidiu hipoteticamente R$ 12 de CMS nessa operação, a empresa mineradora vai recolher depois de abatido o seu crédito. Se ela teve ali desses R$ 12, R$ 8 de crédito, ela recolhe RCO. A instrução normativa pede para deduzir só os cinco, não os R$ 12 que incidiu sobre essa operação. Então, veja, excelências, a a semântica aqui faz traz\n\n[03:07:32] Um resultado prático concreto que alarga a base de cálculo da CFEM. Enquanto a lei fala em tributos incidentes, a instrução normativa fala em tributos efetivamente apurados, recolhidos. Então agora, mas se a instrução normativa se distancia tanto da da norma da lei, qual o fundamento da decisão agravada para corrigir o acórdão do TRF da Primeira Região, que fazendo essa comparação entre ato infralegal e lei, chegou à conclusão que nesse nesse dispositivo o ato eh infralegal realmente extrapolava o que a lei teria permitido.\n\n[03:08:13] Vossa Excelência, Min. Sérgio Kukina, se apoia num precedente, apoiou-se num precedente do ministro, saudoso Min. Teori Zavascki, o Recurso Especial 756.530, que nesse julgado aqui da primeira turma, o ministro Teoria Vasque, como relator acompanhado unanimemente pela turma faz uma análise dessa mesma instrução normativa em que se discutia a legalidade dela em face da lei, mas analisa um outro dispositiv da instrução normativa envolvendo a possibilidade de dedução de despesas com transporte com frete. Discutiu-se lá naquela ocasião se\n\n[03:08:51] Era possível deduzir da base da CFEM as despesas de transportes internamente ali na mineradora ou só aquela despesa de transporte na etapa final de comercialização. e o ministro e a turma concluiu que a instução normativa, ao permitir a dedução apenas do da despesa de transporte lá no final da operação, estava de acordo com a lei. Entendeu-se que naquela naquele dispositivo a instrução normativa era legal, mas nada se tratou ali de dedução tributária, que é um outro inciso, um outro dispositivo dessa instrução normativa. Mas,\n\n[03:09:27] Infelizmente, devido ao volume de processos que que chegam a esta corte, sabemos a realidade fática, né, a vida como ela é aqui no no Superior Tribunal de Justiça, isso às vezes precedentes que eram restritos a uma circunstância acabam sendo estendidos para outras outras hipóteses. E isso ocorreu na segunda turma em agravo interno sobre a relatoria do Min. Mauro Campbell Marques há julgados que fala: \"Não, a instrução normativa número 6 do ano 2000 do DNPM é legal e estende pra situação de dedução tributária com base também no precedente\n\n[03:10:07] Do ministro de teoria que só tratou de frete. Então, a nosso ver, é uma questão inclusive de leading case. A necessidade do STJ enfrentar num precedente em que haja efetivamente o debate. Se essa instrução quanto ao dispositivo de dedução, de definição da definição do da dedução tributária sobre a base de cálculo da CFEM, ela extrapola ou não a lei que ele dá suporte? ou o Departamento Nacional de Produção Mineral foi além ao editar essa esse ato infralegal e acabou eh reduzindo onde a lei não reduziu. E essa\n\n[03:10:48] Questão podemos eh informar a a aos senhores ministros que está realmente em aberto e em ebulição ainda na jurisprudência sobre a questão da dedução tributária na base da CFEM. Inclusive, eh, levamos a conhecimento do Min. Sérgio Kukina em audiência eh que no ano passado, também de relatoria do Min. Sérgio Kukina, houve o provimento de um recurso especial de uma mineradora que discutia que levou ao acordo, ao Tribunal Regional Federal da Primeira Região, exatamente a a importância de fazer esse cotejo entre as expressões\n\n[03:11:24] Constantes entre a lei e a instrução normativa. E Vossa Excelência deu provimento pelo art. 1.022, por entender altamente relevante, não era superada essa matéria e aqui ainda na jurisprudência do STJ e devolveu para o Tribunal Regional Federal da Primeira Região reapreciar e ainda estamos aguardando a definição desse ponto lá na na segunda instância. apenas para registro, estou falando do AREsp 2.187 68, que até já transitou em julgado eh quanto a essa esse provimento pelo 102. Então, excelências, entendemos que eh é\n\n[03:12:02] Importante que a primeira turma eh se entender por direito, afete a primeira sessão para analisar efetivamente a a legalidade dessa instrução nesse aspecto da dedução tributária. Eh, e que não é possível se apoiar num precedente que tratou de um outro um outro tema, no caso esse precedente do ministro Teori, eh, eh que falou sobre frete. E aqui até um registro, Min. Sérgio Kukina, e na decisão de Vossa Excelência, a decisão agravada, o o Vossa Excelência cita, além da decisão do Min. Sérgio Kukina, outros acódem em\n\n[03:12:37] Agravo interno, agravo regimental do Min. Mauro Campbell Marques, eh, sob a a o fundamento de que isso já se era uma questão resolvida na jurisprudência, fizemos o tivemos o cuidado de abrir um por um desses precedentes citados. Um trata de água mineral, custo de embalagens dessas águas minerais. Outros falam também de despesa, dedução de despesa de frete e outros aplicam Súmula 7, não enfrentam a matéria. Então, a nosso rigor, é importante que a a primeira turma, eh, como tem feito em tantos outros casos relevantes, avance\n\n[03:13:14] Sobre o mérito e defina e pacifique essa questão que já percorre eh muitas muitas demandas nos TRFs, especialmente TRF da primeira e sexta região. Então, com essas eh manifestações, eu concluo, excelência. A a agravante, ela não pede que a turma reveja o precedente do do ministro de Teori sobre frete, muito pelo contrário, é que respeite o texto da lei no ponto em que nenhum precedente desta corte examinou efetivamente, né? que requer o provimento do agravo interno da mineração corbaense para negar\n\n[03:13:48] Provimento ao recurso especial do departamento e manter esse acórdão do TRF da Primeira Região, que concluiu que a dedução do ICMS incidente sobre a comercialização é diferente de exigir da dedução apenas daquele efetivamente recolhido. Muito obrigado.\n\n**[03:14:09] Min. Sérgio Kukina (Presidente):** Pois não. Eh, Dr. Casimiro, colegiado, agradece por vossa exposição. Eh, doutora Camila Gambarra, eu vou solicitar que Vossa Excelência aguarde por um instante, né, até que eu me pronuncie nos dois casos. Se houver necessidade, Vossa Excelência pode fazer a consideração que houver, né? Eh, eu vou me deter aqui no primeiro agravo interno, que é exatamente o da mineradora, né, da na Mineração Corumbaense Reunida S.A.. E e de fato, né, tive oportunidade de receber em gabinete, né, Dr.\n\n[03:15:03] E que me fez algumas ponderações, né, desde a consideração de que precisaríamos reavaliar aquele primeiro julgado, né, em que relator o saudoso Min. Teori Zavascki, né, e depois os que se seguiram, né, e também Vossa Excelência ponderou essa questão de que eh não feito né? De outra parte, eu havia sim acolhido parcialmente o recurso, né, entendendo haver violação ao art. 1.022, na percepção de que realmente o tribunal local não teria atendido, não é, o que posto no conteúdo dos aclaratórios opostos na origem, né, sem, no entanto,\n\n[03:16:01] Ah, firmar entendimento sobre a questão, né, apenas para fins de efetivo prequestionamento, né, determinou-se a devolução à origem, né, então para que fique, né, bem delineada a situação posta, né, mas aqui examinando o o agravo interno, né, da sua cliente, eh, avaliei, considerei todos esses aspectos aspectos, mas ainda assim estou em linha, né, de que de que não não vejo, né, não vejo essa alegada colisão, né, entre a instrução, entre o ato infra, né, e a lei, né, eh, a instrução normativa 6/2000, né, e continua louvando na\n\n[03:17:02] Jurisprudência. Trago julgados, né, da primeira sessão, ah, inclusive julgado de lavra do eminente Min. Gurgel de Faria, né, nesse sentido de que de que não há esse decotamento da base de cálculo que é reivindicado, né, pela mineradora, né? Então, nessa medida, eh, eu estou trazendo aqui, né, eh, entendimento no sentido do desprovimento do agravo interno, né, da mineradora no tocante ao agravo interno da do departamento nacional, né, de com relação a esse a esse recurso, né, do Departamento Nacional de Produção.\n\n[03:17:54] Mineral. Eu estou aqui acolhendo, não é, por entender também na linha da jurisprudência que a lei superveniente eh favorece, né, a compreensão do ente público, né, no sentido de se dilatar, enfim, esse prazo prescricional, inclusive com relação a casos já em andamento, a feitos já em andamento. E eu havia na monocrática restringido, né, a ao meu olhar apenas a no recorte do decreto 20.910, né? Então agora eu achei por bem, né, em acolher o agravo interno do Departamento Nacional, né, para a ele também dar provimento, né? Eu\n\n[03:18:47] Não observo destaque, né, de parte dos pares. Então eu vou proclamar, né, a doutora jáciente do resultado, né, eu vou proclamar então em relação a ao agravo interno, né, da Mineração Corumbaense Reunida S.A.. O colegiado, nos termos do voto do relator, a unanimidade desprovê esse agravo, né? E com relação ao agravo do Departamento Nacional de Produção Mineral, o colegiado também a unanimidade nos termos do relator, a ele dá provimento, né? Eu agradeço em nome do colegião.\n\n**[03:19:26] Dra. Camilla Gambarra Moreira (Procuradora Federal):** Só uma palavra. O que a o departamento desejo que hoje é a ANM é só que conste que continua devido o período posterior.\n\n**[03:19:36] Min. Sérgio Kukina (Presidente):** Posterior, né?\n\n**[03:19:37] Dra. Camilla Gambarra Moreira (Procuradora Federal):** É, é só isso.\n\n**[03:19:38] Min. Sérgio Kukina (Presidente):** Exatamente.\n\n**[03:19:40] Dra. Camilla Gambarra Moreira (Procuradora Federal):** Obrigada, ministro.\n\n**[03:19:45] Min. Sérgio Kukina (Presidente):** aqui na ementa inclusive do julgado, né, eu trago a essa essa circunstância de forma explícita, né, os termos solicitados, né? Então eu agradeço ao Dr. Eric e à Dra. Camilla, né, pela presença, pela contribuição. Bom final de dia, né? Sempre bem-vindos. Muito bem, vamos agora ao bloco dos votos vista. Nós temos aqui uma dificuldade, né, de tempo. Temos alguns casos ainda na pauta, né? Não teremos condições efetivamente de apreciar a todos, né?\n\n[03:20:31] Já antecipo que alguns deles serão adiados para a sessão seguinte, eh,\n\n[03:20:41] Para 15 de dezembro, é a próxima e última sessão do ano, né? Eh, Min. Gurgel de Fariatem necessidade de se retirar nos próximos minutos, assim como o ministro Paulo Sérgio e eu. Temos compromissos fora do gabinete, mas procuraremos aqui pensar alguns casos que nos possibilitarão adiantar, né?\n\n### [03:21:05] AgInt no AREsp 3.005.181/DF (Item 24 da pauta) — Pedido de vista (segredo de justiça)\n\n**[03:21:05] Min. Sérgio Kukina (Presidente):** Eu vou então com a licença dos pares lá no bloco das dos destaques, vou trazer aqui o item 24, né? O item 24 é um feito ah de relatoria do Min. Gurgel de Faria, né? Nesse item 24, tenho aqui a sinalização, não é, de que o ministro\n\n[03:21:30] Paulo Sérgio pedirá vista. É isso, né?\n\n[03:21:34] Eu passo a palavra para o Min. Gurgel de Faria, apenas para que anuncie o resultado, né, desse\n\n**[03:21:40] Min. Gurgel de Faria:** Pois não, presidente. Eu estou negando provimento ao agravo interno e deixando o eventual debate para quando o ministro Paulo Sérgio apresentar o voto vista.\n\n**[03:21:55] Min. Sérgio Kukina (Presidente):** Perfeitamente. Então eu proclamo, né, o resultado parcial após o voto do relator, dando negando provimento ao agravo interno, solicitou vista na sequência o eminente Min. Paulo Sérgio Domingues aguardam os demais, né?\n\n### [03:22:14] AgInt no REsp 1.499.833/PE (Item 18 da pauta) — Acórdão de conformação a repetitivo\n\n**[03:22:14] Min. Sérgio Kukina (Presidente):** Vou chamar agora no bloco dos votos vista o item 18, tá? o item 18, eh, que é de minha relatoria, tá? Esse item 18 é o é o seguinte caso.\n\n[03:22:28] Agravo interno no recurso especial 1.499.833, é do estado de Pernambuco, é agravante Usina Petribu SA, parte agravada União, né? A certidão da sessão pretérita retrata o seguinte. Após o voto do relator, negando provimento ao agravo interno, pediu vista antecipada o Min. Gurgel de Faria. Aguardam os demais. O Min. Gurgel de Fariatem a palavra.\n\n**[03:23:02] Min. Gurgel de Faria:** Senhor presidente, aqui eu vou fazer um voto.\n\n**[03:23:05] Min. Sérgio Kukina (Presidente):** Pois não, presidente. Eu agradeço e aqui eu vou fazer um resumo do voto\n\n**[03:23:09] Min. Gurgel de Faria:** Esclarecendo que eu pedi vista para verificar se o caso presente coincidiu com agravo interno no agravo em recursos especial 1.238.838 de Minas Gerais. Até a Min. Regina Helena Costa tinha feito a sugestão de eu examinar com base nesse nesse recurso, eh, porque havia ali algumas características que pareciam que efetivamente seriam iguais. E aí eu digo que naquele processo apresentei voto vista divergindo, eh, no caso apresentando divergência com o relator que também era o Min. Sérgio Kukina, quanto ao reconhecimento da\n\n[03:23:43] Prejudicialidade de recurso especial fundado na suposta conformidade do acórdão recorrido com tese repetitiva. Se as situações fossem iguais, a coerência exigiria que eu reiterasse aquela posição. Adianto, porém, que os casos não se assemelham. No agravo interno já referido, que é lá de Minas Gerais, o recurso especial impugnava de apelação comum que não havia passado por juízo de retratação. Naquela situação, a vice-presidência do Tribunal de Justiça de Minas inadmitiu recurso com base no artigo 1030, inciso 5 do CPC, por\n\n[03:24:17] Incidência da Súmula 7, e a parte interpôs o agravo do artigo 1042. Sustentei na ocasião que esse caminho abria a jurisdição dessa corte e que não havia base legal para declarar o recurso especial prejudicado. Aqui a hipótese é diferente. O STJ determinou em dois momentos a devolução dos autos origem para juízo de retratação. primeiro para os fins do artigo do tema 613 do STJ e depois para adequar ao tema 826 do Supremo, sendo que o recurso especial aqui interposto ataca o próprio acórdão de conformação. Como visto acima, após o\n\n[03:24:53] Julgamento do tema 826 em repercussão geral, a vice-presidência do tribunal devolveu os autos ao pleno para o reexame do artigo 543C, ainda sob do CPC de 73. Porém, o pleno do regional não exerceu a retratação em relação ao tema 826 e manteve o julgado em que fez a adequação ao tema 613 do STJ. A lei processual atribui essa adequação ao órgão julgador de origem. Eh, uma vez, e aí eu digo aqui quais são os dispositivos, tanto do CPC de 73 como de agora. Uma vez realizada a retratação, como no caso, a discussão sobre a\n\n[03:25:30] Aplicação da tese se encerra na origem, sob pena de esvaziar a função racionalizadora do regime de repetitivos. E aí eu trago aqui a\n\n[03:25:38] Questão de ordem no agravo eh 1.154599 de São Paulo da Corte Especial. Transcrevo aqui esse julgado. Eh, no caso, transcrevo também outros julgados nessa mesma linha. E volta ao meu texto, dizendo: \"O traço distintivo, portanto, é a natureza do acórdão.\" No agravo de Minas Gerais, já referido, volto a lembrar, foi preferido um acordão comum que chegou ao STJ pela via do artigo 1042, enquanto aqui o acórdão realizou a conformação. Essa distinção já havia sido percebida no campo mineiro, no caso mineiro, perdoe-me, que\n\n[03:26:14] Tratei como hipótese diversa da que agora se apresenta. No caso dos autos, agravante sustenta que o regional voltou a examinar a prova do prejuízo. Essa, porém, é exatamente a questão que o tema 613, que provocou a retratação disciplina, a exigência de prova efetiva do dano como condição para a indenização. O recurso busca, na verdade, rediscutir a adequação feita na origem e, por isso não comporta conhecimento. Registro, contudo, que divijo parcialmente da fundamentação do relator em apenas um aspecto. Não subscreva a afirmação de que as\n\n[03:26:47] Discussões sobre aplicação de repetitivo se encerram em qualquer caso na instância de origem. Teve aquele caso de Minas que e outros que estão aparecendo que às vezes eu faço destaque, sabe? Ministro Cuquino, eu entendo que isso ocorre quando o recurso ataca acórdão de conformação ou decisão que nega seguimento com base no artigo 1.030, inciso V, mas não quando o recurso chega ao STJ pela via do artigo 1.042 contra acórdão comum. faço esse registro para diferenciar bem essas duas situações que eu desde o início do meu\n\n[03:27:18] Voto que eu procurei resumir eh no caso a presente. Então é com essas considerações que por fundamentos parcialmente divergentes eu acompanho o relator e nego agravo interno.\n\n**[03:27:30] Min. Sérgio Kukina (Presidente):** Pois não, Min. Gurgel de Faria, né, acompanha negando provimento com a observação, né, alusiva ao caso do 1042. Uma observação bastante prudente, né? Algum colega tem observação, ministro Agina?\n\n**[03:27:45] Min. Regina Helena Costa:** Eu só queria dizer, senhor presidente, que eu também vou acompanhar Vossa Excelência, mas eu as ponderações do Min. Gurgel de Faria, eu gostaria de aderir também a essa fundamentação parcialmente divergente. Eu gostaria aqui de registrar isso também, né? Não, eu vou acolher esse esse aspecto, né, que faço inserir de acordo minha minha decisão,\n\n**[03:28:09] Min. Sérgio Kukina (Presidente):** Né? Obrigado.\n\n**[03:28:10] Min. Sérgio Kukina (Presidente):** Perfeito.\n\n[03:28:11] Algo mais, algum colega?\n\n[03:28:14] Então eu proclamo, né, a o colegiado nos termos do do voto do relator, a unanimidade negou o provimento ao agravo interno, com a observação posta, né, no último parágrafo do voto do Min. Gurgel de Faria, acolhida também por este relator, né, relativo ao 1042 do CPC. Vamos aqui, ministro Gelu 19:20. Esses\n\n**[03:28:47] Min. Paulo Sérgio Domingues:** O item 19\n\n**[03:28:49] Min. Sérgio Kukina (Presidente):** Pode ser.\n\n**[03:28:50] Min. Gurgel de Faria:** Eu tava por conta do Min. Gurgel de Faria, saí que selecionei esses caras.\n\n**[03:28:54] Min. Regina Helena Costa:** Ah, então tá bom. Porque tem esse é um é um que eu tô aderindo à divergência que ele apresentou. Eu nem vou falar, nem vou ler o voto.\n\n**[03:29:00] Min. Sérgio Kukina (Presidente):** Ah, é\n\n**[03:29:01] Min. Regina Helena Costa:** Se se for se quiserem. Não, também.\n\n**[03:29:03] Min. Sérgio Kukina (Presidente):** Qual número se derem?\n\n**[03:29:05] Min. Regina Helena Costa:** É o item 14.\n\n**[03:29:07] Min. Sérgio Kukina (Presidente):** 14. Então, mas por hora, então eu vou eu vou apregoar,\n\n**[03:29:12] Min. Regina Helena Costa:** Tá bom?\n\n### [03:29:13] AgInt no REsp 1.900.817/RJ (Item 19 da pauta) — Obrigação ambiental e astreintes\n\n**[03:29:13] Min. Sérgio Kukina (Presidente):** O 19,\n\n[03:29:15] Né? O 19 trata-se agravo interno no recurso especial 1.900.817 do Rio de Janeiro. É relatora a eminente Min. Regina Helena Costa, né? A parte agravante Harsco Metals Ltda., agravado Ministério Público Federal, Ministério Público do Estado do Rio de Janeiro e ainda município de Volta Redonda e alguns outros interessados. Eu recupero aqui a certidão da sessão pretérita após o voto da ministra relatora, negando provimento ao agravo interno, pediu vista antecipada senhor Min. Gurgel de Faria que tem a palavra.\n\n**[03:30:05] Min. Gurgel de Faria:** Pois não, presidente. Eu agradeço e aqui também eu fazer um voto muito resumido. Eh, a partir são 11 laudas, mas eu vou resumir em menos de duas, porque eu vou paraa parte que mais me chamou atenção, que era o argumento relativo ao caráter punitivo da astreintes, diante da alegada exiguidade do prazo assinalado na decisão liminar para cumprir a determinação judicial de diminuição das pilhas no pátio e retirada do material excedente. Ao examinar o tema, o Tribunal Regional, como visto acima, que eu não tô lendo tudo, mas isso eu\n\n[03:30:38] Destaquei, assentou que a alegação da exiguidade do prazo de 120 dias para retirada do material não merecia guarida, visto que a própria decisão liminar ali agravada previa a possibilidade de alteração deste prazo para mais ou para menos, de acordo com questões técnicas a serem apresentadas no curso do processo, conforme se constata do trecho a seguir. Não vou ler. razões do apelo raro, todavia, a agravante não impugnou esse fundamento, a possibilidade de alteração do prazo, que é suficiente para a manutenção do acordo recorrido quanto ao ponto, o que\n\n[03:31:11] Atrai a incidência da súmula 283, segundo a qual, como todos nós conhecemos, é inadmissível o recurso extraordinário quando a decisão recorrida sente em mais de um fundamento. De fato, em seu recurso especial, a agravante se limitou a defender a vulneração do artigo 537, § 1º, incisos I e II e artigo 11 da lei 734785, com vistas à redução do valor ou da periodicidade das ou ainda sua exclusão, baseado no argumento da exiguidade do prazo de 120 dias para retirada do material excedente, deixando incólum o fundamento assentado no areste\n\n[03:31:46] Impugnado. E assim eu tô acompanhando a ministra Regina quanto a esse aspecto da súmula 283 aplicação e no mais também na íntegra os fundamentos da ministra relatora. Presidente,\n\n**[03:32:01] Min. Sérgio Kukina (Presidente):** Pois não, ministro Agina, obrigada.\n\n**[03:32:04] Min. Regina Helena Costa:** Vossa também fez alguns acréscimos, não foi? Eu vou quero dizer que eu vou eh vou agregar os acréscimos de Voss Excelência ao meu voto. Eu agradeço muito.\n\n**[03:32:13] Min. Gurgel de Faria:** Eu que agradeço.\n\n**[03:32:14] Min. Sérgio Kukina (Presidente):** Pois não. Eh, não há divergência em relação a esses votos já propostos. Eu vou proclamar a o colegiado, a unanimidade, nos termos do voto da eminente relatora negou provimento ao agravo interno.\n\n### [03:32:34] AgInt no REsp 1.962.117/RJ (Item 20 da pauta) — Obrigação ambiental e prequestionamento\n\n**[03:32:34] Min. Sérgio Kukina (Presidente):** Eu vou apregoar o item 20 da ordem do dia. Eh, trata-se do agravo interno no recurso especial 1.962.117 do Rio de Janeiro. Relatora Min. Regina Helena Costa, né? É esse mesmo, né? Parte agravante Harsco Metals Ltda.. Parte agravada Ministério Público Federal também ministério Público do Rio de Janeiro, município de Volta Redonda e\n\n[03:33:08] Interessados. Ah, tenho aqui conteúdo da certidão da sessão pretérita. Após o voto da ministra relatora, negando provimento ao agravo interno, pediu vista antecipada ao Min. Gurgel de Faria, que novamente tem a palavra.\n\n**[03:33:25] Min. Gurgel de Faria:** A matéria é praticamente igual, tá certo? É igual. Só que aqui o vício é um pouco diferente, porque nesse processo específico eh há a ausência do prequestionamento. Eu até registro aqui que é o apelo nobre carece do requisito do prequestionamento, pois o tema da insuficiência do prazo não foi apreciado pela Corte de Origem no acórdão deste processo, volto a dizer, e não foi ventilado o embargos de declaração. Então eu saio fazendo considerações também acompanhando a Min. Regina Helena Costa e é assim que voto, o voto também é longo,\n\n[03:33:58] Seriam 12 laudas aqui, um pouquinho maior do que o outro, mas é um resumo,\n\n**[03:34:04] Min. Sérgio Kukina (Presidente):** Pois não? Alguma divergência dos pares, Min. Regina Helena Costa?\n\n[03:34:08] Então eu vou proclamar o colegiado a unanimidade, nos termos do voto da eminente relatora, né? a após o voto-vista do Min. Gurgel de Faria que acompanhou, eh, negou o provimento ao agravo interno.\n\n### [03:34:24] AgInt no AREsp 2.549.759/SP (Item 14 da pauta) — Indenização por dano material\n\n**[03:34:24] Min. Sérgio Kukina (Presidente):** Eu vou apregoar o item 14, né? O item 14.\n\n[03:34:33] Oi,\n\n[03:34:36] Sim. O item 14 diz respeito ao agravo interno no AREsp 2.549.759 de São Paulo. É relator, sua excelência, o Min. Benedito Gonçalves. Não, fazenda do estado de São Paulo, parte agravada, Alto Capital, Ajax, Fundo Investimento de Ações. Ah, aqui houve um, deixe-me recuperar aqui. Após o voto do relator, negando provimento ao recurso, não é? Houve um pedido de de vista, né? Após o voto do Min. Gurgel de Faria, dando provimento ao agravo interno, no que foi acompanhado pelo ministro Paulo Sérgio, pediu vista à ministra\n\n[03:35:33] Regina Lina Costa, né? Estou em vista coletiva.\n\n**[03:35:38] Min. Regina Helena Costa:** Tá bom, senhor presidente. Eu trago um voto vista eh que e na verdade acompanha a divergência inaugurada pelo Min. Gurgel de Faria e secundada pelo ministro Paulo Sérgio para restabelecer a improcedência dos pedidos com base nos óbices que foram indicados por Suas Excelências, súmula 7, Súmula 5, Súmula 283. Então, eh, também pelo meu voto, senhor presidente, aqui é caso de justamente de eh dar provimento ao agravo interno do estado de São Paulo para conhecer em parte de recurso especial e nessa extensão negar-lhe\n\n[03:36:10] Provimento, assim como o voto.\n\n**[03:36:12] Min. Sérgio Kukina (Presidente):** Pois não, né? Eh, restava tão somente o meu voto, né? E eu estou também pedindo licença ao nosso querido Min. Benedito Gonçalves, pedindo licença para me alinhar os fundamentos da divergência inaugurada pelo Min. Paulo Sérgio Domingues, né? Min. Paulo Sérgio Domingues.\n\n[03:36:37] Eh, então eu proclamo a o colegiado\n\n**[03:36:45] Min. Paulo Sérgio Domingues:** É do Gurgel...\n\n[03:36:54] Não quero mais um encargo. [risadas]\n\n**[03:36:57] Min. Sérgio Kukina (Presidente):** Ai tá certo. Então, então eu proclamo, né, a o colegiado, por maioria de votos, vencido o relator, hã, eh, deu provimento ao agravo interno do estado de São Paulo para conhecer em parte do recurso especial e nessa parte negar-lhe provimento. Fica designado para lavrar o acordo um Min. Gurgel de Faria que inaugurou a divergência. Pois não,\n\n**[03:37:34] Min. Herman Benjamin:** Eu tenho o máximo prazer em ficar na eh na companhia dos meus eminentes pares, mas há vários processos nos quais eu não voto. Então eu pediria que em circunstâncias assim eh deixasse esses processos pro final.\n\n**[03:37:50] Min. Sérgio Kukina (Presidente):** Eu gostaria,\n\n[03:37:51] Foi então\n\n### [03:37:52] AgInt no AREsp 2.720.037/RJ (Item 23 da pauta) — Transporte ferroviário (SuperVia)\n\n**[03:37:52] Min. Sérgio Kukina (Presidente):** De chamar aqui, Min. Herman Benjamin, né, um feito de vossa relatoria, está no bloco dos destaques e há um destaque exatamente apontado pelo ministro Paulo Sérgio, tem 23. Eu eu não sei se o Paulo, ministro Paulo Sérgio tem intenção de pedir vista ou eventualmente\n\n**[03:38:18] Min. Paulo Sérgio Domingues:** Item 23. Sim, presidente.\n\n[03:38:23] Pedir vista.\n\n[03:38:23] Eu trouxe o um já tive um eh quero me examinar com mais vagar. Pedir peç.\n\n**[03:38:28] Min. Sérgio Kukina (Presidente):** Então eu vou eu vou ah passar a palavra ao Min. Herman Benjamin para que nos informe do resultado, né, do seu voto.\n\n**[03:38:37] Min. Herman Benjamin:** É, eu vou informar apenas o resultado porque a ementa é longa. Sim.\n\n**[03:38:42] Min. Herman Benjamin:** Agravo interno não provido.\n\n**[03:38:44] Min. Sérgio Kukina (Presidente):** Então, após o voto do relator, Min. Herman Benjamin, desprovendo o agravo interno, solicitou vista antecipadamente o eminente Min. Paulo Sérgio Domingues. Aguardam os demais, né?\n\n### [03:39:28] Saudação à Comitiva da Suprema Procuradoria Popular da China e Organização de Quórum\n\n**[03:39:28] Min. Sérgio Kukina (Presidente):** Temos aqui a anunciar, não é, com alegria, não é, a presença em nosso auditório, né, da comitiva da Procuradoria Popular da China, né, chefiada pela senhora [Jeiaan],\n\n[03:39:51] Não sei se pronuncio\n\n[03:39:58] Muito bem-vinda, Vice-Procuradora-Geral da Suprema Procuradoria Popular da China.\n\n**[03:40:07] Min. Paulo Sérgio Domingues:** Bem-vindos todos, né? Falar desses meses porque a minha professora viajou, mas\n\n**[03:40:13] Min. Sérgio Kukina (Presidente):** Aqui nossa primeira turma, né? Uma turma de direito público.\n\n[03:40:20] Estamos quase finalizando os julgamentos dessa tarde, mas ficamos encantados com a presença, né? Sejam muito bem-vindos ao Brasil, a este superior Tribunal de Justiça. À minha direita temos o Dr. Humberto Jacques de Medeiros, que é o representante do Ministério Público da Procuradoria Geral nesta corte, né, nesta turma, procuradoria geral da República,\n\n[03:40:55] Né? Então, quero que sintam-se em casa muito bem acolhidos, né?\n\n**[03:41:06] Min. Paulo Sérgio Domingues:** E mais algum que podemos?\n\n**[03:41:08] Min. Sérgio Kukina (Presidente):** Só tô perguntando\n\n**[03:41:11] Min. Paulo Sérgio Domingues:** Como já 13, tem 15, tenho 16.\n\n**[03:41:16] Min. Sérgio Kukina (Presidente):** Eu acho que pode chamar,\n\n**[03:41:22] Min. Sérgio Kukina (Presidente):** Tá? Mas a gente vou a gente adia os outros. Eu apregoo aqui o item 24 da ordem do dia. Trata-se do agravo interno no recurso especial 2.138.434 de Minas Gerais. Relator. Sua Excelência Min. Paulo Sérgio Domingues.\n\n**[03:41:50] Min. Paulo Sérgio Domingues:** O 25. Ah, 25 está dizendo, né?\n\n[03:41:53] 25. Presidente, como\n\n**[03:41:55] Min. Sérgio Kukina (Presidente):** Eu falei 23,\n\n**[03:41:57] Min. Paulo Sérgio Domingues:** Não, você falou 24.\n\n**[03:41:58] Min. Sérgio Kukina (Presidente):** Meu Deus, 25.\n\n**[03:41:59] Min. Paulo Sérgio Domingues:** Presidente, como acho que dificilmente poderíamos eh trazer hoje, discutir hoje o item 21 e esse também fala de responsabilidade em acidente, rodovia, talvez fosse o caso de adiar esse daqui,\n\n**[03:42:11] Min. Sérgio Kukina (Presidente):** O 21 e o 25.\n\n**[03:42:12] Min. Paulo Sérgio Domingues:** O 25. O 21 não sou eu que estou trazendo, né?\n\n**[03:42:15] Min. Sérgio Kukina (Presidente):** Ah, o 21, voto-vista. É o que ia dizer, porque o Min. Sérgio Kukina está trazendo o voto-vista.\n\n**[03:42:28] Min. Paulo Sérgio Domingues:** Sim, eu disse, eu tô dizendo o 25. É o que eu estou dizendo, como dificilmente teremos tempo para analisar o 21 hoje,\n\n**[03:42:35] Min. Sérgio Kukina (Presidente):** Isso,\n\n**[03:42:35] Min. Paulo Sérgio Domingues:** Né? Talvez seja o caso de adiar também o 25, foi isso que eu quis dizer. O 21 é aquele caso, né, de atropelamento de animal silvestre. Eu estou trazendo voto-vista e Vossa Excelência também. Não sei se Vossa Excelência vai se teremos tempo de de tratar desse caso hoje.\n\n**[03:42:54] Min. Paulo Sérgio Domingues:** Essa ser a questão. Se teremos se não tivermos tempo de tratar desse caso hoje, presidente, então eu adiaria o 25 e aí talvez pudéssemos tratar desses casos que são votos vistas daquelas sessões, das aquelas últimas sessões de ministro eh Benedito, que são 13, o 15, o 16.\n\n**[03:43:11] Min. Regina Helena Costa:** É, o 17 já pode sair porque o ministro já saiu e ele é o relator. O 17 já não dá mais, tem que adiar.\n\n**[03:43:17] Min. Sérgio Kukina (Presidente):** Dá mais, né?\n\n**[03:43:18] Min. Regina Helena Costa:** É, o 17 já não dá mais. Perfeito.\n\n**[03:43:21] Min. Sérgio Kukina (Presidente):** Se quiserem, apregoo o 13, o 15, 16; o 21 também é voto-vista, mas eu acho que era muito importante a presença do\n\n**[03:43:28] Min. Herman Benjamin:** Eu queria sugerir que nós adiássemos porque o o Min. Gurgel de Faria eh poderá votar e aí nós teremos o quórum como.\n\n**[03:43:36] Min. Sérgio Kukina (Presidente):** Exatamente.\n\n**[03:43:37] Min. Sérgio Kukina (Presidente):** E sua excelência teve que se ausentar em decorrência de [compromisso]. Então adiaria o 25 também.\n\n**[03:43:43] Min. Sérgio Kukina (Presidente):** 21 25 17 sai também ficam sobrando\n\n**[03:43:45] Min. Sérgio Kukina (Presidente):** 17 não. 17\n\n**[03:43:47] Min. Regina Helena Costa:** O 17 porque é relatora ministro do Então eu posso\n\n**[03:43:52] Min. Regina Helena Costa:** Não\n\n**[03:43:52] Min. Regina Helena Costa:** É o 16 sim o 13 15 16 dá para fazer 13, 15 e 16 dá para julgar, mas o ministro pode sair.\n\n**[03:44:00] Min. Sérgio Kukina (Presidente):** Sim porque é do ministro Benedito.\n\n**[03:44:02] Min. Sérgio Kukina (Presidente):** Então eu\n\n**[03:44:03] Min. Sérgio Kukina (Presidente):** Vossa Excelência então está liberado.\n\n**[03:44:06] Min. Gurgel de Faria:** Agradeço\n\n**[03:44:07] Min. Sérgio Kukina (Presidente):** Abas corps de\n\n**[03:44:08] Min. Sérgio Kukina (Presidente):** Porque seu antecessor já votou. Mas ele\n\n**[03:44:14] Min. Herman Benjamin:** Teremos quórum para esses três itens, né?\n\n**[03:44:18] Min. Regina Helena Costa:** É esse que é o problema. São só três pessoas, né?\n\n**[03:44:22] Min. Sérgio Kukina (Presidente):** É, acho que é de ambos todos, né?\n\n**[03:44:25] Min. Sérgio Kukina (Presidente):** Tem três. Não dá para votar. Herman estando presente aqui, como ele já e eh nós não somos três, somos quatro, na verdade, né? Porque ele já votou.\n\n**[03:44:34] Min. Herman Benjamin:** É que nesses três itens o ministro Benedito foi o relator, ele não vota. Tudo bem, chamamos tem problema nenhum\n\n**[03:44:40] Min. Sérgio Kukina (Presidente):** Aí. Só\n\n**[03:44:41] Min. Regina Helena Costa:** Então quatro. Somos quatro.\n\n**[03:44:42] Min. Sérgio Kukina (Presidente):** Somos quatro. Ah, é\n\n**[03:44:44] Min. Herman Benjamin:** Não, tem quórum porque o ministro Benedito já [votou].\n\n**[03:44:46] Min. Sérgio Kukina (Presidente):** Não, não. Tá certo.\n\n**[03:44:47] Min. Regina Helena Costa:** Tem quatro. Pode prosseguir nesses três.\n\n**[03:44:50] Min. Regina Helena Costa:** Então se vossas excelências\n\n**[03:44:52] Min. Sérgio Kukina (Presidente):** Vamos prosseguir porque eu creio que não haverá muita demora, imagino eu.\n\n### [03:44:55] AgInt no AREsp 3.193.357/DF (Item 13 da pauta) — Royalties de petróleo e Súmula 7/STJ\n\n**[03:44:55] Min. Sérgio Kukina (Presidente):** Não. Então ela pregou item 13, né? Item 13. Agravo interno no AREsp 3.193.357 do Distrito Federal. relator Min. Benedito Gonçalves. Ah, é parte agravante Agência Nacional do Petróleo, Gás Natural e Biocombustíveis, parte agravada município de São Sebastião. Aqui é uma preferência solicitada pelo Dr. André Sérgio Olival. Seja bem-vindo. Ah, tenho aqui o conteúdo das certidões anteriores. Após o voto do relator, negando provimento ao recurso, né? Eh, prosseguindo no julgamento, prorrogou-se prazo de 30 dias, prazo de vista, né,\n\n[03:45:43] Formulado pelo Min. Paulo Sérgio Domingues, que tem a palavra.\n\n**[03:45:46] Min. Paulo Sérgio Domingues:** Obrigado, senhor presidente. Eh, de maneira bem sucinta, ministro Benedito não havia eh conhecido o agravo recurso especial em ausência de informação da súmula 7, aplicada pela decisão que não admitiu recurso na origem. E aqui na primeira turma ele negou provimento agravo interno. Eu pedi vista e entendi, presidente, que aqui a questão ela diz respeito a houve uma impugnação suficiente da Súmula 7 e a questão de direito que a ser examinada seria apenas a questão da legalidade ou ilegalidade do pagamento de royalties\n\n[03:46:20] A confrontação do município com a plataforma FPSO. Motivos expressos no acordo recorrido que o que tornaria desnecessário o reexame de fatos de provas para prestação da tese recursal. Então aqui eu estou pedindo vendo eminente relator dando provimento agravo interno para conhecer do agravo recurso especial encaminhar os autos ao relator para apreciação do recurso especial.\n\n**[03:46:40] Min. Sérgio Kukina (Presidente):** Pois não, Min. Regina Helena Costa.\n\n**[03:46:43] Min. Regina Helena Costa:** Presidente, eu vou acompanhar inaugurada pelo ministro Paulo Sérgio. Então tô acompanhando a divergência com a Vênia, ministro\n\n[03:46:51] Benedito. Mando a Vênia por pelo WhatsApp. Perfeito.\n\n**[03:46:55] Min. Sérgio Kukina (Presidente):** De qualquer maneira,\n\n[03:46:57] Eu também da mesma forma acompanho a divergência e estou proclamando.\n\n**[03:47:01] Dr. André Sérgio Olival (Advogado):** Eu tinha feito só um esclarecimento de fato, eu tinha que fazer um tinha feito\n\n**[03:47:04] Min. Sérgio Kukina (Presidente):** Muito rapidamente o julgamento está iniciado.\n\n**[03:47:07] Dr. André Sérgio Olival (Advogado):** Não, não. Só, na verdade, para, na verdade, eu ocupo aqui, na verdade, essa tribuna para fazer dois esclarecimentos de fato, que, apesar do do voto divergente\n\n[03:47:15] Do ministro relator Paulo Sérgio, foi no sentido de que eh a ausência de impugnação aqui, na verdade, teve teve petição da NP na na questão de provas, no sentido que só tinha só fez o requerimento de prova documental e na qual eh tanto o acordo recorrido, ele foi fundamentado em ofício de órgão técnico da Petrobras, na qual fazia e reconhecia as funções da FPSO.\n\n**[03:47:40] Min. Sérgio Kukina (Presidente):** Mas, doutor, acho que não é uma questão de fato, né?\n\n[03:47:44] Acho que\n\n[03:47:46] Havendo interesse, né? Pode manejar aclaratórios na sequência para que isso se esclareça, né? Obrigado pela intervenção. Então eu proclamo o resultado. A turma por maioria vencido relator, né, deu provimento ao agravo interno, a fim de conhecer do agravo em recurso especial e encaminhar os autos ao relator para devida apreciação do recurso especial, né? Agradecemos a presença.\n\n### [03:48:14] AgInt no AREsp 2.962.254/RJ (Item 15 da pauta) — Desapropriação e índice FIPE-ZAP\n\n**[03:48:14] Min. Sérgio Kukina (Presidente):** Chamo a julgamento o item 15 da ordem do dia. Trata-se do agravo interno no AREsp 2.962.254 do Rio de Janeiro. Relator, sua excelência Min. Benedito Gonçalves. Agravante Concessionária Rio Barra S/A. Agravado Guilherme Gallart Zaczac. Tá, aqui após o voto do ministro relator, negando provimento ao recurso, né, houve solicitação de vista pelo Min. Paulo Sérgio Domingues, que tem a palavra. Obrigado, senor presidente. Rapidamente aqui a questão era a possibilidade ou não da adoção do índice FIPE-ZAP para apuração de valor indenizatório em ação\n\n[03:49:03] De desapropriação. E aqui eu entendi que o tribunal realmente não se manifestou a respeito das razões pelas quais considerou este índice único adequado para apurar este valor indenizatório, eh bem como outras omissões que entendi que não foram ah supridas pelo Tribunal de Origem. Então, com a devida vên aqui, eu estou dando provimento a grave interno para anular o acórdão proferido embargos de declaração na origem e determinando a devolução dos autos para novo exame do recurso integrativo.\n\n**[03:49:37] Min. Sérgio Kukina (Presidente):** Pois não, ministra Regina Divergência.\n\n**[03:49:40] Min. Regina Helena Costa:** Tô acompanhando, senhor presidente também. conven relator.\n\n**[03:49:45] Min. Sérgio Kukina (Presidente):** Eu também, da mesma forma, né, pedindo ven ao relator, proclamo o resultado. colegiado, por maioria vencido, o eminente relator, né, eh, deu provimento ao agravo interno para prover o recurso especial e anular o acórdão proferido em embargos de declaração, eh, determinando a devolução dos autos à corte de origem para novo exame do recurso integrativo.\n\n### [03:50:14] AgInt no AgInt no AREsp 2.662.915/DF (Item 16 da pauta) — Impugnação específica em agravo interno\n\n**[03:50:14] Min. Sérgio Kukina (Presidente):** Item 16 da ordem do dia. pregou agravo interno no agravo interno no AREsp 2.662915 do Distrito Federal. Relator sua\n\n[03:50:27] Excelência o Min. Benedito Gonçalves. Parte agravante: Agência Nacional do Petróleo, Gás Natural e Biocombustíveis. Parte agravada, Município de Paraipaba, né? Ah, após o voto do relator, não conhecendo do recurso, hã, houve solicitação de vista por parte do Min. Paulo Sérgio Domingues, que tem a palavra.\n\n**[03:50:40] Min. Paulo Sérgio Domingues:** Obrigado, senhor presidente. Aqui também eu estou com a devida venda em relator, entendendo que o a parte agravante combateu os fundamentos da decisão monocrática nas razões do agravo interno. Então aqui eu estou provendo eh\n\n[03:51:05] Conhecendo do agravo interno, perdão, e reencaminhando os autos ao relator para análise do mérito do agravo interno.\n\n**[03:51:11] Min. Sérgio Kukina (Presidente):** Pois não, ministra Regina.\n\n**[03:51:14] Min. Regina Helena Costa:** Estou acompanhando.\n\n**[03:51:15] Min. Sérgio Kukina (Presidente):** Está acompanhando. Certo. E eu, também rogando vênia, né, ao eminente relator, acompanho a divergência para, enfim, divergir do relator, conhecer do agravo interno e reencaminhar os autos a ele para que seja apreciado o mérito do agravo interno. Esta a solução que proclamo, não é? Muito bem. Eh, portanto, os itens 16, 17 e 18, né, da ordem do dia, ficam adiados para a próxima sessão do dia 15 de\n\n### [03:52:00] Adiamentos e Encerramento da Sessão\n\n**[03:52:00] Min. Sérgio Kukina (Presidente):** Ah, 17 e 18, né? Dois itens, perdão, o sistema ainda não havia recolhido o terceiro. Itens 17, 18. 17, recurso especial 2.207.685 do Rio Grande do Norte e 21 recurso especial 2.208.220 de São Paulo, não é? São os feitos que remanescerão para a pauta do dia 15 de dezembro, ficam adiados. Então, nessa medida, eu quero aqui agradecer aos eminentes pares, né? e também ao douto representante do Ministério Público, Dr. Humberto Jacques de Medeiros, não é? Sempre bem-vindo. E agradecemos também ao aos servidores, a todos os que se fizeram presentes nesse\n\n[03:52:54] Plenário, que nos acompanharam pelo canal do YouTube. Sessão encerrada. Bom final de noite.\n",
+    "stats": {
+      "total": 34,
+      "pautaTotal": 34,
+      "providos": 9,
+      "desprovidos": 12,
+      "parciais": 1,
+      "vistasAdiados": 12,
+      "hermanCount": 6,
+      "relevantCount": 10,
+      "thesesCount": 12
+    },
+    "pauta": {
+      "seq_sessao": 2050236447,
+      "orgao_slug": "primeira_turma",
+      "cod_orgao_stj": "T1",
+      "nome_orgao": "Primeira Turma",
+      "data_iso": "2026-12-01",
+      "data_br": "01/12/2026",
+      "tipo_sessao": "Ordinária",
+      "hora_inicio": "",
+      "url_pauta_pdf": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411344242/pdf",
+      "seq_doc_pauta": 411344242,
+      "tem_pdf_original": true,
+      "url_ata_pdf": "",
+      "documentos": [
+        {
+          "seq_documento": 411344242,
+          "cod_tipo": 40,
+          "tipo": "PAUTA DE JULGAMENTOS",
+          "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411344242/pdf"
+        },
+        {
+          "seq_documento": null,
+          "cod_tipo": 0,
+          "tipo": "SUST. ORAL",
+          "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/2050236447/sustentacoes-orais"
+        }
+      ],
+      "total_itens": 34,
+      "total_sustentacoes": 9,
+      "itens": [
+        {
+          "item": 1,
+          "num_registro": "202404732513",
+          "registro_formatado": "2024/0473251-3",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "2188967",
+          "numero_formatado": "2188967",
+          "uf": "RJ",
+          "processo": "AgInt no REsp 2.188.967/RJ",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2188967 - RJ (2024/0473251-3)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Responsabilidade Civil do Servidor Público / Indenização ao Erário",
+          "resultado_oficial": "PEDIDO DE VISTA",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "TARCISIO JORGE CALDAS PEREIRA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "CASA DA MOEDA DO BRASIL - CMB"
+            }
+          ],
+          "advogados": [
+            "TADEU RABELO PEREIRA - DF009747",
+            "LUCIANA PEREIRA DIOGO - RJ122433"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "TADEU RABELO PEREIRA",
+              "partes": "BENEDITO GOULART DE SOUZA"
+            }
+          ],
+          "matchedProcessIndex": 4,
+          "timestamp": "00:39:07",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=2347s"
+        },
+        {
+          "item": 2,
+          "num_registro": "202002266356",
+          "registro_formatado": "2020/0226635-6",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "1919169",
+          "numero_formatado": "1919169",
+          "uf": "PR",
+          "processo": "AgInt no REsp 1.919.169/PR",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 1919169 - PR (2020/0226635-6)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Desapropriação Indireta",
+          "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "UNIÃO"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "FLORIANO GALEB"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "GLENI GALEB"
+            }
+          ],
+          "advogados": [
+            "ROBSON JOSÉ EVANGELISTA - PR013142"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "THIAGO CANTARIN MORETTI PACHECO",
+              "partes": "AXIOM CORPORATION; LAUDIAS MARTINS DOS SANTOS"
+            }
+          ],
+          "matchedProcessIndex": 5,
+          "timestamp": "00:58:54",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=3534s"
+        },
+        {
+          "item": 3,
+          "num_registro": "202503547430",
+          "registro_formatado": "2025/0354743-0",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "2234854",
+          "numero_formatado": "2234854",
+          "uf": "PA",
+          "processo": "AgInt no REsp 2.234.854/PA",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2234854 - PA (2025/0354743-0)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Paulo Sérgio Domingues",
+          "vistor": "",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Desapropriação Indireta",
+          "resultado_oficial": "PEDIDO DE VISTA",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "EGLAIR BERALDINI"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "DORALICE GLORIA ABRANTES BERALDINI"
+            }
+          ],
+          "advogados": [
+            "EDMAR TEIXEIRA DE PAULA - GO002482"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "LUÍSA BOAVENTURA TEIXEIRA BRZEZINSKI CUNHA",
+              "partes": "MINISTÉRIO PÚBLICO DO ESTADO DE SANTA CATARINA; MARCO ANTONIO BRAGA VALLADAO"
+            },
+            {
+              "advogado": "ANDRE LOPES DE SOUSA",
+              "partes": "MAÚRICIO OLSEN"
+            }
+          ],
+          "matchedProcessIndex": 6,
+          "timestamp": "01:13:25",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=4405s"
+        },
+        {
+          "item": 4,
+          "num_registro": "202504877501",
+          "registro_formatado": "2025/0487750-1",
+          "sg_classe": "RMS",
+          "classe_completa": "AgInt no RMS",
+          "num_proc_classe": "78081",
+          "numero_formatado": "78081",
+          "uf": "RS",
+          "processo": "AgInt no RMS 78.081/RS",
+          "cabecalho_pdf": "AgInt no RECURSO EM MANDADO DE SEGURANÇA Nº 78081 - RS (2025/0487750-1)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Concurso para serventia extrajudicial",
+          "resultado_oficial": "CONHECEU PARCIALMENTE DO RECURSO, MAS LHE NEGOU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "CINTIA POMMERENING"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "ESTADO DO RIO GRANDE DO SUL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "JEVERSON LUIS BOTTEGA"
+            }
+          ],
+          "advogados": [
+            "MAURO FONSECA DE MACEDO - PR019777",
+            "RAFAEL DA CÁS MAFFINI - RS044404"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "JAIRO LEMOS NETO JUNIOR",
+              "partes": "CINTIA POMMERENING"
+            }
+          ],
+          "matchedProcessIndex": 7,
+          "timestamp": "01:42:43",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=6163s"
+        },
+        {
+          "item": 5,
+          "num_registro": "202400180574",
+          "registro_formatado": "2024/0018057-4",
+          "sg_classe": "REsp",
+          "classe_completa": "REsp",
+          "num_proc_classe": "2119696",
+          "numero_formatado": "2119696",
+          "uf": "RJ",
+          "processo": "REsp 2.119.696/RJ",
+          "cabecalho_pdf": "RECURSO ESPECIAL Nº 2119696 - RJ (2024/0018057-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Multas e demais Sanções",
+          "resultado_oficial": "PEDIDO DE VISTA",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Recorrente",
+              "nome": "BANCO SANTANDER (BRASIL) S.A."
+            },
+            {
+              "papel": "Recorrido",
+              "nome": "AGENCIA NACIONAL DE TELECOMUNICACOES"
+            },
+            {
+              "papel": "Recorrido",
+              "nome": "OI S.A. - EM RECUPERACAO JUDICIAL - SUCESSORA DE"
+            }
+          ],
+          "advogados": [
+            "MARIA ZULEIKA DE OLIVEIRA ROCHA - DF010407",
+            "LUIZ AUGUSTO MOOJEN DA SILVEIRA - RS047694"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "HELENO TAVEIRA TORRES",
+              "partes": "BANCO SANTANDER (BRASIL) S.A."
+            }
+          ],
+          "matchedProcessIndex": 8,
+          "timestamp": "02:06:57",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=7617s"
+        },
+        {
+          "item": 6,
+          "num_registro": "202602603784",
+          "registro_formatado": "2026/0260378-4",
+          "sg_classe": "AREsp",
+          "classe_completa": "AREsp",
+          "num_proc_classe": "3307052",
+          "numero_formatado": "3307052",
+          "uf": "GO",
+          "processo": "AREsp 3.307.052/GO",
+          "cabecalho_pdf": "AGRAVO EM RECURSO ESPECIAL Nº 3307052 - GO (2026/0260378-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Gurgel de Faria",
+          "vistor": "",
+          "ministro_sessao": "Min. Gurgel de Faria",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Fundo de Participação dos Municípios",
+          "resultado_oficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "MUNICIPIO DE MINACU"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "ESTADO DE GOIAS"
+            }
+          ],
+          "advogados": [
+            "THIAGO SANTOS AGELUNE - GO027758",
+            "ALEXANDRE FELIX GROSS - GO040240"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "NEMUEL KESSLER GONCALVES DOS SANTOS",
+              "partes": "MUNICIPIO DE MINACU"
+            }
+          ],
+          "matchedProcessIndex": 9,
+          "timestamp": "02:39:58",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=9598s"
+        },
+        {
+          "item": 7,
+          "num_registro": "202201894452",
+          "registro_formatado": "2022/0189445-2",
+          "sg_classe": "REsp",
+          "classe_completa": "REsp",
+          "num_proc_classe": "2009910",
+          "numero_formatado": "2009910",
+          "uf": "DF",
+          "processo": "REsp 2.009.910/DF",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": true,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+          "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [
+            {
+              "advogado": "ERIC DINIZ CASIMIRO",
+              "partes": "DEFENSORIA PÚBLICA DO ESTADO DE SÃO PAULO"
+            },
+            {
+              "advogado": "CAMILLA GAMBARRA MOREIRA",
+              "partes": "DEPARTAMENTO NACIONAL DE PRODUÇÃO MINERAL - DNPM"
+            }
+          ],
+          "matchedProcessIndex": 10,
+          "timestamp": "02:58:53",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=10733s"
+        },
+        {
+          "item": 8,
+          "num_registro": "202201894452",
+          "registro_formatado": "2022/0189445-2",
+          "sg_classe": "REsp",
+          "classe_completa": "REsp",
+          "num_proc_classe": "2009910",
+          "numero_formatado": "2009910",
+          "uf": "DF",
+          "processo": "REsp 2.009.910/DF",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": true,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+          "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [
+            {
+              "advogado": "ERIC DINIZ CASIMIRO",
+              "partes": "DEFENSORIA PÚBLICA DO ESTADO DE SÃO PAULO"
+            },
+            {
+              "advogado": "CAMILLA GAMBARRA MOREIRA",
+              "partes": "DEPARTAMENTO NACIONAL DE PRODUÇÃO MINERAL - DNPM"
+            }
+          ],
+          "matchedProcessIndex": 10,
+          "timestamp": "02:58:53",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=10733s"
+        },
+        {
+          "item": 9,
+          "num_registro": "202003119114",
+          "registro_formatado": "2020/0311911-4",
+          "sg_classe": "AREsp",
+          "classe_completa": "AREsp",
+          "num_proc_classe": "1795627",
+          "numero_formatado": "1795627",
+          "uf": "AM",
+          "processo": "AREsp 1.795.627/AM",
+          "cabecalho_pdf": "AGRAVO EM RECURSO ESPECIAL Nº 1795627 - AM (2020/0311911-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Prioritários",
+          "ind_categoria": "PR",
+          "assunto": "Violação dos Princípios Administrativos",
+          "resultado_oficial": "PEDIDO DE VISTA",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "WASHINGTON LUIZ GUEDES COELHO"
+            },
+            {
+              "papel": "Agravante",
+              "nome": "SAMARA FRANCO TRAVESSA GUEDES"
+            },
+            {
+              "papel": "Agravante",
+              "nome": "JERONIMO PARAGUASSU SANCHES DE OLIVEIRA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+            }
+          ],
+          "advogados": [
+            "DIEGO D'AVILLA CAVALCANTE - AM006905",
+            "LETÍCIA VIEIRA MAGALHÃES - RS114263",
+            "ANTONIO FÁBIO BARROS DE MENDONÇA - AM002275",
+            "DEFENSORIA PÚBLICA DA UNIÃO"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 1,
+          "timestamp": "00:26:05",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1565s"
+        },
+        {
+          "item": 10,
+          "num_registro": "202501072515",
+          "registro_formatado": "2025/0107251-5",
+          "sg_classe": "AgInt nos EDcl no REsp",
+          "classe_completa": "AgInt nos EDcl no REsp",
+          "num_proc_classe": "2205669",
+          "numero_formatado": "2.205.669",
+          "uf": "",
+          "processo": "AgInt nos EDcl no REsp 2.205.669",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Prioritários",
+          "ind_categoria": "PR",
+          "assunto": "Dano Ambiental",
+          "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 2,
+          "timestamp": "00:37:24",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=2244s"
+        },
+        {
+          "item": 11,
+          "num_registro": "202501072515",
+          "registro_formatado": "2025/0107251-5",
+          "sg_classe": "REsp",
+          "classe_completa": "REsp",
+          "num_proc_classe": "2205669",
+          "numero_formatado": "2.205.669",
+          "uf": "",
+          "processo": "REsp 2.205.669",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Prioritários",
+          "ind_categoria": "PR",
+          "assunto": "Dano Ambiental",
+          "resultado_oficial": "QUESTÃO DE ORDEM",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 2,
+          "timestamp": "00:37:24",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=2244s"
+        },
+        {
+          "item": 12,
+          "num_registro": "202401603113",
+          "registro_formatado": "2024/0160311-3",
+          "sg_classe": "EDcl no AgInt nos EDcl no AREsp",
+          "classe_completa": "EDcl no AgInt nos EDcl no AREsp",
+          "num_proc_classe": "2642152",
+          "numero_formatado": "2642152",
+          "uf": "RS",
+          "processo": "EDcl no AgInt nos EDcl no AREsp 2.642.152/RS",
+          "cabecalho_pdf": "EDcl no AgInt nos EDcl no AGRAVO EM RECURSO ESPECIAL Nº 2642152 - RS (2024/0160311-3)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Preferências de Julgamento",
+          "ind_categoria": "PJ",
+          "assunto": "ICMS/ Imposto sobre Circulação de Mercadorias",
+          "resultado_oficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "IRANI PAPEL E EMBALAGEM S.A."
+            },
+            {
+              "papel": "Embargado",
+              "nome": "ESTADO DO RIO GRANDE DO SUL"
+            }
+          ],
+          "advogados": [
+            "CARLOS EDUARDO DOMINGUES AMORIM - RS040881"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 34,
+          "timestamp": "00:24:15",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1455s"
+        },
+        {
+          "item": 13,
+          "num_registro": "202600667414",
+          "registro_formatado": "2026/0066741-4",
+          "sg_classe": "AREsp",
+          "classe_completa": "AgInt no AREsp",
+          "num_proc_classe": "3193357",
+          "numero_formatado": "3193357",
+          "uf": "DF",
+          "processo": "AgInt no AREsp 3.193.357/DF",
+          "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 3193357 - DF (2026/0066741-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Benedito Gonçalves",
+          "vistor": "",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Preferências de Julgamento",
+          "ind_categoria": "PJ",
+          "assunto": "Funcionamento de Comércio de Derivados de Petróleo",
+          "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "AGENCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MUNICÍPIO DE SÃO SEBASTIÃO"
+            }
+          ],
+          "advogados": [
+            "VINÍCIUS PEIXOTO GONÇALVES - MG082884"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 18,
+          "timestamp": "03:44:55",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13495s"
+        },
+        {
+          "item": 14,
+          "num_registro": "202400120456",
+          "registro_formatado": "2024/0012045-6",
+          "sg_classe": "AREsp",
+          "classe_completa": "AgInt no AREsp",
+          "num_proc_classe": "2549759",
+          "numero_formatado": "2549759",
+          "uf": "SP",
+          "processo": "AgInt no AREsp 2.549.759/SP",
+          "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2549759 - SP (2024/0012045-6)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Benedito Gonçalves",
+          "vistor": "",
+          "ministro_sessao": "Min. Regina Helena Costa",
+          "categoria": "Preferências de Julgamento",
+          "ind_categoria": "PJ",
+          "assunto": "Indenização por Dano Material",
+          "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "FAZENDA DO ESTADO DE SÃO PAULO"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "ALTOCAPITAL AJAX FUNDO DE INVESTIMENTO DE ACOES"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "ALVARO LUIZ ALVES DE LIMA DE ALVARES OTERO"
+            }
+          ],
+          "advogados": [
+            "MARCO ANTONIO GOMES - SP245543",
+            "CLAUDIO CHAVES - DF034478",
+            "FLAVIO MAIA FERNANDES DOS SANTOS - SP270686",
+            "MARCUS VINICIUS VITA FERREIRA - DF019214"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 16,
+          "timestamp": "03:34:24",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12864s"
+        },
+        {
+          "item": 15,
+          "num_registro": "202502151474",
+          "registro_formatado": "2025/0215147-4",
+          "sg_classe": "AREsp",
+          "classe_completa": "AgInt no AREsp",
+          "num_proc_classe": "2962254",
+          "numero_formatado": "2962254",
+          "uf": "RJ",
+          "processo": "AgInt no AREsp 2.962.254/RJ",
+          "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2962254 - RJ (2025/0215147-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Benedito Gonçalves",
+          "vistor": "Min. Paulo Sérgio Domingues",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Desapropriação por Utilidade Pública / DL 3.365/1941",
+          "resultado_oficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "CONCESSIONÁRIA RIO BARRA S/A"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "GUILHERME GALLART ZACZAC"
+            }
+          ],
+          "advogados": [
+            "PAULO HENRIQUE BARROS BERGQVIST - RJ081617",
+            "LÉO BOSCO GRIGGI PEDROSA - RJ074101"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 19,
+          "timestamp": "03:48:14",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13694s"
+        },
+        {
+          "item": 16,
+          "num_registro": "202402058232",
+          "registro_formatado": "2024/0205823-2",
+          "sg_classe": "AgInt no AgInt no AREsp",
+          "classe_completa": "AgInt no AgInt no AREsp",
+          "num_proc_classe": "2662915",
+          "numero_formatado": "2662915",
+          "uf": "DF",
+          "processo": "AgInt no AgInt no AREsp 2.662.915/DF",
+          "cabecalho_pdf": "AgInt no AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2662915 - DF (2024/0205823-2)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Benedito Gonçalves",
+          "vistor": "Min. Paulo Sérgio Domingues",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Funcionamento de Comércio de Derivados de Petróleo",
+          "resultado_oficial": "CONHECEU DO RECURSO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "AGENCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MUNICIPIO DE PARAIPABA"
+            }
+          ],
+          "advogados": [
+            "BRUNO GOMES DE MOURA - PE022558"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 20,
+          "timestamp": "03:50:14",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13814s"
+        },
+        {
+          "item": 17,
+          "num_registro": "202501270054",
+          "registro_formatado": "2025/0127005-4",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "2207685",
+          "numero_formatado": "2207685",
+          "uf": "RN",
+          "processo": "AgInt no REsp 2.207.685/RN",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2207685 - RN (2025/0127005-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Gurgel de Faria",
+          "vistor": "Min. Regina Helena Costa",
+          "ministro_sessao": "Min. Regina Helena Costa",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Multas e demais Sanções",
+          "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "CONSELHO ADMINISTRATIVO DE DEFESA ECONÔMICA-CADE"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "SOCEL SOCIEDADE OESTE LTDA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "FREDIANO JALES ROSADO"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "GREGORIO JALES ROSADO"
+            }
+          ],
+          "advogados": [
+            "FRANCISCO MARCOS DE ARAÚJO - RN002359"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 31,
+          "timestamp": "03:43:11",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13391s"
+        },
+        {
+          "item": 18,
+          "num_registro": "201403105015",
+          "registro_formatado": "2014/0310501-5",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "1499833",
+          "numero_formatado": "1499833",
+          "uf": "PE",
+          "processo": "AgInt no REsp 1.499.833/PE",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 1499833 - PE (2014/0310501-5)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "Min. Gurgel de Faria",
+          "ministro_sessao": "Min. Gurgel de Faria",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Intervenção no Domínio Econômico",
+          "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "USINA PETRIBU S/A"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "UNIÃO"
+            }
+          ],
+          "advogados": [
+            "HELENO TAVEIRA TORRES - PE013189"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 13,
+          "timestamp": "03:22:14",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12134s"
+        },
+        {
+          "item": 19,
+          "num_registro": "202002680750",
+          "registro_formatado": "2020/0268075-0",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "1900817",
+          "numero_formatado": "1900817",
+          "uf": "RJ",
+          "processo": "AgInt no REsp 1.900.817/RJ",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 1900817 - RJ (2020/0268075-0)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Regina Helena Costa",
+          "vistor": "Min. Gurgel de Faria",
+          "ministro_sessao": "Min. Gurgel de Faria",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "DIREITO AMBIENTAL",
+          "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "HARSCO METALS LTDA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MUNICÍPIO DE VOLTA REDONDA"
+            }
+          ],
+          "advogados": [
+            "FELIPE GOULART BASTOS - RJ122082",
+            "BRUNO CALFAT E OUTRO(S) - RJ105258",
+            "REINALDO FREDERICO AFONSO SILVEIRA",
+            "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 14,
+          "timestamp": "03:29:13",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12553s"
+        },
+        {
+          "item": 20,
+          "num_registro": "202101603691",
+          "registro_formatado": "2021/0160369-1",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "1962117",
+          "numero_formatado": "1962117",
+          "uf": "RJ",
+          "processo": "AgInt no REsp 1.962.117/RJ",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 1962117 - RJ (2021/0160369-1)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Regina Helena Costa",
+          "vistor": "Min. Gurgel de Faria",
+          "ministro_sessao": "Min. Gurgel de Faria",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "DIREITO AMBIENTAL",
+          "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "HARSCO METALS LTDA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MUNICÍPIO DE VOLTA REDONDA"
+            }
+          ],
+          "advogados": [
+            "ADRIELE PINHEIRO REIS AYRES DE BRITTO - DF023490",
+            "YASMIN ARBEX RIBEIRO - RJ171814"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 15,
+          "timestamp": "03:32:34",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12754s"
+        },
+        {
+          "item": 21,
+          "num_registro": "202501315022",
+          "registro_formatado": "2025/0131502-2",
+          "sg_classe": "REsp",
+          "classe_completa": "REsp",
+          "num_proc_classe": "2208220",
+          "numero_formatado": "2.208.220",
+          "uf": "",
+          "processo": "REsp 2.208.220",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Acidente de Trânsito",
+          "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 32,
+          "timestamp": "03:42:15",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13335s"
+        },
+        {
+          "item": 22,
+          "num_registro": "202402581757",
+          "registro_formatado": "2024/0258175-7",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "2158555",
+          "numero_formatado": "2158555",
+          "uf": "CE",
+          "processo": "AgInt no REsp 2.158.555/CE",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2158555 - CE (2024/0258175-7)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Benedito Gonçalves",
+          "vistor": "Min. Paulo Sérgio Domingues",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Desapropriação Indireta",
+          "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "ESTADO DO CEARA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "INDUSTRIA BRASILEIRA DE SAL SA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "CIA. ADMINSTRADORA DE IMOVEIS"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "LUIZ GENTIL JUNIOR"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MARCELO MARTINS GENTIL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "DANIELA GENTIL AGUIAR"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "SERGIO ANDRE GENTIL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "BIANCA LOUISE GENTIL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "JOSE GENTIL JUNIOR"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "SILVIA LIMA GENTIL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MARIA BEATRIZ GENTIL FIGUEIREDO"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "JOAO GENTIL JUNIOR - ESPÓLIO"
+            }
+          ],
+          "advogados": [
+            "JOÃO RÉGIS NOGUEIRA MATIAS - CE009663",
+            "FERNANDO NEVES DA SILVA - DF002030"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 33,
+          "timestamp": "",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ"
+        },
+        {
+          "item": 23,
+          "num_registro": "202403000742",
+          "registro_formatado": "2024/0300074-2",
+          "sg_classe": "AREsp",
+          "classe_completa": "AgInt no AREsp",
+          "num_proc_classe": "2720037",
+          "numero_formatado": "2720037",
+          "uf": "RJ",
+          "processo": "AgInt no AREsp 2.720.037/RJ",
+          "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2720037 - RJ (2024/0300074-2)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Destaques",
+          "ind_categoria": "DM",
+          "assunto": "Transporte Terrestre",
+          "resultado_oficial": "PEDIDO DE VISTA",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "SUPERVIA CONCESSIONARIA DE TRANSPORTE FERROVIARIO S"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "SILVIA LETICIA DA SILVA TREVA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "SILVANI MARIA DA SILVA"
+            }
+          ],
+          "advogados": [
+            "NALU YUNES MARONES DE GUSMÃO - RJ093492",
+            "JONATHAN DE ANDRADE FERREIRA - RJ204084"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 17,
+          "timestamp": "03:37:52",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13072s"
+        },
+        {
+          "item": 24,
+          "num_registro": "202502718862",
+          "registro_formatado": "2025/0271886-2",
+          "sg_classe": "AREsp",
+          "classe_completa": "AgInt no AREsp",
+          "num_proc_classe": "3005181",
+          "numero_formatado": "3005181",
+          "uf": "DF",
+          "processo": "AgInt no AREsp 3.005.181/DF",
+          "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 3005181 - DF (2025/0271886-2)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Gurgel de Faria",
+          "vistor": "",
+          "ministro_sessao": "Min. Gurgel de Faria",
+          "categoria": "Destaques",
+          "ind_categoria": "DM",
+          "assunto": "Multas e demais Sanções",
+          "resultado_oficial": "PEDIDO DE VISTA",
+          "segredo_justica": true,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "M T DA C P"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MINISTÉRIO PÚBLICO DO DISTRITO FEDERAL E TERRITÓRIOS"
+            }
+          ],
+          "advogados": [
+            "ADRIANO SOARES BRANQUINHO - DF019172"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 12,
+          "timestamp": "03:21:05",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12065s"
+        },
+        {
+          "item": 25,
+          "num_registro": "202401422117",
+          "registro_formatado": "2024/0142211-7",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "2138434",
+          "numero_formatado": "2138434",
+          "uf": "MG",
+          "processo": "AgInt no REsp 2.138.434/MG",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2138434 - MG (2024/0142211-7)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Paulo Sérgio Domingues",
+          "vistor": "",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Destaques",
+          "ind_categoria": "DM",
+          "assunto": "Acidente de Trânsito",
+          "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "MAPFRE SEGUROS GERAIS S.A."
+            },
+            {
+              "papel": "Agravado",
+              "nome": "AUTOPISTA FERNAO DIAS S.A."
+            }
+          ],
+          "advogados": [
+            "JOCIMAR ESTALK - SP247302",
+            "CÁSSIO RAMOS HAANWINCKEL - RJ105688"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 30,
+          "timestamp": "03:41:22",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13282s"
+        },
+        {
+          "item": 26,
+          "num_registro": "202404379920",
+          "registro_formatado": "2024/0437992-0",
+          "sg_classe": "EDcl nos EDcl no AgInt no AREsp",
+          "classe_completa": "EDcl nos EDcl no AgInt no AREsp",
+          "num_proc_classe": "2807151",
+          "numero_formatado": "2807151",
+          "uf": "RO",
+          "processo": "EDcl nos EDcl no AgInt no AREsp 2.807.151/RO",
+          "cabecalho_pdf": "EDcl nos EDcl no AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2807151 - RO (2024/0437992-0)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Enquadramento",
+          "resultado_oficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "SALMO MATEUS DOS SANTOS"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "UNIÃO"
+            }
+          ],
+          "advogados": [
+            "VALERIO CESAR MILANI E SILVA - RO003934"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 21,
+          "timestamp": "00:24:50",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s"
+        },
+        {
+          "item": 27,
+          "num_registro": "202501697621",
+          "registro_formatado": "2025/0169762-1",
+          "sg_classe": "EDcl no AgInt no AREsp",
+          "classe_completa": "EDcl no AgInt no AREsp",
+          "num_proc_classe": "2934272",
+          "numero_formatado": "2934272",
+          "uf": "DF",
+          "processo": "EDcl no AgInt no AREsp 2.934.272/DF",
+          "cabecalho_pdf": "EDcl no AgInt no AGRAVO EM RECURSO ESPECIAL Nº 2934272 - DF (2025/0169762-1)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Enquadramento",
+          "resultado_oficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "EFIGENIA DOS SANTOS GUSMAO"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "UNIÃO"
+            }
+          ],
+          "advogados": [
+            "VALERIO CESAR MILANI E SILVA - RO003934"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 22,
+          "timestamp": "00:24:50",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s"
+        },
+        {
+          "item": 28,
+          "num_registro": "202500563484",
+          "registro_formatado": "2025/0056348-4",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "2198480",
+          "numero_formatado": "2198480",
+          "uf": "RJ",
+          "processo": "AgInt no REsp 2.198.480/RJ",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2198480 - RJ (2025/0056348-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Violação dos Princípios Administrativos",
+          "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "PAULO GOMES DOS SANTOS FILHO"
+            },
+            {
+              "papel": "Agravante",
+              "nome": "VALDEIR DIAS PINNA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+            }
+          ],
+          "advogados": [
+            "JONAS LOPES DE CARVALHO NETO - RJ129019"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 23,
+          "timestamp": "00:24:50",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s"
+        },
+        {
+          "item": 29,
+          "num_registro": "202401312707",
+          "registro_formatado": "2024/0131270-7",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "2136563",
+          "numero_formatado": "2136563",
+          "uf": "SC",
+          "processo": "AgInt no REsp 2.136.563/SC",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2136563 - SC (2024/0131270-7)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Salário-Educação",
+          "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "FAZENDA NACIONAL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "HELIO ROSINA"
+            }
+          ],
+          "advogados": [
+            "GIAN CARLO POSSAN - SC012812"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 24,
+          "timestamp": "00:24:50",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s"
+        },
+        {
+          "item": 30,
+          "num_registro": "202505049400",
+          "registro_formatado": "2025/0504940-0",
+          "sg_classe": "AREsp",
+          "classe_completa": "AgInt no AREsp",
+          "num_proc_classe": "3150164",
+          "numero_formatado": "3150164",
+          "uf": "DF",
+          "processo": "AgInt no AREsp 3.150.164/DF",
+          "cabecalho_pdf": "AgInt no AGRAVO EM RECURSO ESPECIAL Nº 3150164 - DF (2025/0504940-0)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Descontos Indevidos",
+          "resultado_oficial": "DEU PARCIAL PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "SINDICATO NACIONAL DOS PROCURADORES DA FAZENDA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "UNIÃO"
+            }
+          ],
+          "advogados": [
+            "HUGO MENDES PLUTARCO - DF025090"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 25,
+          "timestamp": "00:24:50",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s"
+        },
+        {
+          "item": 31,
+          "num_registro": "202503262483",
+          "registro_formatado": "2025/0326248-3",
+          "sg_classe": "REsp",
+          "classe_completa": "REsp",
+          "num_proc_classe": "2246863",
+          "numero_formatado": "2246863",
+          "uf": "DF",
+          "processo": "REsp 2.246.863/DF",
+          "cabecalho_pdf": "RECURSO ESPECIAL Nº 2246863 - DF (2025/0326248-3)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Regina Helena Costa",
+          "vistor": "",
+          "ministro_sessao": "Min. Regina Helena Costa",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Atualização de Conta",
+          "resultado_oficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Recorrente",
+              "nome": "WALTENCIR POLICARPO CORREIA"
+            },
+            {
+              "papel": "Recorrido",
+              "nome": "BANCO DO BRASIL SA"
+            }
+          ],
+          "advogados": [
+            "ADRIANO JOSÉ BORGES SILVA - DF048251",
+            "JORGE DONIZETI SANCHEZ - SP073055"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 26,
+          "timestamp": "00:24:50",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s"
+        },
+        {
+          "item": 32,
+          "num_registro": "202602017179",
+          "registro_formatado": "2026/0201717-9",
+          "sg_classe": "AREsp",
+          "classe_completa": "AREsp",
+          "num_proc_classe": "3272873",
+          "numero_formatado": "3272873",
+          "uf": "RJ",
+          "processo": "AREsp 3.272.873/RJ",
+          "cabecalho_pdf": "AGRAVO EM RECURSO ESPECIAL Nº 3272873 - RJ (2026/0201717-9)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Gurgel de Faria",
+          "vistor": "",
+          "ministro_sessao": "Min. Gurgel de Faria",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Multas e demais Sanções",
+          "resultado_oficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "PETRÓLEO BRASILEIRO S A PETROBRAS"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "ANG SERVICOS DE LIMPEZA DE TERRENOS LTDA"
+            }
+          ],
+          "advogados": [
+            "ÉSIO COSTA JÚNIOR - RJ059121",
+            "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 27,
+          "timestamp": "00:24:50",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s"
+        },
+        {
+          "item": 33,
+          "num_registro": "202602388040",
+          "registro_formatado": "2026/0238804-0",
+          "sg_classe": "REsp",
+          "classe_completa": "REsp",
+          "num_proc_classe": "2280217",
+          "numero_formatado": "2280217",
+          "uf": "MG",
+          "processo": "REsp 2.280.217/MG",
+          "cabecalho_pdf": "RECURSO ESPECIAL Nº 2280217 - MG (2026/0238804-0)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Gurgel de Faria",
+          "vistor": "",
+          "ministro_sessao": "Min. Gurgel de Faria",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Ambiental",
+          "resultado_oficial": "DEU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Recorrente",
+              "nome": "MINISTÉRIO PÚBLICO DO ESTADO DE MINAS GERAIS"
+            },
+            {
+              "papel": "Recorrido",
+              "nome": "MUNICÍPIO DE SANTA LUZIA"
+            }
+          ],
+          "advogados": [
+            "TIAGO COELHO DOS REIS - MG173633"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 28,
+          "timestamp": "00:24:50",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s"
+        },
+        {
+          "item": 34,
+          "num_registro": "202402608222",
+          "registro_formatado": "2024/0260822-2",
+          "sg_classe": "REsp",
+          "classe_completa": "AgInt no REsp",
+          "num_proc_classe": "2158163",
+          "numero_formatado": "2158163",
+          "uf": "RS",
+          "processo": "AgInt no REsp 2.158.163/RS",
+          "cabecalho_pdf": "AgInt no RECURSO ESPECIAL Nº 2158163 - RS (2024/0260822-2)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Paulo Sérgio Domingues",
+          "vistor": "",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "AFRMM/Adicional ao Frete para Renovação da Marinha Mercante",
+          "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "FAZENDA NACIONAL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "REUE COMERCIAL LTDA"
+            }
+          ],
+          "advogados": [
+            "ALINE JULIANA BARBOSA AMORIM - PR086487"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 29,
+          "timestamp": "00:24:50",
+          "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s"
+        }
+      ]
+    },
+    "pautaPdfUrl": "pautas/2026-12-01_primeira_turma_pauta.pdf",
+    "pautaOfficialUrl": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411344242/pdf",
+    "hermanHighlights": [
+      {
+        "title": "AgInt nos EDcl no REsp 2.205.669/SP e REsp 2.205.669/SP — Itens 10 e 11 da pauta",
+        "text": "Na condição de vistor, suscitou questão de ordem propondo a devolução de ambos os recursos ao relator, Min. Gurgel de Faria, em razão de o Supremo Tribunal Federal ter afetado a controvérsia em repercussão geral após o pedido de vista, viabilizando o sobrestamento dos feitos (acolhida à unanimidade).",
+        "timestamp": "00:38:01",
+        "seconds": 2281,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=2281s",
+        "processIndex": 2
+      },
+      {
+        "title": "AgInt no REsp 1.919.169/PR — Item 2 da pauta",
+        "text": "Como relator, votou pela rejeição da preliminar de não conhecimento do agravo interno da União e, no mérito, pelo seu provimento para reconsiderar a decisão agravada, conhecer parcialmente do recurso especial e negar-lhe provimento, restabelecendo o acórdão do TRF-4 que reconheceu a prescrição vintenária da pretensão indenizatória por desapropriação indireta (apossamento em 1960 e consumação em 1980; Súmula 119/STJ; art. 10 do Decreto-Lei n. 3.365/1941; Súmula 7/STJ quanto à Portaria DNER n. 136/1974; art. 172, V, do CC/1916). O colegiado acompanhou à unanimidade.",
+        "timestamp": "01:05:40",
+        "seconds": 3940,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=3940s",
+        "processIndex": 5
+      },
+      {
+        "title": "AgInt no REsp 2.234.854/PA — Item 3 da pauta",
+        "text": "Solicitou ouvir a segunda sustentação oral antes de confirmar o pedido de vista antecipada (01:42:03) após o voto complementado do relator, Min. Paulo Sérgio Domingues, pelo desprovimento do agravo interno do INCRA acerca da base de cálculo dos honorários advocatícios em cumprimento de sentença de desapropriação.",
+        "timestamp": "01:25:07",
+        "seconds": 5107,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=5107s",
+        "processIndex": 6
+      },
+      {
+        "title": "REsp 2.119.696/RJ — Item 5 da pauta",
+        "text": "Interveio diante de requerimento extemporâneo de sustentação oral formulado em mesa pela Procuradoria-Geral Federal em representação da ANATEL (sem inscrição prévia), registrando inconformismo quanto à inobservância do contraditório oral tempestivo pela União e ponderando a necessidade de resguardar igualmente a isonomia regimental após a informação de que a autarquia já havia sustentado no agravo interno em 20/10/2026 (02:22:26–02:25:55).",
+        "timestamp": "02:22:26",
+        "seconds": 8546,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=8546s",
+        "processIndex": 8
+      },
+      {
+        "title": "AgInt no AREsp 2.720.037/RJ — Item 23 da pauta",
+        "text": "Como relator, informou o dispositivo de seu voto pelo não provimento do agravo interno (03:38:37), ficando o julgamento suspenso por pedido de vista antecipada do Min. Paulo Sérgio Domingues.",
+        "timestamp": "03:37:52",
+        "seconds": 13072,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13072s",
+        "processIndex": 17
+      },
+      {
+        "title": "Organização de pauta e quórum dos feitos do Min. Benedito Gonçalves — Itens 13, 15, 16, 17, 21 e 25 da pauta (Início: 03:37:34 e 03:43:28)",
+        "text": "Solicitou que os processos em que não votava ficassem para o final da sessão (03:37:34) e participou da deliberação sobre o adiamento dos itens 17, 21 e 25 após a saída do Min. Gurgel de Faria, bem como da verificação do quórum de quatro julgadores que permitiu o prosseguimento dos itens 13, 15 e 16 (03:43:28–03:44:47).",
+        "timestamp": "",
+        "seconds": 0,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ"
+      },
+      {
+        "title": "REsp 2.205.669/SP (Item 11 da pauta) — Questão de ordem e devolução por repercussão geral no STF",
+        "text": "Suscitou a questão de ordem conjunta devolvendo este segundo recurso nos mesmos autos (registro 2025/0107251-5) ao relator, Min. Gurgel de Faria, para sobrestamento diante da repercussão geral reconhecida pelo STF.",
+        "timestamp": "00:37:24",
+        "seconds": 2244,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=2244s",
+        "processIndex": 3,
+        "partLabel": ""
+      }
+    ],
+    "highlights": [
+      {
+        "title": "AgInt no REsp 1.919.169/PR — Prescrição vintenária em desapropriação indireta e ineficácia interruptiva de decreto caduco",
+        "text": "À unanimidade, a Primeira Turma acompanhou o relator, Min. Herman Benjamin, dando provimento ao agravo interno da União para restabelecer o acórdão regional que reconheceu a prescrição em 1980 (apossamento em 1960), assentando que a caducidade do decreto expropriatório (art. 10 do Decreto-Lei n. 3.365/1941) e requerimento administrativo dos próprios proprietários não interrompem o prazo prescricional.",
+        "timestamp": "00:58:54",
+        "seconds": 3534,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=3534s"
+      },
+      {
+        "title": "AgInt no REsp 2.234.854/PA — Base de cálculo de honorários advocatícios diante de pedido alternativo em cumprimento de sentença",
+        "text": "Após sustentações orais do INCRA e dos expropriados sobre o impacto da ADI 2.332 (juros compensatórios de 12% vs. 6% ao ano) na definição da sucumbência em cumprimento de sentença, o relator, Min. Paulo Sérgio Domingues, votou pelo desprovimento do agravo interno; o Min. Herman Benjamin pediu vista antecipada.",
+        "timestamp": "01:13:25",
+        "seconds": 4405,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=4405s"
+      },
+      {
+        "title": "AgInt no RMS 78.081/RS — Retificação de data de vacância em concurso de cartórios e Provimento CNJ n. 219/2026",
+        "text": "À unanimidade (impedido o Min. Gurgel de Faria), a Turma acompanhou o relator, Min. Sérgio Kukina, e o parecer oral do MPF, conhecendo parcialmente e negando provimento ao agravo interno, ao afirmar que a estabilização da relação de vacâncias prevista no Provimento CNJ n. 219/2026 não impede a correção de erro material objetivo na data de vacância de serventia.",
+        "timestamp": "01:42:43",
+        "seconds": 6163,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=6163s"
+      },
+      {
+        "title": "REsp 2.119.696/RJ — Subsistência de carta de fiança bancária após recuperação judicial e transação da Lei n. 13.988/2020",
+        "text": "O relator, Min. Sérgio Kukina, votou pelo desprovimento do recurso especial do Banco Santander por entender que os regimes das Leis n. 11.101/2005 e n. 13.988/2020 preservam garantias de terceiros; o MPF manifestou-se em sentido contrário com base no art. 14 da Lei n. 13.988/2020, e o Min. Paulo Sérgio Domingues pediu vista antecipada.",
+        "timestamp": "02:06:57",
+        "seconds": 7617,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=7617s"
+      },
+      {
+        "title": "REsp 2.009.910/DF — Base de cálculo da CFEM (IN DNPM n. 6/2000) e prazo prescricional superveniente",
+        "text": "À unanimidade, a Turma negou provimento ao agravo interno da Mineração Corumbaense Reunida S.A. (mantendo a validade da IN DNPM n. 6/2000 quanto à dedução apenas dos tributos efetivamente apurados/recolhidos) e deu provimento ao agravo interno do DNPM/ANM para aplicar o prazo prescricional da Lei n. 9.636/1998 aos feitos em andamento.",
+        "timestamp": "02:58:53",
+        "seconds": 10733,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=10733s"
+      },
+      {
+        "title": "AREsp 3.307.052/GO — Apuração do VAF de usinas hidrelétricas pelo Preço Médio da Energia Hidráulica",
+        "text": "À unanimidade, a Turma acompanhou o Min. Gurgel de Faria, assentando que a metodologia do PMEH introduzida pela LC n. 158/2017 no art. 3º, § 14, da LC n. 63/1990 aplica-se indistintamente a todas as usinas hidrelétricas, submetidas ou não ao regime de cotas da Lei n. 12.783/2013.",
+        "timestamp": "02:39:58",
+        "seconds": 9598,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=9598s"
+      }
+    ],
+    "processes": [
+      {
+        "index": 1,
+        "heading": "AREsp 1.795.627/AM (Item 9 da pauta) — Questão de ordem sobre nulidade de intimação após baixa dos autos",
+        "processNumber": "AREsp 1.795.627/AM (Item 9 da pauta)",
+        "theme": "Questão de ordem sobre nulidade de intimação após baixa dos autos",
+        "timestamp": "00:26:05",
+        "seconds": 1565,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1565s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 1,
+          "code": "1. Improbidade Administrativa",
+          "short": "Improbidade Administrativa"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (após voto do relator rejeitando a questão de ordem, pediu vista o Min. Gurgel de Faria)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Nos termos do art. 272, § 8º, do CPC, a arguição de nulidade de intimação por ausência de cadastramento de novo procurador deve ser suscitada em capítulo preliminar do ato processual que cabia à parte praticar, não se admitindo simples petição para reabertura de prazo após o trânsito em julgado e a baixa dos autos.",
+        "teseType": "proposta",
+        "resumoDiscussao": "Em questão de ordem suscitada pelo relator, Min. Sérgio Kukina, discutiu-se o pedido de reabertura de prazo formulado por parte cuja procuradora não constava da autuação no STJ quando da decisão monocrática e do trânsito em julgado, tendo o juízo de origem restituído os autos ao STJ após provocação da causídica. O relator votou pela rejeição da reabertura de prazo com base no art. 272, § 8º, do CPC, invocando julgados da Segunda Seção e registrando inexistência de precedente específico da Primeira Seção. O Min. Paulo Sérgio Domingues destacou o tema à luz do art. 272, § 9º, do CPC, ponderando a dificuldade prática quando os autos já baixaram à origem e lembrando caso semelhante sob sua vista (2.082.763). Para exame conjunto de ambos os processos, o Min. Gurgel de Faria pediu vista.",
+        "pautaItems": [
+          {
+            "item": 9,
+            "processo": "AREsp 1.795.627/AM",
+            "categoria": "Prioritários",
+            "assunto": "Violação dos Princípios Administrativos",
+            "temaRepetitivo": "",
+            "resultadoOficial": "PEDIDO DE VISTA",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "WASHINGTON LUIZ GUEDES COELHO"
+              },
+              {
+                "papel": "Agravante",
+                "nome": "SAMARA FRANCO TRAVESSA GUEDES"
+              },
+              {
+                "papel": "Agravante",
+                "nome": "JERONIMO PARAGUASSU SANCHES DE OLIVEIRA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Violação dos Princípios Administrativos",
+        "temaRepetitivo": "",
+        "resultadoOficial": "PEDIDO DE VISTA",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "WASHINGTON LUIZ GUEDES COELHO"
+          },
+          {
+            "papel": "Agravante",
+            "nome": "SAMARA FRANCO TRAVESSA GUEDES"
+          },
+          {
+            "papel": "Agravante",
+            "nome": "JERONIMO PARAGUASSU SANCHES DE OLIVEIRA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "heading": "AgInt nos EDcl no REsp 2.205.669/SP (Item 10 da pauta) — Questão de ordem e devolução por repercussão geral no STF",
+        "processNumber": "AgInt nos EDcl no REsp 2.205.669/SP (Item 10 da pauta)",
+        "theme": "Questão de ordem e devolução por repercussão geral no STF",
+        "timestamp": "00:37:24",
+        "seconds": 2244,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=2244s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 12,
+          "code": "12. Direito Ambiental Urbanístico",
+          "short": "Direito Ambiental Urbanístico"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Questão de ordem acolhida (suspensão por repercussão geral e devolução ao relator)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": true,
+        "isHermanRelator": false,
+        "hermanManifestation": "Na condição de vistor, suscitou questão de ordem propondo a devolução do feito ao relator, Min. Gurgel de Faria, em virtude da afetação da matéria em repercussão geral pelo STF após o pedido de vista.",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Apregoado em conjunto com o REsp 2.205.669/SP (Item 11; citados oralmente como itens 9 e 10 na fala de abertura do presidente), o Min. Herman Benjamin informou sucintamente na sessão de 01/12/2026 que, após o seu pedido de vista (formulado em 20/10/2026, quando a Turma debateu faixa de APP no entorno de reservatório hidrelétrico), o STF afetou a controvérsia sob a sistemática da repercussão geral. Com concordância do relator, Min. Gurgel de Faria, e dos demais pares, a Turma acolheu a questão de ordem à unanimidade para devolver os autos ao relator para sobrestamento. Ressalva cadastral: o JSON e o PDF da pauta oficial registram o vistor (Min. Herman Benjamin) no campo relator e consignam resultado de provimento no Item 10, divergindo da proclamação oral da sessão de 01/12/2026.",
+        "pautaItems": [
+          {
+            "item": 10,
+            "processo": "AgInt nos EDcl no REsp 2.205.669",
+            "categoria": "Prioritários",
+            "assunto": "Dano Ambiental",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          },
+          {
+            "item": 11,
+            "processo": "REsp 2.205.669",
+            "categoria": "Prioritários",
+            "assunto": "Dano Ambiental",
+            "temaRepetitivo": "",
+            "resultadoOficial": "QUESTÃO DE ORDEM",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Dano Ambiental",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": []
+      },
+      {
+        "index": 3,
+        "heading": "REsp 2.205.669/SP (Item 11 da pauta) — Questão de ordem e devolução por repercussão geral no STF",
+        "processNumber": "REsp 2.205.669/SP (Item 11 da pauta)",
+        "theme": "Questão de ordem e devolução por repercussão geral no STF",
+        "timestamp": "00:37:24",
+        "seconds": 2244,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=2244s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 12,
+          "code": "12. Direito Ambiental Urbanístico",
+          "short": "Direito Ambiental Urbanístico"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Questão de ordem acolhida (suspensão por repercussão geral e devolução ao relator)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": true,
+        "isHermanRelator": false,
+        "hermanManifestation": "Suscitou a questão de ordem conjunta devolvendo este segundo recurso nos mesmos autos (registro 2025/0107251-5) ao relator, Min. Gurgel de Faria, para sobrestamento diante da repercussão geral reconhecida pelo STF.",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Segundo incidente apregoado em conjunto com o Item 10 no mesmo processo (2025/0107251-5), com acolhimento unânime da questão de ordem apresentada pelo Min. Herman Benjamin para devolução dos autos ao relator, Min. Gurgel de Faria, para sobrestamento em razão da afetação do tema pelo STF. A pauta oficial registra o vistor no campo relator e anota QUESTÃO DE ORDEM como resultado oficial.",
+        "pautaItems": [
+          {
+            "item": 10,
+            "processo": "AgInt nos EDcl no REsp 2.205.669",
+            "categoria": "Prioritários",
+            "assunto": "Dano Ambiental",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          },
+          {
+            "item": 11,
+            "processo": "REsp 2.205.669",
+            "categoria": "Prioritários",
+            "assunto": "Dano Ambiental",
+            "temaRepetitivo": "",
+            "resultadoOficial": "QUESTÃO DE ORDEM",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Dano Ambiental",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": []
+      },
+      {
+        "index": 4,
+        "heading": "AgInt no REsp 2.188.967/RJ (Item 1 da pauta) — Ação regressiva da Casa da Moeda contra ex-dirigente por reintegração trabalhista",
+        "processNumber": "AgInt no REsp 2.188.967/RJ (Item 1 da pauta)",
+        "theme": "Ação regressiva da Casa da Moeda contra ex-dirigente por reintegração trabalhista",
+        "timestamp": "00:39:07",
+        "seconds": 2347,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=2347s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 4,
+          "code": "4. Servidor Público Civil e Militar",
+          "short": "Servidor Público Civil e Militar"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (após voto do relator conhecendo parcialmente e negando provimento ao agravo interno, pediu vista antecipada o Min. Gurgel de Faria)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Assentada na sentença trabalhista transitada em julgado a existência de conduta ilícita de retaliação imputada ao ex-dirigente na dispensa de empregado público da Casa da Moeda do Brasil, a revisão dessa premissa e da alegada culpa concorrente da estatal em ação regressiva encontra óbice na Súmula 7/STJ, incidindo ainda a preclusão consumativa e a Súmula 284/STF quanto à indicação tardia ou genérica de dispositivos legais.",
+        "teseType": "proposta",
+        "resumoDiscussao": "O Dr. Tadeu Rabelo Pereira sustentou oralmente pelo agravante Tarcísio Jorge Caldas Pereira, alegando violação ao art. 1.022 do CPC pelo acolhimento de embargos de declaração com efeitos infringentes na origem para fazer prevalecer voto vencido sem omissão, ofensa aos arts. 504 e 506 do CPC pela extensão subjetiva de fundamentos da sentença trabalhista a terceiro não participante (cuja condenação definitiva decorreu de juízo de adequação no STF sobre motivação da dispensa em estatais) e violação aos arts. 187 e 422 do Código Civil. O relator, Min. Sérgio Kukina, votou pelo conhecimento parcial e desprovimento do agravo interno, apontando aplicação analógica da Súmula 284/STF, preclusão consumativa na indicação de dispositivos no agravo interno, submissão da Casa da Moeda ao regime prescricional do Decreto n. 20.910/1932 e óbice da Súmula 7/STJ quanto ao dolo/culpa e à alegada culpa concorrente. O Min. Gurgel de Faria pediu vista antecipada.",
+        "pautaItems": [
+          {
+            "item": 1,
+            "processo": "AgInt no REsp 2.188.967/RJ",
+            "categoria": "Sustentações Orais",
+            "assunto": "Responsabilidade Civil do Servidor Público / Indenização ao Erário",
+            "temaRepetitivo": "",
+            "resultadoOficial": "PEDIDO DE VISTA",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "TARCISIO JORGE CALDAS PEREIRA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "CASA DA MOEDA DO BRASIL - CMB"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Responsabilidade Civil do Servidor Público / Indenização ao Erário",
+        "temaRepetitivo": "",
+        "resultadoOficial": "PEDIDO DE VISTA",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "TARCISIO JORGE CALDAS PEREIRA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "CASA DA MOEDA DO BRASIL - CMB"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "heading": "AgInt no REsp 1.919.169/PR (Item 2 da pauta) — Prescrição vintenária em desapropriação indireta",
+        "processNumber": "AgInt no REsp 1.919.169/PR (Item 2 da pauta)",
+        "theme": "Prescrição vintenária em desapropriação indireta",
+        "timestamp": "00:58:54",
+        "seconds": 3534,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=3534s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 2,
+          "code": "2. Desapropriação / Intervenção do Estado",
+          "short": "Desapropriação / Intervenção do Estado"
+        },
+        "relator": "Min. Herman Benjamin",
+        "relatores": [
+          {
+            "name": "Min. Herman Benjamin",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": true
+          }
+        ],
+        "resultado": "Provido",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime",
+        "isRelevant": true,
+        "hasHerman": true,
+        "isHermanRelator": true,
+        "hermanManifestation": "Como relator (01:05:40–01:12:44), afastou a preliminar de falta de impugnação específica arguida em contrarrazões e deu provimento ao agravo interno da União para reconsiderar a decisão agravada, conhecer parcialmente do recurso especial e negar-lhe provimento, restabelecendo o acórdão do TRF-4 pela prescrição.",
+        "tese": "Na desapropriação indireta sob a vigência do Código Civil de 1916, a pretensão indenizatória prescreve em 20 anos (Súmula 119/STJ), contados do efetivo apossamento administrativo pelo princípio da actio nata; a caducidade de decreto expropriatório anterior (art. 10 do Decreto-Lei n. 3.365/1941) e o requerimento administrativo formulado pelos próprios proprietários não interrompem a prescrição, tampouco sendo possível interromper prazo já consumado ou rever premissa pericial sobre a área atingida pela Portaria DNER n. 136/1974 diante da Súmula 7/STJ.",
+        "teseType": "final",
+        "resumoDiscussao": "O Dr. Thiago Cantarin Moretti Pacheco sustentou oralmente pelos agravados Floriano Galeb e Gleni Galeb, defendendo o não conhecimento do agravo interno da União por ausência de impugnação específica e a ocorrência de três causas interruptivas da prescrição vintenária (BR-116/PR). O relator, Min. Herman Benjamin, rejeitou a preliminar de não conhecimento observando que a União impugnou especificamente ambos os fundamentos da decisão agravada. No mérito, assentou que o apossamento remonta a 1960 (prescrição consumada em 1980 sob o CC/1916, antes da transição do art. 2.028 do CC/2002), que a Portaria DNER n. 136/1974 tratou de duplicação na margem oposta da rodovia (Súmula 7/STJ), que a caducidade do decreto de utilidade pública não reabre nem interrompe o prazo prescricional e que pedido administrativo dos proprietários de 05/07/1984 não configura reconhecimento de direito pelo devedor (art. 172, V, do CC/1916). A Turma acompanhou à unanimidade.",
+        "pautaItems": [
+          {
+            "item": 2,
+            "processo": "AgInt no REsp 1.919.169/PR",
+            "categoria": "Sustentações Orais",
+            "assunto": "Desapropriação Indireta",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "UNIÃO"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "FLORIANO GALEB"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "GLENI GALEB"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Desapropriação Indireta",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "UNIÃO"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "FLORIANO GALEB"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "GLENI GALEB"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "heading": "AgInt no REsp 2.234.854/PA (Item 3 da pauta) — Base de cálculo de honorários advocatícios em cumprimento de sentença de desapropriação",
+        "processNumber": "AgInt no REsp 2.234.854/PA (Item 3 da pauta)",
+        "theme": "Base de cálculo de honorários advocatícios em cumprimento de sentença de desapropriação",
+        "timestamp": "01:13:25",
+        "seconds": 4405,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=4405s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 2,
+          "code": "2. Desapropriação / Intervenção do Estado",
+          "short": "Desapropriação / Intervenção do Estado"
+        },
+        "relator": "Min. Paulo Sérgio Domingues",
+        "relatores": [
+          {
+            "name": "Min. Paulo Sérgio Domingues",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (após voto do relator negando provimento ao agravo interno do INCRA, pediu vista antecipada o Min. Herman Benjamin)",
+        "isRelevant": true,
+        "hasHerman": true,
+        "isHermanRelator": false,
+        "hermanManifestation": "Após a sustentação oral do INCRA (01:25:07), manifestou intenção de pedir vista solicitando ouvir a defesa dos agravados; após a segunda sustentação e a complementação oral do relator, confirmou o pedido de vista antecipada (01:42:03).",
+        "tese": "A apresentação de cálculo alternativo pelo exequente em cumprimento de sentença, motivada por divergência jurisprudencial legítima entre o título executivo transitado em julgado (juros compensatórios de 12% ao ano) e a superveniente orientação da ADI 2.332 (6% ao ano), seguida de concordância imediata com o valor impugnado pela autarquia expropriante, revela boa-fé processual e não autoriza utilizar o montante principal de 12% como base de cálculo da sucumbência do art. 85, § 2º, do CPC.",
+        "teseType": "proposta",
+        "resumoDiscussao": "Sustentaram oralmente o Dr. André Lopes de Sousa pelo INCRA (pleiteando a incidência dos honorários de 10% sobre a diferença entre o cálculo principal de 12% e o valor homologado, por força do art. 85, § 2º, do CPC) e a Dra. Luísa Boaventura Teixeira Brzezinski Cunha pelos agravados Eglair Beraldini e Doralice Glória Abrantes Beraldini (argumentando que a redução de cerca de R$ 26 milhões para R$ 17,8 milhões decorreu da ADI 2.332 e que houve pronta concordância com o cálculo de R$ 15,1 milhões do INCRA, além de sustentar incidência da Súmula 182/STJ e Súmula 7/STJ). O relator, Min. Paulo Sérgio Domingues, manteve o desprovimento do agravo interno e anunciou acréscimo de fundamentação ressaltando a boa-fé processual e a ausência de dissenso artificial. O Min. Herman Benjamin pediu vista antecipada.",
+        "pautaItems": [
+          {
+            "item": 3,
+            "processo": "AgInt no REsp 2.234.854/PA",
+            "categoria": "Sustentações Orais",
+            "assunto": "Desapropriação Indireta",
+            "temaRepetitivo": "",
+            "resultadoOficial": "PEDIDO DE VISTA",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "EGLAIR BERALDINI"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "DORALICE GLORIA ABRANTES BERALDINI"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Desapropriação Indireta",
+        "temaRepetitivo": "",
+        "resultadoOficial": "PEDIDO DE VISTA",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "EGLAIR BERALDINI"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "DORALICE GLORIA ABRANTES BERALDINI"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "heading": "AgInt no RMS 78.081/RS (Item 4 da pauta) — Concurso de serventias extrajudiciais e retificação da lista de vacâncias",
+        "processNumber": "AgInt no RMS 78.081/RS (Item 4 da pauta)",
+        "theme": "Concurso de serventias extrajudiciais e retificação da lista de vacâncias",
+        "timestamp": "01:42:43",
+        "seconds": 6163,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=6163s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 5,
+          "code": "5. Atos Administrativos",
+          "short": "Atos Administrativos"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Conhecido parcialmente e desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime (registrado impedimento do Min. Gurgel de Faria)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "A estabilização da relação geral de vacâncias prevista no Provimento CNJ n. 219/2026 não confere imutabilidade absoluta a ponto de perpetuar erro material objetivo na data de criação ou vacância de serventia extrajudicial, persistindo o poder-dever da Administração de retificar o registro para observância do critério cronológico do art. 16 da Lei n. 8.935/1994, sem sujeição à decadência administrativa quando inexistente invalidação de ato constitutivo de direito adquirido.",
+        "teseType": "final",
+        "resumoDiscussao": "O Dr. Jairo Lemos Neto Júnior sustentou oralmente pela agravante Cíntia Pommerening, impugnando a reordenação tardia da lista de vacâncias (ocorrida em 2024 em edital de 2019), que alterou o critério de oferta do 3º Tabelionato de Protestos de Porto Alegre de provimento para remoção, invocando o Provimento CNJ n. 219/2026 e as Resoluções CNJ n. 80 e 81/2009. O Subprocurador-Geral da República Dr. Humberto Jacques de Medeiros opinou oralmente pelo desprovimento, diferenciando atos declaratórios e constitutivos e sustentando o dever administrativo de corrigir erro declaratório. O relator, Min. Sérgio Kukina, conheceu parcialmente do agravo interno (aplicando a Súmula 182/STJ quanto à tese subsidiária não enfrentada, na esteira do EREsp 1.424.404/SP) e negou-lhe provimento por unanimidade, afirmando que o Provimento CNJ n. 219/2026 não convalida inexatidões objetivas na data da vacância.",
+        "pautaItems": [
+          {
+            "item": 4,
+            "processo": "AgInt no RMS 78.081/RS",
+            "categoria": "Sustentações Orais",
+            "assunto": "Concurso para serventia extrajudicial",
+            "temaRepetitivo": "",
+            "resultadoOficial": "CONHECEU PARCIALMENTE DO RECURSO, MAS LHE NEGOU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "CINTIA POMMERENING"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "ESTADO DO RIO GRANDE DO SUL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "JEVERSON LUIS BOTTEGA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Concurso para serventia extrajudicial",
+        "temaRepetitivo": "",
+        "resultadoOficial": "CONHECEU PARCIALMENTE DO RECURSO, MAS LHE NEGOU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "CINTIA POMMERENING"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "ESTADO DO RIO GRANDE DO SUL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "JEVERSON LUIS BOTTEGA"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "heading": "REsp 2.119.696/RJ (Item 5 da pauta) — Subsistência de carta de fiança bancária após recuperação judicial e transação",
+        "processNumber": "REsp 2.119.696/RJ (Item 5 da pauta)",
+        "theme": "Subsistência de carta de fiança bancária após recuperação judicial e transação",
+        "timestamp": "02:06:57",
+        "seconds": 7617,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=7617s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 9,
+          "code": "9. Poder de Polícia (Exceto Ambiental)",
+          "short": "Poder de Polícia (Exceto Ambiental)"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (após voto do relator pelo desprovimento do recurso especial, pediu vista antecipada o Min. Paulo Sérgio Domingues)",
+        "isRelevant": true,
+        "hasHerman": true,
+        "isHermanRelator": false,
+        "hermanManifestation": "Interveio (02:22:26–02:25:55) diante de pedido extemporâneo de sustentação oral da Procuradoria-Geral Federal (ANATEL) sem inscrição prévia, criticando a falha da União quanto ao contraditório oral tempestivo e concordando com a necessidade de preservar a isonomia regimental.",
+        "tese": "A aprovação de plano de recuperação judicial (Lei n. 11.101/2005) e a posterior transação de crédito público (Lei n. 13.988/2020) submetem-se a regimes jurídicos especiais que preservam, em regra, as garantias prestadas por terceiros e os direitos do credor em face de coobrigados e fiadores, não se aplicando as regras gerais do Código Civil sobre novação extintiva ou extinção da fiança para autorizar o desentranhamento da carta de fiança bancária.",
+        "teseType": "proposta",
+        "resumoDiscussao": "O Dr. Heleno Taveira Torres sustentou oralmente pelo Banco Santander (Brasil) S.A., defendendo que a transação pactuada entre a ANATEL e o grupo Oi S.A. em recuperação judicial sem anuência expressa do fiador extingue a garantia fidejussória (arts. 819 e 844, § 1º, do Código Civil e art. 109 do CTN). A presidência indeferiu pedido extemporâneo de nova sustentação oral em mesa pelo Dr. Fábio Monerá (que esclareceu já ter sustentado no agravo interno em 20/10/2026), após intervenções dos Ministros Herman Benjamin e Regina Helena Costa. Como custos legis, o Dr. Humberto Jacques de Medeiros divergiu do recorrente quanto à supremacia do Código Civil, mas sustentou que o art. 14 da Lei n. 13.988/2020, ao permitir condicionar a transação à manutenção das garantias, implica a contrario sensu que sem tal condicionamento expresso a fiança não se prorroga. O relator votou pelo desprovimento do recurso especial; após registro do Min. Gurgel de Faria sobre decisão monocrática sua em sentido contrário, o Min. Paulo Sérgio Domingues pediu vista antecipada.",
+        "pautaItems": [
+          {
+            "item": 5,
+            "processo": "REsp 2.119.696/RJ",
+            "categoria": "Sustentações Orais",
+            "assunto": "Multas e demais Sanções",
+            "temaRepetitivo": "",
+            "resultadoOficial": "PEDIDO DE VISTA",
+            "partes": [
+              {
+                "papel": "Recorrente",
+                "nome": "BANCO SANTANDER (BRASIL) S.A."
+              },
+              {
+                "papel": "Recorrido",
+                "nome": "AGENCIA NACIONAL DE TELECOMUNICACOES"
+              },
+              {
+                "papel": "Recorrido",
+                "nome": "OI S.A. - EM RECUPERACAO JUDICIAL - SUCESSORA DE"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Multas e demais Sanções",
+        "temaRepetitivo": "",
+        "resultadoOficial": "PEDIDO DE VISTA",
+        "partes": [
+          {
+            "papel": "Recorrente",
+            "nome": "BANCO SANTANDER (BRASIL) S.A."
+          },
+          {
+            "papel": "Recorrido",
+            "nome": "AGENCIA NACIONAL DE TELECOMUNICACOES"
+          },
+          {
+            "papel": "Recorrido",
+            "nome": "OI S.A. - EM RECUPERACAO JUDICIAL - SUCESSORA DE"
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "heading": "AREsp 3.307.052/GO (Item 6 da pauta) — Repartição de ICMS (VAF) e Preço Médio da Energia Hidrelétrica da LC n. 158/2017",
+        "processNumber": "AREsp 3.307.052/GO (Item 6 da pauta)",
+        "theme": "Repartição de ICMS (VAF) e Preço Médio da Energia Hidrelétrica da LC n. 158/2017",
+        "timestamp": "02:39:58",
+        "seconds": 9598,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=9598s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Conhecido e desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "A alteração promovida pela Lei Complementar n. 158/2017 no art. 3º, § 14, da Lei Complementar n. 63/1990 instituiu o Preço Médio da Energia Hidráulica (PMEH), divulgado pela ANEEL, como critério objetivo e uniforme para apuração do Valor Adicionado Fiscal (VAF) na composição da cota-parte municipal do ICMS, aplicando-se indistintamente a todas as usinas hidrelétricas, estejam ou não submetidas ao regime de cotas da Lei n. 12.783/2013.",
+        "teseType": "final",
+        "resumoDiscussao": "O Dr. Nemuel Kessler Gonçalves dos Santos sustentou oralmente pelo Município de Minaçu/GO, pleiteando o afastamento da Súmula 7/STJ, o reconhecimento de omissão (arts. 489 e 1.022 do CPC) e a inaplicabilidade do art. 3º, § 14, da LC n. 63/1990 à Usina Hidrelétrica de Serra da Mesa por não integrar o regime de cotas da MP n. 579/2012 (Lei n. 12.783/2013). O relator, Min. Gurgel de Faria, conheceu do agravo para conhecer do recurso especial, rejeitou a negativa de prestação jurisdicional e negou provimento ao apelo, assentando o caráter geral e redistributivo do PMEH para todas as usinas hidrelétricas. A Turma acompanhou à unanimidade.",
+        "pautaItems": [
+          {
+            "item": 6,
+            "processo": "AREsp 3.307.052/GO",
+            "categoria": "Sustentações Orais",
+            "assunto": "Fundo de Participação dos Municípios",
+            "temaRepetitivo": "",
+            "resultadoOficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "MUNICIPIO DE MINACU"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "ESTADO DE GOIAS"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Fundo de Participação dos Municípios",
+        "temaRepetitivo": "",
+        "resultadoOficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "MUNICIPIO DE MINACU"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "ESTADO DE GOIAS"
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "heading": "REsp 2.009.910/DF (Item 7 da pauta — AgInt do DNPM/ANM) — CFEM e aplicação de prazo prescricional superveniente",
+        "processNumber": "REsp 2.009.910/DF (Item 7 da pauta",
+        "theme": "AgInt do DNPM/ANM) — CFEM e aplicação de prazo prescricional superveniente",
+        "timestamp": "02:58:53",
+        "seconds": 10733,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=10733s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Em cobrança de diferenças de Compensação Financeira pela Exploração de Recursos Minerais (CFEM), aplica-se o prazo prescricional previsto na legislação patrimonial superveniente (Lei n. 9.636/1998) aos feitos em andamento em favor do ente público, mantendo-se devido o período posterior não atingido pela prescrição.",
+        "teseType": "final",
+        "resumoDiscussao": "Julgado em conjunto com o agravo interno da mineradora (Item 8), sob sustentações inscritas do Dr. Eric Diniz Casimiro (que fez uso único da palavra pelos dois recursos) e da Dra. Camilla Gambarra Moreira pela ANM/DNPM (que ao final requereu constar expressamente que o período posterior permanece devido). O relator, Min. Sérgio Kukina, deu provimento ao agravo interno do DNPM/ANM, ajustando a decisão agravada que havia limitado a análise ao recorte do Decreto n. 20.910/1932, para aplicar a Lei n. 9.636/1998 superveniente em favor do ente público, com explicitação na ementa quanto ao período posterior devido. A Turma acompanhou à unanimidade.",
+        "pautaItems": [
+          {
+            "item": 7,
+            "processo": "REsp 2.009.910/DF",
+            "categoria": "Sustentações Orais",
+            "assunto": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          },
+          {
+            "item": 8,
+            "processo": "REsp 2.009.910/DF",
+            "categoria": "Sustentações Orais",
+            "assunto": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": []
+      },
+      {
+        "index": 11,
+        "heading": "REsp 2.009.910/DF (Item 8 da pauta — AgInt da Mineração Corumbaense Reunida S.A.) — CFEM: base de cálculo e IN DNPM n. 6/2000",
+        "processNumber": "REsp 2.009.910/DF (Item 8 da pauta",
+        "theme": "AgInt da Mineração Corumbaense Reunida S.A.) — CFEM: base de cálculo e IN DNPM n. 6/2000",
+        "timestamp": "02:58:53",
+        "seconds": 10733,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=10733s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "É legítima a Instrução Normativa DNPM n. 6/2000 ao disciplinar a apuração do faturamento líquido para fins de CFEM (art. 2º da Lei n. 8.001/1990 e art. 14, II, do Decreto n. 1/1991), admitindo a dedução apenas dos tributos efetivamente apurados e recolhidos conforme escrituração fiscal, e não dos tributos meramente incidentes sem abatimento de créditos.",
+        "teseType": "final",
+        "resumoDiscussao": "O Dr. Eric Diniz Casimiro sustentou oralmente pela Mineração Corumbaense Reunida S.A., distinguindo o precedente do Min. Teori Zavascki (REsp 756.530, restrito a despesas de frete) e alegando que a IN DNPM n. 6/2000 teria extrapolado o art. 2º da Lei n. 8.001/1990 ao substituir \"tributos incidentes\" por \"tributos efetivamente apurados conforme escrituração fiscal\". O relator, Min. Sérgio Kukina, manteve o entendimento consolidado na Primeira Seção (invocando inclusive precedente do Min. Gurgel de Faria) pela legalidade da IN DNPM n. 6/2000 e impossibilidade de decotamento da base de cálculo pretendido pela mineradora, negando provimento ao agravo interno à unanimidade.",
+        "pautaItems": [
+          {
+            "item": 7,
+            "processo": "REsp 2.009.910/DF",
+            "categoria": "Sustentações Orais",
+            "assunto": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          },
+          {
+            "item": 8,
+            "processo": "REsp 2.009.910/DF",
+            "categoria": "Sustentações Orais",
+            "assunto": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Compensação Financeira pela Exploração de Recursos Minerais (CFEM)",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": []
+      },
+      {
+        "index": 12,
+        "heading": "AgInt no AREsp 3.005.181/DF (Item 24 da pauta) — Processo sob segredo de justiça",
+        "processNumber": "AgInt no AREsp 3.005.181/DF (Item 24 da pauta)",
+        "theme": "Processo sob segredo de justiça",
+        "timestamp": "03:21:05",
+        "seconds": 12065,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12065s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 9,
+          "code": "9. Poder de Polícia (Exceto Ambiental)",
+          "short": "Poder de Polícia (Exceto Ambiental)"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (após voto do relator negando provimento ao agravo interno, pediu vista antecipada o Min. Paulo Sérgio Domingues)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Apregoado antecipadamente no bloco dos destaques, o relator, Min. Gurgel de Faria, anunciou apenas a conclusão de seu voto pelo desprovimento do agravo interno, reservando eventual debate para após a vista antecipada requerida pelo Min. Paulo Sérgio Domingues. Nota de privacidade: o feito tramita sob segredo de justiça no cadastro oficial da sessão (assunto cadastral: Multas e demais Sanções), razão pela qual não houve exposição de mérito na transmissão oral e este relato omite nomes de partes e advogados.",
+        "pautaItems": [
+          {
+            "item": 24,
+            "processo": "AgInt no AREsp 3.005.181/DF",
+            "categoria": "Destaques",
+            "assunto": "Multas e demais Sanções",
+            "temaRepetitivo": "",
+            "resultadoOficial": "PEDIDO DE VISTA",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "M T DA C P"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MINISTÉRIO PÚBLICO DO DISTRITO FEDERAL E TERRITÓRIOS"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Multas e demais Sanções",
+        "temaRepetitivo": "",
+        "resultadoOficial": "PEDIDO DE VISTA",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "M T DA C P"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MINISTÉRIO PÚBLICO DO DISTRITO FEDERAL E TERRITÓRIOS"
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "heading": "AgInt no REsp 1.499.833/PE (Item 18 da pauta) — Recurso contra acórdão de conformação a precedentes repetitivos",
+        "processNumber": "AgInt no REsp 1.499.833/PE (Item 18 da pauta)",
+        "theme": "Recurso contra acórdão de conformação a precedentes repetitivos",
+        "timestamp": "03:22:14",
+        "seconds": 12134,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12134s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 2,
+          "code": "2. Desapropriação / Intervenção do Estado",
+          "short": "Desapropriação / Intervenção do Estado"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime (com acréscimo de fundamentação do voto-vista acolhido pelo relator e acompanhado pela Min. Regina Helena Costa)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Realizado juízo de conformação ou retratação pelo órgão julgador de origem em atendimento a precedentes qualificados (Temas 613/STJ e 826/STF), a discussão sobre a aplicação da tese vinculante encerra-se na instância ordinária (QO no Ag 1.154.599/SP), distinguindo-se tal hipótese do recurso especial interposto contra acórdão comum e inadmitido com base no art. 1.030, V, do CPC com subsequente agravo do art. 1.042 do CPC.",
+        "teseType": "final",
+        "resumoDiscussao": "Ao proferir voto-vista, o Min. Gurgel de Faria distinguiu a hipótese dos autos (Usina Petribu S/A vs. União; intervenção no domínio econômico) daquela examinada no AgInt no AREsp 1.238.838/MG: enquanto no caso mineiro o recurso impugnava acórdão comum inadmitido pela Súmula 7/STJ e remetido via art. 1.042 do CPC, aqui o recurso especial atacava acórdão proferido em juízo de retratação/conformação aos Temas 613/STJ e 826/STF, atraindo a QO no Ag 1.154.599/SP. O vistor acompanhou o relator pelo desprovimento do agravo interno com ressalva parcial na fundamentação para explicitar essa distinção, sendo o acréscimo aderido pela Min. Regina Helena Costa e incorporado pelo relator, Min. Sérgio Kukina, à unanimidade.",
+        "pautaItems": [
+          {
+            "item": 18,
+            "processo": "AgInt no REsp 1.499.833/PE",
+            "categoria": "Votos-Vista",
+            "assunto": "Intervenção no Domínio Econômico",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "USINA PETRIBU S/A"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "UNIÃO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Intervenção no Domínio Econômico",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "USINA PETRIBU S/A"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "UNIÃO"
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "heading": "AgInt no REsp 1.900.817/RJ (Item 19 da pauta) — Astreintes em obrigação ambiental e Súmula 283/STF",
+        "processNumber": "AgInt no REsp 1.900.817/RJ (Item 19 da pauta)",
+        "theme": "Astreintes em obrigação ambiental e Súmula 283/STF",
+        "timestamp": "03:29:13",
+        "seconds": 12553,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12553s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 12,
+          "code": "12. Direito Ambiental Urbanístico",
+          "short": "Direito Ambiental Urbanístico"
+        },
+        "relator": "Min. Regina Helena Costa",
+        "relatores": [
+          {
+            "name": "Min. Regina Helena Costa",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime (acréscimo de fundamentação do voto-vista incorporado pela relatora)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Incide a Súmula 283/STF quando a parte recorrente impugna o valor ou a periodicidade das astreintes sob a alegação de exiguidade do prazo liminar de 120 dias para retirada de material excedente, mas deixa incólume fundamento autônomo do acórdão regional que previa a possibilidade de alteração técnica desse prazo no curso do cumprimento.",
+        "teseType": "final",
+        "resumoDiscussao": "Prosseguindo no julgamento com voto-vista do Min. Gurgel de Faria, o vistor acompanhou integralmente a relatora, Min. Regina Helena Costa, negando provimento ao agravo interno da Harsco Metals Ltda. (em demanda movida pelo MPF, MPRJ e Município de Volta Redonda), acrescentando a aplicação da Súmula 283/STF pela ausência de impugnação ao fundamento autônomo sobre a flexibilidade do prazo de 120 dias conforme questões técnicas. A relatora agregou os acréscimos e a Turma negou provimento à unanimidade.",
+        "pautaItems": [
+          {
+            "item": 19,
+            "processo": "AgInt no REsp 1.900.817/RJ",
+            "categoria": "Votos-Vista",
+            "assunto": "DIREITO AMBIENTAL",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "HARSCO METALS LTDA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MUNICÍPIO DE VOLTA REDONDA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "DIREITO AMBIENTAL",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "HARSCO METALS LTDA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MUNICÍPIO DE VOLTA REDONDA"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "heading": "AgInt no REsp 1.962.117/RJ (Item 20 da pauta) — Obrigação ambiental e ausência de prequestionamento",
+        "processNumber": "AgInt no REsp 1.962.117/RJ (Item 20 da pauta)",
+        "theme": "Obrigação ambiental e ausência de prequestionamento",
+        "timestamp": "03:32:34",
+        "seconds": 12754,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12754s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 12,
+          "code": "12. Direito Ambiental Urbanístico",
+          "short": "Direito Ambiental Urbanístico"
+        },
+        "relator": "Min. Regina Helena Costa",
+        "relatores": [
+          {
+            "name": "Min. Regina Helena Costa",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo conexo ao Item 19 envolvendo as mesmas partes (Harsco Metals Ltda. vs. MPF, MPRJ e Município de Volta Redonda). Em voto-vista, o Min. Gurgel de Faria apontou que neste feito a tese da insuficiência do prazo não foi examinada pelo tribunal de origem nem suscitada em embargos de declaração, carecendo de prequestionamento, e acompanhou integralmente a relatora, Min. Regina Helena Costa, pelo desprovimento do agravo interno à unanimidade.",
+        "pautaItems": [
+          {
+            "item": 20,
+            "processo": "AgInt no REsp 1.962.117/RJ",
+            "categoria": "Votos-Vista",
+            "assunto": "DIREITO AMBIENTAL",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "HARSCO METALS LTDA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MUNICÍPIO DE VOLTA REDONDA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "DIREITO AMBIENTAL",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "HARSCO METALS LTDA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MUNICÍPIO DE VOLTA REDONDA"
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "heading": "AgInt no AREsp 2.549.759/SP (Item 14 da pauta) — Indenização por dano material e óbices sumulares",
+        "processNumber": "AgInt no AREsp 2.549.759/SP (Item 14 da pauta)",
+        "theme": "Indenização por dano material e óbices sumulares",
+        "timestamp": "03:34:24",
+        "seconds": 12864,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12864s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 7,
+          "code": "7. Responsabilidade Civil da Administração",
+          "short": "Responsabilidade Civil da Administração"
+        },
+        "relator": "Min. Benedito Gonçalves",
+        "relatores": [
+          {
+            "name": "Min. Benedito Gonçalves",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido (para conhecer em parte do recurso especial e negar-lhe provimento)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Maioria (vencido o relator, Min. Benedito Gonçalves)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Retomado o julgamento com o voto-vista da Min. Regina Helena Costa, que acompanhou a divergência inaugurada pelo Min. Gurgel de Faria e secundada pelo Min. Paulo Sérgio Domingues para dar provimento ao agravo interno da Fazenda do Estado de São Paulo, conhecer em parte do recurso especial e, nessa extensão, negar-lhe provimento, restabelecendo a improcedência dos pedidos diante das Súmulas 5 e 7/STJ e 283/STF. O Min. Sérgio Kukina também acompanhou a divergência, proclamando-se o resultado por maioria, vencido o relator originário, Min. Benedito Gonçalves, e designado redator para o acórdão o Min. Gurgel de Faria.",
+        "pautaItems": [
+          {
+            "item": 14,
+            "processo": "AgInt no AREsp 2.549.759/SP",
+            "categoria": "Preferências de Julgamento",
+            "assunto": "Indenização por Dano Material",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "FAZENDA DO ESTADO DE SÃO PAULO"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "ALTOCAPITAL AJAX FUNDO DE INVESTIMENTO DE ACOES"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "ALVARO LUIZ ALVES DE LIMA DE ALVARES OTERO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Indenização por Dano Material",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "FAZENDA DO ESTADO DE SÃO PAULO"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "ALTOCAPITAL AJAX FUNDO DE INVESTIMENTO DE ACOES"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "ALVARO LUIZ ALVES DE LIMA DE ALVARES OTERO"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "heading": "AgInt no AREsp 2.720.037/RJ (Item 23 da pauta) — Transporte ferroviário (SuperVia)",
+        "processNumber": "AgInt no AREsp 2.720.037/RJ (Item 23 da pauta)",
+        "theme": "Transporte ferroviário (SuperVia)",
+        "timestamp": "03:37:52",
+        "seconds": 13072,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13072s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 7,
+          "code": "7. Responsabilidade Civil da Administração",
+          "short": "Responsabilidade Civil da Administração"
+        },
+        "relator": "Min. Herman Benjamin",
+        "relatores": [
+          {
+            "name": "Min. Herman Benjamin",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": true
+          }
+        ],
+        "resultado": "Pedido de vista",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (após voto do relator negando provimento ao agravo interno, pediu vista antecipada o Min. Paulo Sérgio Domingues)",
+        "isRelevant": false,
+        "hasHerman": true,
+        "isHermanRelator": true,
+        "hermanManifestation": "Como relator, anunciou o dispositivo de seu voto pelo não provimento do agravo interno da SuperVia Concessionária de Transporte Ferroviário S.A., dispensando a leitura da ementa diante do pedido de vista anunciado.",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Apregoado no bloco dos destaques, o relator, Min. Herman Benjamin, proferiu voto sintético anunciando apenas a conclusão pelo desprovimento do agravo interno. O Min. Paulo Sérgio Domingues pediu vista antecipada para exame mais detido dos autos.",
+        "pautaItems": [
+          {
+            "item": 23,
+            "processo": "AgInt no AREsp 2.720.037/RJ",
+            "categoria": "Destaques",
+            "assunto": "Transporte Terrestre",
+            "temaRepetitivo": "",
+            "resultadoOficial": "PEDIDO DE VISTA",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "SUPERVIA CONCESSIONARIA DE TRANSPORTE FERROVIARIO S"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "SILVIA LETICIA DA SILVA TREVA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "SILVANI MARIA DA SILVA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Transporte Terrestre",
+        "temaRepetitivo": "",
+        "resultadoOficial": "PEDIDO DE VISTA",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "SUPERVIA CONCESSIONARIA DE TRANSPORTE FERROVIARIO S"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "SILVIA LETICIA DA SILVA TREVA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "SILVANI MARIA DA SILVA"
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "heading": "AgInt no AREsp 3.193.357/DF (Item 13 da pauta) — Royalties de petróleo (FPSO) e impugnação da Súmula 7/STJ",
+        "processNumber": "AgInt no AREsp 3.193.357/DF (Item 13 da pauta)",
+        "theme": "Royalties de petróleo (FPSO) e impugnação da Súmula 7/STJ",
+        "timestamp": "03:44:55",
+        "seconds": 13495,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13495s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 5,
+          "code": "5. Atos Administrativos",
+          "short": "Atos Administrativos"
+        },
+        "relator": "Min. Benedito Gonçalves",
+        "relatores": [
+          {
+            "name": "Min. Benedito Gonçalves",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido (para conhecer do agravo em recurso especial e encaminhar ao relator)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Maioria (vencido o relator, Min. Benedito Gonçalves)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Havendo impugnação específica à aplicação da Súmula 7/STJ e estando os elementos fáticos relativos ao pagamento de royalties pela confrontação de município com plataforma FPSO expressamente consignados no acórdão recorrido, impõe-se o conhecimento do agravo para apreciação do recurso especial pelo relator.",
+        "teseType": "final",
+        "resumoDiscussao": "Com voto-vista do Min. Paulo Sérgio Domingues, a divergência sustentou que a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) impugnou adequadamente a Súmula 7/STJ e que o debate sobre a legalidade do pagamento de royalties pela confrontação do Município de São Sebastião com plataforma FPSO prescinde de reexame probatório. Acompanhado pela Min. Regina Helena Costa e pelo Min. Sérgio Kukina, o colegiado deu provimento ao agravo interno por maioria (vencido o relator, Min. Benedito Gonçalves; quórum integrado pelo Min. Herman Benjamin, que não votou neste feito). Pedido de esclarecimento de fato formulado da tribuna pelo Dr. André Sérgio Olival após o início da votação foi indeferido pela presidência, com orientação sobre eventual manejo de embargos de declaração.",
+        "pautaItems": [
+          {
+            "item": 13,
+            "processo": "AgInt no AREsp 3.193.357/DF",
+            "categoria": "Preferências de Julgamento",
+            "assunto": "Funcionamento de Comércio de Derivados de Petróleo",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "AGENCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MUNICÍPIO DE SÃO SEBASTIÃO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Funcionamento de Comércio de Derivados de Petróleo",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "AGENCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MUNICÍPIO DE SÃO SEBASTIÃO"
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "heading": "AgInt no AREsp 2.962.254/RJ (Item 15 da pauta) — Desapropriação por utilidade pública e omissão sobre índice FIPE-ZAP",
+        "processNumber": "AgInt no AREsp 2.962.254/RJ (Item 15 da pauta)",
+        "theme": "Desapropriação por utilidade pública e omissão sobre índice FIPE-ZAP",
+        "timestamp": "03:48:14",
+        "seconds": 13694,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13694s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 2,
+          "code": "2. Desapropriação / Intervenção do Estado",
+          "short": "Desapropriação / Intervenção do Estado"
+        },
+        "relator": "Min. Benedito Gonçalves",
+        "relatores": [
+          {
+            "name": "Min. Benedito Gonçalves",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido (para prover o recurso especial e anular o acórdão dos embargos de declaração na origem)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Maioria (vencido o relator, Min. Benedito Gonçalves)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Em voto-vista divergente, o Min. Paulo Sérgio Domingues concluiu que o tribunal de origem incorreu em omissão ao deixar de fundamentar as razões pelas quais adotou exclusivamente o índice FIPE-ZAP para apuração do valor indenizatório em ação de desapropriação (Concessionária Rio Barra S/A vs. Guilherme Gallart Zaczac), bem como outras omissões não supridas nos aclaratórios. Acompanhado pela Min. Regina Helena Costa e pelo Min. Sérgio Kukina, o colegiado deu provimento ao agravo interno por maioria, vencido o relator, Min. Benedito Gonçalves, para prover o recurso especial e anular o acórdão dos embargos de declaração na origem.",
+        "pautaItems": [
+          {
+            "item": 15,
+            "processo": "AgInt no AREsp 2.962.254/RJ",
+            "categoria": "Votos-Vista",
+            "assunto": "Desapropriação por Utilidade Pública / DL 3.365/1941",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "CONCESSIONÁRIA RIO BARRA S/A"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "GUILHERME GALLART ZACZAC"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Desapropriação por Utilidade Pública / DL 3.365/1941",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "CONCESSIONÁRIA RIO BARRA S/A"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "GUILHERME GALLART ZACZAC"
+          }
+        ]
+      },
+      {
+        "index": 20,
+        "heading": "AgInt no AgInt no AREsp 2.662.915/DF (Item 16 da pauta) — Impugnação específica em agravo interno",
+        "processNumber": "AgInt no AgInt no AREsp 2.662.915/DF (Item 16 da pauta)",
+        "theme": "Impugnação específica em agravo interno",
+        "timestamp": "03:50:14",
+        "seconds": 13814,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13814s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 5,
+          "code": "5. Atos Administrativos",
+          "short": "Atos Administrativos"
+        },
+        "relator": "Min. Benedito Gonçalves",
+        "relatores": [
+          {
+            "name": "Min. Benedito Gonçalves",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido (conhecido o agravo interno e reencaminhado ao relator para análise do mérito)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Maioria (vencido o relator, Min. Benedito Gonçalves)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Em voto-vista divergente, o Min. Paulo Sérgio Domingues entendeu que a ANP impugnou especificamente os fundamentos da decisão monocrática nas razões do agravo interno (em demanda envolvendo o Município de Paraipaba). Acompanhado pela Min. Regina Helena Costa e pelo Min. Sérgio Kukina, o colegiado divergiu por maioria do relator, Min. Benedito Gonçalves, para conhecer do agravo interno e reencaminhar os autos ao relator para apreciação do mérito recursal (a pauta oficial sintetiza o resultado como CONHECEU DO RECURSO).",
+        "pautaItems": [
+          {
+            "item": 16,
+            "processo": "AgInt no AgInt no AREsp 2.662.915/DF",
+            "categoria": "Votos-Vista",
+            "assunto": "Funcionamento de Comércio de Derivados de Petróleo",
+            "temaRepetitivo": "",
+            "resultadoOficial": "CONHECEU DO RECURSO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "AGENCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MUNICIPIO DE PARAIPABA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Funcionamento de Comércio de Derivados de Petróleo",
+        "temaRepetitivo": "",
+        "resultadoOficial": "CONHECEU DO RECURSO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "AGENCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MUNICIPIO DE PARAIPABA"
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "heading": "EDcl nos EDcl no AgInt no AREsp 2.807.151/RO (Item 26 da pauta) — Enquadramento de servidor público (julgamento em bloco)",
+        "processNumber": "EDcl nos EDcl no AgInt no AREsp 2.807.151/RO (Item 26 da pauta)",
+        "theme": "Enquadramento de servidor público (julgamento em bloco)",
+        "timestamp": "00:24:50",
+        "seconds": 1490,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 4,
+          "code": "4. Servidor Público Civil e Militar",
+          "short": "Servidor Público Civil e Militar"
+        },
+        "relator": "Min. Herman Benjamin",
+        "relatores": [
+          {
+            "name": "Min. Herman Benjamin",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": true
+          }
+        ],
+        "resultado": "Provido (embargos de declaração acolhidos com efeitos modificativos)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": true,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo aprovado em bloco na abertura da sessão (00:24:50), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Herman Benjamin, pelo acolhimento dos embargos de declaração com efeitos modificativos (Salmo Mateus dos Santos vs. União; assunto cadastral: Enquadramento).",
+        "pautaItems": [
+          {
+            "item": 26,
+            "processo": "EDcl nos EDcl no AgInt no AREsp 2.807.151/RO",
+            "categoria": "Bloco",
+            "assunto": "Enquadramento",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "SALMO MATEUS DOS SANTOS"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "UNIÃO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Enquadramento",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "SALMO MATEUS DOS SANTOS"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "UNIÃO"
+          }
+        ]
+      },
+      {
+        "index": 22,
+        "heading": "EDcl no AgInt no AREsp 2.934.272/DF (Item 27 da pauta) — Enquadramento de servidor público (julgamento em bloco)",
+        "processNumber": "EDcl no AgInt no AREsp 2.934.272/DF (Item 27 da pauta)",
+        "theme": "Enquadramento de servidor público (julgamento em bloco)",
+        "timestamp": "00:24:50",
+        "seconds": 1490,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 4,
+          "code": "4. Servidor Público Civil e Militar",
+          "short": "Servidor Público Civil e Militar"
+        },
+        "relator": "Min. Herman Benjamin",
+        "relatores": [
+          {
+            "name": "Min. Herman Benjamin",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": true
+          }
+        ],
+        "resultado": "Desprovido (embargos de declaração rejeitados)",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": true,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo aprovado em bloco na abertura da sessão (00:24:50), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Herman Benjamin, pela rejeição dos embargos de declaração (Efigênia dos Santos Gusmão vs. União; assunto cadastral: Enquadramento).",
+        "pautaItems": [
+          {
+            "item": 27,
+            "processo": "EDcl no AgInt no AREsp 2.934.272/DF",
+            "categoria": "Bloco",
+            "assunto": "Enquadramento",
+            "temaRepetitivo": "",
+            "resultadoOficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "EFIGENIA DOS SANTOS GUSMAO"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "UNIÃO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Enquadramento",
+        "temaRepetitivo": "",
+        "resultadoOficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "EFIGENIA DOS SANTOS GUSMAO"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "UNIÃO"
+          }
+        ]
+      },
+      {
+        "index": 23,
+        "heading": "AgInt no REsp 2.198.480/RJ (Item 28 da pauta) — Violação dos princípios administrativos (julgamento em bloco)",
+        "processNumber": "AgInt no REsp 2.198.480/RJ (Item 28 da pauta)",
+        "theme": "Violação dos princípios administrativos (julgamento em bloco)",
+        "timestamp": "00:24:50",
+        "seconds": 1490,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 1,
+          "code": "1. Improbidade Administrativa",
+          "short": "Improbidade Administrativa"
+        },
+        "relator": "Min. Herman Benjamin",
+        "relatores": [
+          {
+            "name": "Min. Herman Benjamin",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": true
+          }
+        ],
+        "resultado": "Desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": true,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo aprovado em bloco na abertura da sessão (00:24:50), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Herman Benjamin, pelo desprovimento do agravo interno (Paulo Gomes dos Santos Filho e Valdeir Dias Pinna vs. Ministério Público do Estado do Rio de Janeiro; assunto cadastral: Violação dos Princípios Administrativos).",
+        "pautaItems": [
+          {
+            "item": 28,
+            "processo": "AgInt no REsp 2.198.480/RJ",
+            "categoria": "Bloco",
+            "assunto": "Violação dos Princípios Administrativos",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "PAULO GOMES DOS SANTOS FILHO"
+              },
+              {
+                "papel": "Agravante",
+                "nome": "VALDEIR DIAS PINNA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Violação dos Princípios Administrativos",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "PAULO GOMES DOS SANTOS FILHO"
+          },
+          {
+            "papel": "Agravante",
+            "nome": "VALDEIR DIAS PINNA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO"
+          }
+        ]
+      },
+      {
+        "index": 24,
+        "heading": "AgInt no REsp 2.136.563/SC (Item 29 da pauta) — Salário-Educação (julgamento em bloco)",
+        "processNumber": "AgInt no REsp 2.136.563/SC (Item 29 da pauta)",
+        "theme": "Salário-Educação (julgamento em bloco)",
+        "timestamp": "00:24:50",
+        "seconds": 1490,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Herman Benjamin",
+        "relatores": [
+          {
+            "name": "Min. Herman Benjamin",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": true
+          }
+        ],
+        "resultado": "Desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": true,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo aprovado em bloco na abertura da sessão (00:24:50), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Herman Benjamin, pelo desprovimento do agravo interno da Fazenda Nacional (agravado Hélio Rosina; assunto cadastral: Salário-Educação).",
+        "pautaItems": [
+          {
+            "item": 29,
+            "processo": "AgInt no REsp 2.136.563/SC",
+            "categoria": "Bloco",
+            "assunto": "Salário-Educação",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "FAZENDA NACIONAL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "HELIO ROSINA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Salário-Educação",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "FAZENDA NACIONAL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "HELIO ROSINA"
+          }
+        ]
+      },
+      {
+        "index": 25,
+        "heading": "AgInt no AREsp 3.150.164/DF (Item 30 da pauta) — Descontos indevidos em remuneração (julgamento em bloco)",
+        "processNumber": "AgInt no AREsp 3.150.164/DF (Item 30 da pauta)",
+        "theme": "Descontos indevidos em remuneração (julgamento em bloco)",
+        "timestamp": "00:24:50",
+        "seconds": 1490,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 4,
+          "code": "4. Servidor Público Civil e Militar",
+          "short": "Servidor Público Civil e Militar"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Parcialmente provido",
+        "resultadoCategory": "parcial",
+        "resultadoLabel": "Parcialmente Provido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo aprovado em bloco na abertura da sessão (00:24:50), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Sérgio Kukina, pelo parcial provimento do agravo interno (Sindicato Nacional dos Procuradores da Fazenda vs. União; assunto cadastral: Descontos Indevidos).",
+        "pautaItems": [
+          {
+            "item": 30,
+            "processo": "AgInt no AREsp 3.150.164/DF",
+            "categoria": "Bloco",
+            "assunto": "Descontos Indevidos",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PARCIAL PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "SINDICATO NACIONAL DOS PROCURADORES DA FAZENDA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "UNIÃO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Descontos Indevidos",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PARCIAL PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "SINDICATO NACIONAL DOS PROCURADORES DA FAZENDA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "UNIÃO"
+          }
+        ]
+      },
+      {
+        "index": 26,
+        "heading": "REsp 2.246.863/DF (Item 31 da pauta) — Atualização de conta (julgamento em bloco)",
+        "processNumber": "REsp 2.246.863/DF (Item 31 da pauta)",
+        "theme": "Atualização de conta (julgamento em bloco)",
+        "timestamp": "00:24:50",
+        "seconds": 1490,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 4,
+          "code": "4. Servidor Público Civil e Militar",
+          "short": "Servidor Público Civil e Militar"
+        },
+        "relator": "Min. Regina Helena Costa",
+        "relatores": [
+          {
+            "name": "Min. Regina Helena Costa",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo aprovado em bloco na abertura da sessão (00:24:50), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto da relatora, Min. Regina Helena Costa, conhecendo do recurso especial e dando-lhe provimento (Waltencir Policarpo Correia vs. Banco do Brasil S.A.; assunto cadastral: Atualização de Conta).",
+        "pautaItems": [
+          {
+            "item": 31,
+            "processo": "REsp 2.246.863/DF",
+            "categoria": "Bloco",
+            "assunto": "Atualização de Conta",
+            "temaRepetitivo": "",
+            "resultadoOficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Recorrente",
+                "nome": "WALTENCIR POLICARPO CORREIA"
+              },
+              {
+                "papel": "Recorrido",
+                "nome": "BANCO DO BRASIL SA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Atualização de Conta",
+        "temaRepetitivo": "",
+        "resultadoOficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Recorrente",
+            "nome": "WALTENCIR POLICARPO CORREIA"
+          },
+          {
+            "papel": "Recorrido",
+            "nome": "BANCO DO BRASIL SA"
+          }
+        ]
+      },
+      {
+        "index": 27,
+        "heading": "AREsp 3.272.873/RJ (Item 32 da pauta) — Multas e sanções contratuais (julgamento em bloco)",
+        "processNumber": "AREsp 3.272.873/RJ (Item 32 da pauta)",
+        "theme": "Multas e sanções contratuais (julgamento em bloco)",
+        "timestamp": "00:24:50",
+        "seconds": 1490,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 6,
+          "code": "6. Licitações e Contratos",
+          "short": "Licitações e Contratos"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Conhecido e desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo aprovado em bloco na abertura da sessão (00:24:50), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Gurgel de Faria, conhecendo do agravo e negando-lhe provimento (Petrobras vs. ANG Serviços de Limpeza de Terrenos Ltda.; assunto cadastral: Multas e demais Sanções).",
+        "pautaItems": [
+          {
+            "item": 32,
+            "processo": "AREsp 3.272.873/RJ",
+            "categoria": "Bloco",
+            "assunto": "Multas e demais Sanções",
+            "temaRepetitivo": "",
+            "resultadoOficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "PETRÓLEO BRASILEIRO S A PETROBRAS"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "ANG SERVICOS DE LIMPEZA DE TERRENOS LTDA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Multas e demais Sanções",
+        "temaRepetitivo": "",
+        "resultadoOficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "PETRÓLEO BRASILEIRO S A PETROBRAS"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "ANG SERVICOS DE LIMPEZA DE TERRENOS LTDA"
+          }
+        ]
+      },
+      {
+        "index": 28,
+        "heading": "REsp 2.280.217/MG (Item 33 da pauta) — Direito ambiental (julgamento em bloco)",
+        "processNumber": "REsp 2.280.217/MG (Item 33 da pauta)",
+        "theme": "Direito ambiental (julgamento em bloco)",
+        "timestamp": "00:24:50",
+        "seconds": 1490,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 12,
+          "code": "12. Direito Ambiental Urbanístico",
+          "short": "Direito Ambiental Urbanístico"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo aprovado em bloco na abertura da sessão (00:24:50), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Gurgel de Faria, pelo provimento do recurso especial (Ministério Público do Estado de Minas Gerais vs. Município de Santa Luzia; assunto cadastral: Ambiental).",
+        "pautaItems": [
+          {
+            "item": 33,
+            "processo": "REsp 2.280.217/MG",
+            "categoria": "Bloco",
+            "assunto": "Ambiental",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Recorrente",
+                "nome": "MINISTÉRIO PÚBLICO DO ESTADO DE MINAS GERAIS"
+              },
+              {
+                "papel": "Recorrido",
+                "nome": "MUNICÍPIO DE SANTA LUZIA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Ambiental",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Recorrente",
+            "nome": "MINISTÉRIO PÚBLICO DO ESTADO DE MINAS GERAIS"
+          },
+          {
+            "papel": "Recorrido",
+            "nome": "MUNICÍPIO DE SANTA LUZIA"
+          }
+        ]
+      },
+      {
+        "index": 29,
+        "heading": "AgInt no REsp 2.158.163/RS (Item 34 da pauta) — AFRMM (julgamento em bloco)",
+        "processNumber": "AgInt no REsp 2.158.163/RS (Item 34 da pauta)",
+        "theme": "AFRMM (julgamento em bloco)",
+        "timestamp": "00:24:50",
+        "seconds": 1490,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1490s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Paulo Sérgio Domingues",
+        "relatores": [
+          {
+            "name": "Min. Paulo Sérgio Domingues",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo aprovado em bloco na abertura da sessão (00:24:50), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Paulo Sérgio Domingues, negando provimento ao agravo interno da Fazenda Nacional (agravada Reue Comercial Ltda.; assunto cadastral: AFRMM).",
+        "pautaItems": [
+          {
+            "item": 34,
+            "processo": "AgInt no REsp 2.158.163/RS",
+            "categoria": "Bloco",
+            "assunto": "AFRMM/Adicional ao Frete para Renovação da Marinha Mercante",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "FAZENDA NACIONAL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "REUE COMERCIAL LTDA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "AFRMM/Adicional ao Frete para Renovação da Marinha Mercante",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "FAZENDA NACIONAL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "REUE COMERCIAL LTDA"
+          }
+        ]
+      },
+      {
+        "index": 30,
+        "heading": "AgInt no REsp 2.138.434/MG (Item 25 da pauta) — Acidente de trânsito em rodovia (adiamento)",
+        "processNumber": "AgInt no REsp 2.138.434/MG (Item 25 da pauta)",
+        "theme": "Acidente de trânsito em rodovia (adiamento)",
+        "timestamp": "03:41:22",
+        "seconds": 13282,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13282s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 7,
+          "code": "7. Responsabilidade Civil da Administração",
+          "short": "Responsabilidade Civil da Administração"
+        },
+        "relator": "Min. Paulo Sérgio Domingues",
+        "relatores": [
+          {
+            "name": "Min. Paulo Sérgio Domingues",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Sem julgamento de mérito",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Inicialmente anunciado por lapso da presidência como \"item 24\" e prontamente retificado para item 25 (03:41:58), o relator, Min. Paulo Sérgio Domingues, propôs o adiamento para a sessão de 15/12/2026 por guardar relação temática (responsabilidade civil por acidente em rodovia; Mapfre Seguros Gerais S.A. vs. Autopista Fernão Dias S.A.) com o Item 21, também adiado.",
+        "pautaItems": [
+          {
+            "item": 25,
+            "processo": "AgInt no REsp 2.138.434/MG",
+            "categoria": "Destaques",
+            "assunto": "Acidente de Trânsito",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "MAPFRE SEGUROS GERAIS S.A."
+              },
+              {
+                "papel": "Agravado",
+                "nome": "AUTOPISTA FERNAO DIAS S.A."
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Acidente de Trânsito",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "MAPFRE SEGUROS GERAIS S.A."
+          },
+          {
+            "papel": "Agravado",
+            "nome": "AUTOPISTA FERNAO DIAS S.A."
+          }
+        ]
+      },
+      {
+        "index": 31,
+        "heading": "AgInt no REsp 2.207.685/RN (Item 17 da pauta) — Multa administrativa do CADE (adiamento)",
+        "processNumber": "AgInt no REsp 2.207.685/RN (Item 17 da pauta)",
+        "theme": "Multa administrativa do CADE (adiamento)",
+        "timestamp": "03:43:11",
+        "seconds": 13391,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13391s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 9,
+          "code": "9. Poder de Polícia (Exceto Ambiental)",
+          "short": "Poder de Polícia (Exceto Ambiental)"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Sem julgamento de mérito",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Diante da necessidade de retirada antecipada do relator, Min. Gurgel de Faria, e do adiantado da hora, o julgamento (CADE vs. Socel Sociedade Oeste Ltda. e outros; assunto cadastral: Multas e demais Sanções) foi expressamente adiado para a sessão de 15/12/2026 (03:43:11 e 03:52:00).",
+        "pautaItems": [
+          {
+            "item": 17,
+            "processo": "AgInt no REsp 2.207.685/RN",
+            "categoria": "Votos-Vista",
+            "assunto": "Multas e demais Sanções",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "CONSELHO ADMINISTRATIVO DE DEFESA ECONÔMICA-CADE"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "SOCEL SOCIEDADE OESTE LTDA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "FREDIANO JALES ROSADO"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "GREGORIO JALES ROSADO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Multas e demais Sanções",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "CONSELHO ADMINISTRATIVO DE DEFESA ECONÔMICA-CADE"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "SOCEL SOCIEDADE OESTE LTDA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "FREDIANO JALES ROSADO"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "GREGORIO JALES ROSADO"
+          }
+        ]
+      },
+      {
+        "index": 32,
+        "heading": "REsp 2.208.220/SP (Item 21 da pauta) — Responsabilidade por acidente em rodovia com animal silvestre (adiamento)",
+        "processNumber": "REsp 2.208.220/SP (Item 21 da pauta)",
+        "theme": "Responsabilidade por acidente em rodovia com animal silvestre (adiamento)",
+        "timestamp": "03:42:15",
+        "seconds": 13335,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13335s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 7,
+          "code": "7. Responsabilidade Civil da Administração",
+          "short": "Responsabilidade Civil da Administração"
+        },
+        "relator": "Min. Paulo Sérgio Domingues",
+        "relatores": [
+          {
+            "name": "Min. Paulo Sérgio Domingues",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Sem julgamento de mérito",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Feito relativo a responsabilidade civil por atropelamento de animal silvestre em rodovia, já submetido a pedido de vista do Min. Sérgio Kukina e com manifestação também do relator. Por exiguidade de tempo e para assegurar o quórum completo com a presença do Min. Gurgel de Faria (que se retirou antes do encerramento), foi adiado para a sessão de 15/12/2026 (03:42:15–03:43:43 e 03:52:19). Ressalva cadastral: o JSON e o PDF da pauta registram o vistor (Min. Sérgio Kukina) no campo relator.",
+        "pautaItems": [
+          {
+            "item": 21,
+            "processo": "REsp 2.208.220",
+            "categoria": "Votos-Vista",
+            "assunto": "Acidente de Trânsito",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Acidente de Trânsito",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+        "partes": []
+      },
+      {
+        "index": 33,
+        "heading": "AgInt no REsp 2.158.555/CE (Item 22 da pauta) — Desapropriação indireta (adiamento registrado no calendário oficial)",
+        "processNumber": "AgInt no REsp 2.158.555/CE (Item 22 da pauta)",
+        "theme": "Desapropriação indireta (adiamento registrado no calendário oficial)",
+        "timestamp": "",
+        "seconds": 0,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 2,
+          "code": "2. Desapropriação / Intervenção do Estado",
+          "short": "Desapropriação / Intervenção do Estado"
+        },
+        "relator": "Min. Benedito Gonçalves",
+        "relatores": [
+          {
+            "name": "Min. Benedito Gonçalves",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (calendário oficial)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Sem julgamento de mérito",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "O calendário oficial do STJ registra ADIAMENTO DE JULGAMENTO para este feito (Estado do Ceará vs. Indústria Brasileira de Sal S.A. e outros; registro 2024/0258175-7; assunto cadastral: Desapropriação Indireta), sem apreciação de mérito na sessão de 01/12/2026 (também mencionado na leitura da ata da sessão de 17/11/2026 como adiado pelo Min. Paulo Sérgio Domingues).",
+        "pautaItems": [
+          {
+            "item": 22,
+            "processo": "AgInt no REsp 2.158.555/CE",
+            "categoria": "Votos-Vista",
+            "assunto": "Desapropriação Indireta",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "ESTADO DO CEARA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "INDUSTRIA BRASILEIRA DE SAL SA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "CIA. ADMINSTRADORA DE IMOVEIS"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "LUIZ GENTIL JUNIOR"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MARCELO MARTINS GENTIL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "DANIELA GENTIL AGUIAR"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "SERGIO ANDRE GENTIL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "BIANCA LOUISE GENTIL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "JOSE GENTIL JUNIOR"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "SILVIA LIMA GENTIL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "MARIA BEATRIZ GENTIL FIGUEIREDO"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "JOAO GENTIL JUNIOR - ESPÓLIO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Desapropriação Indireta",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "ESTADO DO CEARA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "INDUSTRIA BRASILEIRA DE SAL SA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "CIA. ADMINSTRADORA DE IMOVEIS"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "LUIZ GENTIL JUNIOR"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MARCELO MARTINS GENTIL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "DANIELA GENTIL AGUIAR"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "SERGIO ANDRE GENTIL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "BIANCA LOUISE GENTIL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "JOSE GENTIL JUNIOR"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "SILVIA LIMA GENTIL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "MARIA BEATRIZ GENTIL FIGUEIREDO"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "JOAO GENTIL JUNIOR - ESPÓLIO"
+          }
+        ]
+      },
+      {
+        "index": 34,
+        "heading": "EDcl no AgInt nos EDcl no AREsp 2.642.152/RS (Item 12 da pauta) — ICMS (julgado na sessão anterior de 17/11/2026 conforme ata)",
+        "processNumber": "EDcl no AgInt nos EDcl no AREsp 2.642.152/RS (Item 12 da pauta)",
+        "theme": "ICMS (julgado na sessão anterior de 17/11/2026 conforme ata)",
+        "timestamp": "00:24:15",
+        "seconds": 1455,
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1455s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Herman Benjamin",
+        "relatores": [
+          {
+            "name": "Min. Herman Benjamin",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": true
+          }
+        ],
+        "resultado": "Desprovido (embargos de declaração rejeitados conforme leitura da ata de 17/11/2026 e pauta oficial)",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime (proclamada na sessão de 17/11/2026)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": true,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Embora listado no Item 12 da pauta oficial de 01/12/2026 (Preferências de Julgamento; Irani Papel e Embalagem S.A. vs. Estado do Rio Grande do Sul; assunto cadastral: ICMS), a leitura da ata da 24ª Sessão Ordinária (17/11/2026) efetuada na abertura dos trabalhos (00:24:15) registrou expressamente que este feito já havia sido julgado em 17/11/2026 como preferência sem destaque, oportunidade em que a Primeira Turma, por unanimidade, rejeitou os embargos de declaração nos termos do voto do relator, Min. Herman Benjamin. Não houve nova apreciação oral em 01/12/2026. --",
+        "pautaItems": [
+          {
+            "item": 12,
+            "processo": "EDcl no AgInt nos EDcl no AREsp 2.642.152/RS",
+            "categoria": "Preferências de Julgamento",
+            "assunto": "ICMS/ Imposto sobre Circulação de Mercadorias",
+            "temaRepetitivo": "",
+            "resultadoOficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "IRANI PAPEL E EMBALAGEM S.A."
+              },
+              {
+                "papel": "Embargado",
+                "nome": "ESTADO DO RIO GRANDE DO SUL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "ICMS/ Imposto sobre Circulação de Mercadorias",
+        "temaRepetitivo": "",
+        "resultadoOficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "IRANI PAPEL E EMBALAGEM S.A."
+          },
+          {
+            "papel": "Embargado",
+            "nome": "ESTADO DO RIO GRANDE DO SUL"
+          }
+        ]
+      }
+    ],
+    "theses": [
+      {
+        "text": "Nos termos do art. 272, § 8º, do CPC, a arguição de nulidade de intimação por ausência de cadastramento de novo procurador deve ser suscitada em capítulo preliminar do ato processual que cabia à parte praticar, não se admitindo simples petição para reabertura de prazo após o trânsito em julgado e a baixa dos autos.",
+        "type": "proposta",
+        "processTitle": "AREsp 1.795.627/AM (Item 9 da pauta) — Questão de ordem sobre nulidade de intimação após baixa dos autos",
+        "processNumber": "AREsp 1.795.627/AM (Item 9 da pauta)",
+        "processIndex": 1,
+        "materiaId": 1,
+        "materiaCode": "1. Improbidade Administrativa",
+        "materiaShort": "Improbidade Administrativa",
+        "relator": "Min. Sérgio Kukina",
+        "timestamp": "00:26:05",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=1565s"
+      },
+      {
+        "text": "Assentada na sentença trabalhista transitada em julgado a existência de conduta ilícita de retaliação imputada ao ex-dirigente na dispensa de empregado público da Casa da Moeda do Brasil, a revisão dessa premissa e da alegada culpa concorrente da estatal em ação regressiva encontra óbice na Súmula 7/STJ, incidindo ainda a preclusão consumativa e a Súmula 284/STF quanto à indicação tardia ou genérica de dispositivos legais.",
+        "type": "proposta",
+        "processTitle": "AgInt no REsp 2.188.967/RJ (Item 1 da pauta) — Ação regressiva da Casa da Moeda contra ex-dirigente por reintegração trabalhista",
+        "processNumber": "AgInt no REsp 2.188.967/RJ (Item 1 da pauta)",
+        "processIndex": 4,
+        "materiaId": 4,
+        "materiaCode": "4. Servidor Público Civil e Militar",
+        "materiaShort": "Servidor Público Civil e Militar",
+        "relator": "Min. Sérgio Kukina",
+        "timestamp": "00:39:07",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=2347s"
+      },
+      {
+        "text": "Na desapropriação indireta sob a vigência do Código Civil de 1916, a pretensão indenizatória prescreve em 20 anos (Súmula 119/STJ), contados do efetivo apossamento administrativo pelo princípio da actio nata; a caducidade de decreto expropriatório anterior (art. 10 do Decreto-Lei n. 3.365/1941) e o requerimento administrativo formulado pelos próprios proprietários não interrompem a prescrição, tampouco sendo possível interromper prazo já consumado ou rever premissa pericial sobre a área atingida pela Portaria DNER n. 136/1974 diante da Súmula 7/STJ.",
+        "type": "final",
+        "processTitle": "AgInt no REsp 1.919.169/PR (Item 2 da pauta) — Prescrição vintenária em desapropriação indireta",
+        "processNumber": "AgInt no REsp 1.919.169/PR (Item 2 da pauta)",
+        "processIndex": 5,
+        "materiaId": 2,
+        "materiaCode": "2. Desapropriação / Intervenção do Estado",
+        "materiaShort": "Desapropriação / Intervenção do Estado",
+        "relator": "Min. Herman Benjamin",
+        "timestamp": "00:58:54",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=3534s"
+      },
+      {
+        "text": "A apresentação de cálculo alternativo pelo exequente em cumprimento de sentença, motivada por divergência jurisprudencial legítima entre o título executivo transitado em julgado (juros compensatórios de 12% ao ano) e a superveniente orientação da ADI 2.332 (6% ao ano), seguida de concordância imediata com o valor impugnado pela autarquia expropriante, revela boa-fé processual e não autoriza utilizar o montante principal de 12% como base de cálculo da sucumbência do art. 85, § 2º, do CPC.",
+        "type": "proposta",
+        "processTitle": "AgInt no REsp 2.234.854/PA (Item 3 da pauta) — Base de cálculo de honorários advocatícios em cumprimento de sentença de desapropriação",
+        "processNumber": "AgInt no REsp 2.234.854/PA (Item 3 da pauta)",
+        "processIndex": 6,
+        "materiaId": 2,
+        "materiaCode": "2. Desapropriação / Intervenção do Estado",
+        "materiaShort": "Desapropriação / Intervenção do Estado",
+        "relator": "Min. Paulo Sérgio Domingues",
+        "timestamp": "01:13:25",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=4405s"
+      },
+      {
+        "text": "A estabilização da relação geral de vacâncias prevista no Provimento CNJ n. 219/2026 não confere imutabilidade absoluta a ponto de perpetuar erro material objetivo na data de criação ou vacância de serventia extrajudicial, persistindo o poder-dever da Administração de retificar o registro para observância do critério cronológico do art. 16 da Lei n. 8.935/1994, sem sujeição à decadência administrativa quando inexistente invalidação de ato constitutivo de direito adquirido.",
+        "type": "final",
+        "processTitle": "AgInt no RMS 78.081/RS (Item 4 da pauta) — Concurso de serventias extrajudiciais e retificação da lista de vacâncias",
+        "processNumber": "AgInt no RMS 78.081/RS (Item 4 da pauta)",
+        "processIndex": 7,
+        "materiaId": 5,
+        "materiaCode": "5. Atos Administrativos",
+        "materiaShort": "Atos Administrativos",
+        "relator": "Min. Sérgio Kukina",
+        "timestamp": "01:42:43",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=6163s"
+      },
+      {
+        "text": "A aprovação de plano de recuperação judicial (Lei n. 11.101/2005) e a posterior transação de crédito público (Lei n. 13.988/2020) submetem-se a regimes jurídicos especiais que preservam, em regra, as garantias prestadas por terceiros e os direitos do credor em face de coobrigados e fiadores, não se aplicando as regras gerais do Código Civil sobre novação extintiva ou extinção da fiança para autorizar o desentranhamento da carta de fiança bancária.",
+        "type": "proposta",
+        "processTitle": "REsp 2.119.696/RJ (Item 5 da pauta) — Subsistência de carta de fiança bancária após recuperação judicial e transação",
+        "processNumber": "REsp 2.119.696/RJ (Item 5 da pauta)",
+        "processIndex": 8,
+        "materiaId": 9,
+        "materiaCode": "9. Poder de Polícia (Exceto Ambiental)",
+        "materiaShort": "Poder de Polícia (Exceto Ambiental)",
+        "relator": "Min. Sérgio Kukina",
+        "timestamp": "02:06:57",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=7617s"
+      },
+      {
+        "text": "A alteração promovida pela Lei Complementar n. 158/2017 no art. 3º, § 14, da Lei Complementar n. 63/1990 instituiu o Preço Médio da Energia Hidráulica (PMEH), divulgado pela ANEEL, como critério objetivo e uniforme para apuração do Valor Adicionado Fiscal (VAF) na composição da cota-parte municipal do ICMS, aplicando-se indistintamente a todas as usinas hidrelétricas, estejam ou não submetidas ao regime de cotas da Lei n. 12.783/2013.",
+        "type": "final",
+        "processTitle": "AREsp 3.307.052/GO (Item 6 da pauta) — Repartição de ICMS (VAF) e Preço Médio da Energia Hidrelétrica da LC n. 158/2017",
+        "processNumber": "AREsp 3.307.052/GO (Item 6 da pauta)",
+        "processIndex": 9,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Gurgel de Faria",
+        "timestamp": "02:39:58",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=9598s"
+      },
+      {
+        "text": "Em cobrança de diferenças de Compensação Financeira pela Exploração de Recursos Minerais (CFEM), aplica-se o prazo prescricional previsto na legislação patrimonial superveniente (Lei n. 9.636/1998) aos feitos em andamento em favor do ente público, mantendo-se devido o período posterior não atingido pela prescrição.",
+        "type": "final",
+        "processTitle": "REsp 2.009.910/DF (Item 7 da pauta — AgInt do DNPM/ANM) — CFEM e aplicação de prazo prescricional superveniente",
+        "processNumber": "REsp 2.009.910/DF (Item 7 da pauta",
+        "processIndex": 10,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Sérgio Kukina",
+        "timestamp": "02:58:53",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=10733s"
+      },
+      {
+        "text": "É legítima a Instrução Normativa DNPM n. 6/2000 ao disciplinar a apuração do faturamento líquido para fins de CFEM (art. 2º da Lei n. 8.001/1990 e art. 14, II, do Decreto n. 1/1991), admitindo a dedução apenas dos tributos efetivamente apurados e recolhidos conforme escrituração fiscal, e não dos tributos meramente incidentes sem abatimento de créditos.",
+        "type": "final",
+        "processTitle": "REsp 2.009.910/DF (Item 8 da pauta — AgInt da Mineração Corumbaense Reunida S.A.) — CFEM: base de cálculo e IN DNPM n. 6/2000",
+        "processNumber": "REsp 2.009.910/DF (Item 8 da pauta",
+        "processIndex": 11,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Sérgio Kukina",
+        "timestamp": "02:58:53",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=10733s"
+      },
+      {
+        "text": "Realizado juízo de conformação ou retratação pelo órgão julgador de origem em atendimento a precedentes qualificados (Temas 613/STJ e 826/STF), a discussão sobre a aplicação da tese vinculante encerra-se na instância ordinária (QO no Ag 1.154.599/SP), distinguindo-se tal hipótese do recurso especial interposto contra acórdão comum e inadmitido com base no art. 1.030, V, do CPC com subsequente agravo do art. 1.042 do CPC.",
+        "type": "final",
+        "processTitle": "AgInt no REsp 1.499.833/PE (Item 18 da pauta) — Recurso contra acórdão de conformação a precedentes repetitivos",
+        "processNumber": "AgInt no REsp 1.499.833/PE (Item 18 da pauta)",
+        "processIndex": 13,
+        "materiaId": 2,
+        "materiaCode": "2. Desapropriação / Intervenção do Estado",
+        "materiaShort": "Desapropriação / Intervenção do Estado",
+        "relator": "Min. Sérgio Kukina",
+        "timestamp": "03:22:14",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12134s"
+      },
+      {
+        "text": "Incide a Súmula 283/STF quando a parte recorrente impugna o valor ou a periodicidade das astreintes sob a alegação de exiguidade do prazo liminar de 120 dias para retirada de material excedente, mas deixa incólume fundamento autônomo do acórdão regional que previa a possibilidade de alteração técnica desse prazo no curso do cumprimento.",
+        "type": "final",
+        "processTitle": "AgInt no REsp 1.900.817/RJ (Item 19 da pauta) — Astreintes em obrigação ambiental e Súmula 283/STF",
+        "processNumber": "AgInt no REsp 1.900.817/RJ (Item 19 da pauta)",
+        "processIndex": 14,
+        "materiaId": 12,
+        "materiaCode": "12. Direito Ambiental Urbanístico",
+        "materiaShort": "Direito Ambiental Urbanístico",
+        "relator": "Min. Regina Helena Costa",
+        "timestamp": "03:29:13",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=12553s"
+      },
+      {
+        "text": "Havendo impugnação específica à aplicação da Súmula 7/STJ e estando os elementos fáticos relativos ao pagamento de royalties pela confrontação de município com plataforma FPSO expressamente consignados no acórdão recorrido, impõe-se o conhecimento do agravo para apreciação do recurso especial pelo relator.",
+        "type": "final",
+        "processTitle": "AgInt no AREsp 3.193.357/DF (Item 13 da pauta) — Royalties de petróleo (FPSO) e impugnação da Súmula 7/STJ",
+        "processNumber": "AgInt no AREsp 3.193.357/DF (Item 13 da pauta)",
+        "processIndex": 18,
+        "materiaId": 5,
+        "materiaCode": "5. Atos Administrativos",
+        "materiaShort": "Atos Administrativos",
+        "relator": "Min. Benedito Gonçalves",
+        "timestamp": "03:44:55",
+        "videoUrl": "https://www.youtube.com/watch?v=zSKG0pgDctQ&t=13495s"
+      }
+    ],
+    "relatores": [
+      {
+        "name": "Min. Sérgio Kukina",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Gurgel de Faria",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Herman Benjamin",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": true
+      },
+      {
+        "name": "Min. Paulo Sérgio Domingues",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Regina Helena Costa",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Benedito Gonçalves",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      }
+    ],
+    "materias": [
+      {
+        "id": 1,
+        "code": "1. Improbidade Administrativa",
+        "short": "Improbidade Administrativa",
+        "count": 2
+      },
+      {
+        "id": 2,
+        "code": "2. Desapropriação / Intervenção do Estado",
+        "short": "Desapropriação / Intervenção do Estado",
+        "count": 5
+      },
+      {
+        "id": 4,
+        "code": "4. Servidor Público Civil e Militar",
+        "short": "Servidor Público Civil e Militar",
+        "count": 5
+      },
+      {
+        "id": 5,
+        "code": "5. Atos Administrativos",
+        "short": "Atos Administrativos",
+        "count": 3
+      },
+      {
+        "id": 6,
+        "code": "6. Licitações e Contratos",
+        "short": "Licitações e Contratos",
+        "count": 1
+      },
+      {
+        "id": 7,
+        "code": "7. Responsabilidade Civil da Administração",
+        "short": "Responsabilidade Civil da Administração",
+        "count": 4
+      },
+      {
+        "id": 8,
+        "code": "8. Direito Tributário",
+        "short": "Direito Tributário",
+        "count": 6
+      },
+      {
+        "id": 9,
+        "code": "9. Poder de Polícia (Exceto Ambiental)",
+        "short": "Poder de Polícia (Exceto Ambiental)",
+        "count": 3
+      },
+      {
+        "id": 12,
+        "code": "12. Direito Ambiental Urbanístico",
+        "short": "Direito Ambiental Urbanístico",
+        "count": 5
+      }
+    ],
+    "content": "# Resumo — Primeira Turma — 01/12/2026\n\n- **Vídeo:** [Primeira Turma - STJ - 01/12/2026](https://www.youtube.com/watch?v=zSKG0pgDctQ)\n- **Data:** 01/12/2026\n- **Duração:** 3h 53min\n- **Órgão:** Primeira Turma\n\n---\n\n## Atuação e Manifestações do Min. Herman Benjamin\n- **AgInt nos EDcl no REsp 2.205.669/SP e REsp 2.205.669/SP — Itens 10 e 11 da pauta (Início: 00:38:01):** Na condição de vistor, suscitou questão de ordem propondo a devolução de ambos os recursos ao relator, Min. Gurgel de Faria, em razão de o Supremo Tribunal Federal ter afetado a controvérsia em repercussão geral após o pedido de vista, viabilizando o sobrestamento dos feitos (acolhida à unanimidade).\n- **AgInt no REsp 1.919.169/PR — Item 2 da pauta (Início: 01:05:40):** Como relator, votou pela rejeição da preliminar de não conhecimento do agravo interno da União e, no mérito, pelo seu provimento para reconsiderar a decisão agravada, conhecer parcialmente do recurso especial e negar-lhe provimento, restabelecendo o acórdão do TRF-4 que reconheceu a prescrição vintenária da pretensão indenizatória por desapropriação indireta (apossamento em 1960 e consumação em 1980; Súmula 119/STJ; art. 10 do Decreto-Lei n. 3.365/1941; Súmula 7/STJ quanto à Portaria DNER n. 136/1974; art. 172, V, do CC/1916). O colegiado acompanhou à unanimidade.\n- **AgInt no REsp 2.234.854/PA — Item 3 da pauta (Início: 01:25:07):** Solicitou ouvir a segunda sustentação oral antes de confirmar o pedido de vista antecipada (`01:42:03`) após o voto complementado do relator, Min. Paulo Sérgio Domingues, pelo desprovimento do agravo interno do INCRA acerca da base de cálculo dos honorários advocatícios em cumprimento de sentença de desapropriação.\n- **REsp 2.119.696/RJ — Item 5 da pauta (Início: 02:22:26):** Interveio diante de requerimento extemporâneo de sustentação oral formulado em mesa pela Procuradoria-Geral Federal em representação da ANATEL (sem inscrição prévia), registrando inconformismo quanto à inobservância do contraditório oral tempestivo pela União e ponderando a necessidade de resguardar igualmente a isonomia regimental após a informação de que a autarquia já havia sustentado no agravo interno em 20/10/2026 (`02:22:26`–`02:25:55`).\n- **AgInt no AREsp 2.720.037/RJ — Item 23 da pauta (Início: 03:37:52):** Como relator, informou o dispositivo de seu voto pelo não provimento do agravo interno (`03:38:37`), ficando o julgamento suspenso por pedido de vista antecipada do Min. Paulo Sérgio Domingues.\n- **Organização de pauta e quórum dos feitos do Min. Benedito Gonçalves — Itens 13, 15, 16, 17, 21 e 25 da pauta (Início: 03:37:34 e 03:43:28):** Solicitou que os processos em que não votava ficassem para o final da sessão (`03:37:34`) e participou da deliberação sobre o adiamento dos itens 17, 21 e 25 após a saída do Min. Gurgel de Faria, bem como da verificação do quórum de quatro julgadores que permitiu o prosseguimento dos itens 13, 15 e 16 (`03:43:28`–`03:44:47`).\n\n## Destaques da Sessão\n- **AgInt no REsp 1.919.169/PR — Prescrição vintenária em desapropriação indireta e ineficácia interruptiva de decreto caduco (Início: 00:58:54):** À unanimidade, a Primeira Turma acompanhou o relator, Min. Herman Benjamin, dando provimento ao agravo interno da União para restabelecer o acórdão regional que reconheceu a prescrição em 1980 (apossamento em 1960), assentando que a caducidade do decreto expropriatório (art. 10 do Decreto-Lei n. 3.365/1941) e requerimento administrativo dos próprios proprietários não interrompem o prazo prescricional.\n- **AgInt no REsp 2.234.854/PA — Base de cálculo de honorários advocatícios diante de pedido alternativo em cumprimento de sentença (Início: 01:13:25):** Após sustentações orais do INCRA e dos expropriados sobre o impacto da ADI 2.332 (juros compensatórios de 12% vs. 6% ao ano) na definição da sucumbência em cumprimento de sentença, o relator, Min. Paulo Sérgio Domingues, votou pelo desprovimento do agravo interno; o Min. Herman Benjamin pediu vista antecipada.\n- **AgInt no RMS 78.081/RS — Retificação de data de vacância em concurso de cartórios e Provimento CNJ n. 219/2026 (Início: 01:42:43):** À unanimidade (impedido o Min. Gurgel de Faria), a Turma acompanhou o relator, Min. Sérgio Kukina, e o parecer oral do MPF, conhecendo parcialmente e negando provimento ao agravo interno, ao afirmar que a estabilização da relação de vacâncias prevista no Provimento CNJ n. 219/2026 não impede a correção de erro material objetivo na data de vacância de serventia.\n- **REsp 2.119.696/RJ — Subsistência de carta de fiança bancária após recuperação judicial e transação da Lei n. 13.988/2020 (Início: 02:06:57):** O relator, Min. Sérgio Kukina, votou pelo desprovimento do recurso especial do Banco Santander por entender que os regimes das Leis n. 11.101/2005 e n. 13.988/2020 preservam garantias de terceiros; o MPF manifestou-se em sentido contrário com base no art. 14 da Lei n. 13.988/2020, e o Min. Paulo Sérgio Domingues pediu vista antecipada.\n- **REsp 2.009.910/DF — Base de cálculo da CFEM (IN DNPM n. 6/2000) e prazo prescricional superveniente (Início: 02:58:53):** À unanimidade, a Turma negou provimento ao agravo interno da Mineração Corumbaense Reunida S.A. (mantendo a validade da IN DNPM n. 6/2000 quanto à dedução apenas dos tributos efetivamente apurados/recolhidos) e deu provimento ao agravo interno do DNPM/ANM para aplicar o prazo prescricional da Lei n. 9.636/1998 aos feitos em andamento.\n- **AREsp 3.307.052/GO — Apuração do VAF de usinas hidrelétricas pelo Preço Médio da Energia Hidráulica (Início: 02:39:58):** À unanimidade, a Turma acompanhou o Min. Gurgel de Faria, assentando que a metodologia do PMEH introduzida pela LC n. 158/2017 no art. 3º, § 14, da LC n. 63/1990 aplica-se indistintamente a todas as usinas hidrelétricas, submetidas ou não ao regime de cotas da Lei n. 12.783/2013.\n\n## Processos Julgados\n\n### 1. AREsp 1.795.627/AM (Item 9 da pauta) — Questão de ordem sobre nulidade de intimação após baixa dos autos (Início: 00:26:05)\n- **Matéria:** 1. Improbidade Administrativa\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Pedido de vista\n- **Votação:** Aguardando conclusão (após voto do relator rejeitando a questão de ordem, pediu vista o Min. Gurgel de Faria)\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** [PROPOSTA] Nos termos do art. 272, § 8º, do CPC, a arguição de nulidade de intimação por ausência de cadastramento de novo procurador deve ser suscitada em capítulo preliminar do ato processual que cabia à parte praticar, não se admitindo simples petição para reabertura de prazo após o trânsito em julgado e a baixa dos autos.\n- **Resumo da discussão:** Em questão de ordem suscitada pelo relator, Min. Sérgio Kukina, discutiu-se o pedido de reabertura de prazo formulado por parte cuja procuradora não constava da autuação no STJ quando da decisão monocrática e do trânsito em julgado, tendo o juízo de origem restituído os autos ao STJ após provocação da causídica. O relator votou pela rejeição da reabertura de prazo com base no art. 272, § 8º, do CPC, invocando julgados da Segunda Seção e registrando inexistência de precedente específico da Primeira Seção. O Min. Paulo Sérgio Domingues destacou o tema à luz do art. 272, § 9º, do CPC, ponderando a dificuldade prática quando os autos já baixaram à origem e lembrando caso semelhante sob sua vista (`2.082.763`). Para exame conjunto de ambos os processos, o Min. Gurgel de Faria pediu vista.\n\n### 2. AgInt nos EDcl no REsp 2.205.669/SP (Item 10 da pauta) — Questão de ordem e devolução por repercussão geral no STF (Início: 00:37:24)\n- **Matéria:** 12. Direito Ambiental Urbanístico\n- **Relator:** Min. Gurgel de Faria\n- **Resultado:** Questão de ordem acolhida (suspensão por repercussão geral e devolução ao relator)\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Manifestação do Min. Herman Benjamin:** Na condição de vistor, suscitou questão de ordem propondo a devolução do feito ao relator, Min. Gurgel de Faria, em virtude da afetação da matéria em repercussão geral pelo STF após o pedido de vista.\n- **Resumo da discussão:** Apregoado em conjunto com o REsp 2.205.669/SP (Item 11; citados oralmente como itens 9 e 10 na fala de abertura do presidente), o Min. Herman Benjamin informou sucintamente na sessão de 01/12/2026 que, após o seu pedido de vista (formulado em 20/10/2026, quando a Turma debateu faixa de APP no entorno de reservatório hidrelétrico), o STF afetou a controvérsia sob a sistemática da repercussão geral. Com concordância do relator, Min. Gurgel de Faria, e dos demais pares, a Turma acolheu a questão de ordem à unanimidade para devolver os autos ao relator para sobrestamento. Ressalva cadastral: o JSON e o PDF da pauta oficial registram o vistor (Min. Herman Benjamin) no campo relator e consignam resultado de provimento no Item 10, divergindo da proclamação oral da sessão de 01/12/2026.\n\n### 3. REsp 2.205.669/SP (Item 11 da pauta) — Questão de ordem e devolução por repercussão geral no STF (Início: 00:37:24)\n- **Matéria:** 12. Direito Ambiental Urbanístico\n- **Relator:** Min. Gurgel de Faria\n- **Resultado:** Questão de ordem acolhida (suspensão por repercussão geral e devolução ao relator)\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Manifestação do Min. Herman Benjamin:** Suscitou a questão de ordem conjunta devolvendo este segundo recurso nos mesmos autos (registro `2025/0107251-5`) ao relator, Min. Gurgel de Faria, para sobrestamento diante da repercussão geral reconhecida pelo STF.\n- **Resumo da discussão:** Segundo incidente apregoado em conjunto com o Item 10 no mesmo processo (`2025/0107251-5`), com acolhimento unânime da questão de ordem apresentada pelo Min. Herman Benjamin para devolução dos autos ao relator, Min. Gurgel de Faria, para sobrestamento em razão da afetação do tema pelo STF. A pauta oficial registra o vistor no campo relator e anota `QUESTÃO DE ORDEM` como resultado oficial.\n\n### 4. AgInt no REsp 2.188.967/RJ (Item 1 da pauta) — Ação regressiva da Casa da Moeda contra ex-dirigente por reintegração trabalhista (Início: 00:39:07)\n- **Matéria:** 4. Servidor Público Civil e Militar\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Pedido de vista\n- **Votação:** Aguardando conclusão (após voto do relator conhecendo parcialmente e negando provimento ao agravo interno, pediu vista antecipada o Min. Gurgel de Faria)\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** [PROPOSTA] Assentada na sentença trabalhista transitada em julgado a existência de conduta ilícita de retaliação imputada ao ex-dirigente na dispensa de empregado público da Casa da Moeda do Brasil, a revisão dessa premissa e da alegada culpa concorrente da estatal em ação regressiva encontra óbice na Súmula 7/STJ, incidindo ainda a preclusão consumativa e a Súmula 284/STF quanto à indicação tardia ou genérica de dispositivos legais.\n- **Resumo da discussão:** O Dr. Tadeu Rabelo Pereira sustentou oralmente pelo agravante Tarcísio Jorge Caldas Pereira, alegando violação ao art. 1.022 do CPC pelo acolhimento de embargos de declaração com efeitos infringentes na origem para fazer prevalecer voto vencido sem omissão, ofensa aos arts. 504 e 506 do CPC pela extensão subjetiva de fundamentos da sentença trabalhista a terceiro não participante (cuja condenação definitiva decorreu de juízo de adequação no STF sobre motivação da dispensa em estatais) e violação aos arts. 187 e 422 do Código Civil. O relator, Min. Sérgio Kukina, votou pelo conhecimento parcial e desprovimento do agravo interno, apontando aplicação analógica da Súmula 284/STF, preclusão consumativa na indicação de dispositivos no agravo interno, submissão da Casa da Moeda ao regime prescricional do Decreto n. 20.910/1932 e óbice da Súmula 7/STJ quanto ao dolo/culpa e à alegada culpa concorrente. O Min. Gurgel de Faria pediu vista antecipada.\n\n### 5. AgInt no REsp 1.919.169/PR (Item 2 da pauta) — Prescrição vintenária em desapropriação indireta (Início: 00:58:54)\n- **Matéria:** 2. Desapropriação / Intervenção do Estado\n- **Relator:** Min. Herman Benjamin\n- **Resultado:** Provido\n- **Votação:** Unânime\n- **Relevância:** Alta — Caso de Destaque\n- **Manifestação do Min. Herman Benjamin:** Como relator (`01:05:40`–`01:12:44`), afastou a preliminar de falta de impugnação específica arguida em contrarrazões e deu provimento ao agravo interno da União para reconsiderar a decisão agravada, conhecer parcialmente do recurso especial e negar-lhe provimento, restabelecendo o acórdão do TRF-4 pela prescrição.\n- **Tese fixada:** Na desapropriação indireta sob a vigência do Código Civil de 1916, a pretensão indenizatória prescreve em 20 anos (Súmula 119/STJ), contados do efetivo apossamento administrativo pelo princípio da *actio nata*; a caducidade de decreto expropriatório anterior (art. 10 do Decreto-Lei n. 3.365/1941) e o requerimento administrativo formulado pelos próprios proprietários não interrompem a prescrição, tampouco sendo possível interromper prazo já consumado ou rever premissa pericial sobre a área atingida pela Portaria DNER n. 136/1974 diante da Súmula 7/STJ.\n- **Resumo da discussão:** O Dr. Thiago Cantarin Moretti Pacheco sustentou oralmente pelos agravados Floriano Galeb e Gleni Galeb, defendendo o não conhecimento do agravo interno da União por ausência de impugnação específica e a ocorrência de três causas interruptivas da prescrição vintenária (BR-116/PR). O relator, Min. Herman Benjamin, rejeitou a preliminar de não conhecimento observando que a União impugnou especificamente ambos os fundamentos da decisão agravada. No mérito, assentou que o apossamento remonta a 1960 (prescrição consumada em 1980 sob o CC/1916, antes da transição do art. 2.028 do CC/2002), que a Portaria DNER n. 136/1974 tratou de duplicação na margem oposta da rodovia (Súmula 7/STJ), que a caducidade do decreto de utilidade pública não reabre nem interrompe o prazo prescricional e que pedido administrativo dos proprietários de 05/07/1984 não configura reconhecimento de direito pelo devedor (art. 172, V, do CC/1916). A Turma acompanhou à unanimidade.\n\n### 6. AgInt no REsp 2.234.854/PA (Item 3 da pauta) — Base de cálculo de honorários advocatícios em cumprimento de sentença de desapropriação (Início: 01:13:25)\n- **Matéria:** 2. Desapropriação / Intervenção do Estado\n- **Relator:** Min. Paulo Sérgio Domingues\n- **Resultado:** Pedido de vista\n- **Votação:** Aguardando conclusão (após voto do relator negando provimento ao agravo interno do INCRA, pediu vista antecipada o Min. Herman Benjamin)\n- **Relevância:** Alta — Caso de Destaque\n- **Manifestação do Min. Herman Benjamin:** Após a sustentação oral do INCRA (`01:25:07`), manifestou intenção de pedir vista solicitando ouvir a defesa dos agravados; após a segunda sustentação e a complementação oral do relator, confirmou o pedido de vista antecipada (`01:42:03`).\n- **Tese fixada:** [PROPOSTA] A apresentação de cálculo alternativo pelo exequente em cumprimento de sentença, motivada por divergência jurisprudencial legítima entre o título executivo transitado em julgado (juros compensatórios de 12% ao ano) e a superveniente orientação da ADI 2.332 (6% ao ano), seguida de concordância imediata com o valor impugnado pela autarquia expropriante, revela boa-fé processual e não autoriza utilizar o montante principal de 12% como base de cálculo da sucumbência do art. 85, § 2º, do CPC.\n- **Resumo da discussão:** Sustentaram oralmente o Dr. André Lopes de Sousa pelo INCRA (pleiteando a incidência dos honorários de 10% sobre a diferença entre o cálculo principal de 12% e o valor homologado, por força do art. 85, § 2º, do CPC) e a Dra. Luísa Boaventura Teixeira Brzezinski Cunha pelos agravados Eglair Beraldini e Doralice Glória Abrantes Beraldini (argumentando que a redução de cerca de R$ 26 milhões para R$ 17,8 milhões decorreu da ADI 2.332 e que houve pronta concordância com o cálculo de R$ 15,1 milhões do INCRA, além de sustentar incidência da Súmula 182/STJ e Súmula 7/STJ). O relator, Min. Paulo Sérgio Domingues, manteve o desprovimento do agravo interno e anunciou acréscimo de fundamentação ressaltando a boa-fé processual e a ausência de dissenso artificial. O Min. Herman Benjamin pediu vista antecipada.\n\n### 7. AgInt no RMS 78.081/RS (Item 4 da pauta) — Concurso de serventias extrajudiciais e retificação da lista de vacâncias (Início: 01:42:43)\n- **Matéria:** 5. Atos Administrativos\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Conhecido parcialmente e desprovido\n- **Votação:** Unânime (registrado impedimento do Min. Gurgel de Faria)\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** A estabilização da relação geral de vacâncias prevista no Provimento CNJ n. 219/2026 não confere imutabilidade absoluta a ponto de perpetuar erro material objetivo na data de criação ou vacância de serventia extrajudicial, persistindo o poder-dever da Administração de retificar o registro para observância do critério cronológico do art. 16 da Lei n. 8.935/1994, sem sujeição à decadência administrativa quando inexistente invalidação de ato constitutivo de direito adquirido.\n- **Resumo da discussão:** O Dr. Jairo Lemos Neto Júnior sustentou oralmente pela agravante Cíntia Pommerening, impugnando a reordenação tardia da lista de vacâncias (ocorrida em 2024 em edital de 2019), que alterou o critério de oferta do 3º Tabelionato de Protestos de Porto Alegre de provimento para remoção, invocando o Provimento CNJ n. 219/2026 e as Resoluções CNJ n. 80 e 81/2009. O Subprocurador-Geral da República Dr. Humberto Jacques de Medeiros opinou oralmente pelo desprovimento, diferenciando atos declaratórios e constitutivos e sustentando o dever administrativo de corrigir erro declaratório. O relator, Min. Sérgio Kukina, conheceu parcialmente do agravo interno (aplicando a Súmula 182/STJ quanto à tese subsidiária não enfrentada, na esteira do EREsp 1.424.404/SP) e negou-lhe provimento por unanimidade, afirmando que o Provimento CNJ n. 219/2026 não convalida inexatidões objetivas na data da vacância.\n\n### 8. REsp 2.119.696/RJ (Item 5 da pauta) — Subsistência de carta de fiança bancária após recuperação judicial e transação (Início: 02:06:57)\n- **Matéria:** 9. Poder de Polícia (Exceto Ambiental)\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Pedido de vista\n- **Votação:** Aguardando conclusão (após voto do relator pelo desprovimento do recurso especial, pediu vista antecipada o Min. Paulo Sérgio Domingues)\n- **Relevância:** Alta — Caso de Destaque\n- **Manifestação do Min. Herman Benjamin:** Interveio (`02:22:26`–`02:25:55`) diante de pedido extemporâneo de sustentação oral da Procuradoria-Geral Federal (ANATEL) sem inscrição prévia, criticando a falha da União quanto ao contraditório oral tempestivo e concordando com a necessidade de preservar a isonomia regimental.\n- **Tese fixada:** [PROPOSTA] A aprovação de plano de recuperação judicial (Lei n. 11.101/2005) e a posterior transação de crédito público (Lei n. 13.988/2020) submetem-se a regimes jurídicos especiais que preservam, em regra, as garantias prestadas por terceiros e os direitos do credor em face de coobrigados e fiadores, não se aplicando as regras gerais do Código Civil sobre novação extintiva ou extinção da fiança para autorizar o desentranhamento da carta de fiança bancária.\n- **Resumo da discussão:** O Dr. Heleno Taveira Torres sustentou oralmente pelo Banco Santander (Brasil) S.A., defendendo que a transação pactuada entre a ANATEL e o grupo Oi S.A. em recuperação judicial sem anuência expressa do fiador extingue a garantia fidejussória (arts. 819 e 844, § 1º, do Código Civil e art. 109 do CTN). A presidência indeferiu pedido extemporâneo de nova sustentação oral em mesa pelo Dr. Fábio Monerá (que esclareceu já ter sustentado no agravo interno em 20/10/2026), após intervenções dos Ministros Herman Benjamin e Regina Helena Costa. Como *custos legis*, o Dr. Humberto Jacques de Medeiros divergiu do recorrente quanto à supremacia do Código Civil, mas sustentou que o art. 14 da Lei n. 13.988/2020, ao permitir condicionar a transação à manutenção das garantias, implica *a contrario sensu* que sem tal condicionamento expresso a fiança não se prorroga. O relator votou pelo desprovimento do recurso especial; após registro do Min. Gurgel de Faria sobre decisão monocrática sua em sentido contrário, o Min. Paulo Sérgio Domingues pediu vista antecipada.\n\n### 9. AREsp 3.307.052/GO (Item 6 da pauta) — Repartição de ICMS (VAF) e Preço Médio da Energia Hidrelétrica da LC n. 158/2017 (Início: 02:39:58)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Gurgel de Faria\n- **Resultado:** Conhecido e desprovido\n- **Votação:** Unânime\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** A alteração promovida pela Lei Complementar n. 158/2017 no art. 3º, § 14, da Lei Complementar n. 63/1990 instituiu o Preço Médio da Energia Hidráulica (PMEH), divulgado pela ANEEL, como critério objetivo e uniforme para apuração do Valor Adicionado Fiscal (VAF) na composição da cota-parte municipal do ICMS, aplicando-se indistintamente a todas as usinas hidrelétricas, estejam ou não submetidas ao regime de cotas da Lei n. 12.783/2013.\n- **Resumo da discussão:** O Dr. Nemuel Kessler Gonçalves dos Santos sustentou oralmente pelo Município de Minaçu/GO, pleiteando o afastamento da Súmula 7/STJ, o reconhecimento de omissão (arts. 489 e 1.022 do CPC) e a inaplicabilidade do art. 3º, § 14, da LC n. 63/1990 à Usina Hidrelétrica de Serra da Mesa por não integrar o regime de cotas da MP n. 579/2012 (Lei n. 12.783/2013). O relator, Min. Gurgel de Faria, conheceu do agravo para conhecer do recurso especial, rejeitou a negativa de prestação jurisdicional e negou provimento ao apelo, assentando o caráter geral e redistributivo do PMEH para todas as usinas hidrelétricas. A Turma acompanhou à unanimidade.\n\n### 10. REsp 2.009.910/DF (Item 7 da pauta — AgInt do DNPM/ANM) — CFEM e aplicação de prazo prescricional superveniente (Início: 02:58:53)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Provido\n- **Votação:** Unânime\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** Em cobrança de diferenças de Compensação Financeira pela Exploração de Recursos Minerais (CFEM), aplica-se o prazo prescricional previsto na legislação patrimonial superveniente (Lei n. 9.636/1998) aos feitos em andamento em favor do ente público, mantendo-se devido o período posterior não atingido pela prescrição.\n- **Resumo da discussão:** Julgado em conjunto com o agravo interno da mineradora (Item 8), sob sustentações inscritas do Dr. Eric Diniz Casimiro (que fez uso único da palavra pelos dois recursos) e da Dra. Camilla Gambarra Moreira pela ANM/DNPM (que ao final requereu constar expressamente que o período posterior permanece devido). O relator, Min. Sérgio Kukina, deu provimento ao agravo interno do DNPM/ANM, ajustando a decisão agravada que havia limitado a análise ao recorte do Decreto n. 20.910/1932, para aplicar a Lei n. 9.636/1998 superveniente em favor do ente público, com explicitação na ementa quanto ao período posterior devido. A Turma acompanhou à unanimidade.\n\n### 11. REsp 2.009.910/DF (Item 8 da pauta — AgInt da Mineração Corumbaense Reunida S.A.) — CFEM: base de cálculo e IN DNPM n. 6/2000 (Início: 02:58:53)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Desprovido\n- **Votação:** Unânime\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** É legítima a Instrução Normativa DNPM n. 6/2000 ao disciplinar a apuração do faturamento líquido para fins de CFEM (art. 2º da Lei n. 8.001/1990 e art. 14, II, do Decreto n. 1/1991), admitindo a dedução apenas dos tributos efetivamente apurados e recolhidos conforme escrituração fiscal, e não dos tributos meramente incidentes sem abatimento de créditos.\n- **Resumo da discussão:** O Dr. Eric Diniz Casimiro sustentou oralmente pela Mineração Corumbaense Reunida S.A., distinguindo o precedente do Min. Teori Zavascki (`REsp 756.530`, restrito a despesas de frete) e alegando que a IN DNPM n. 6/2000 teria extrapolado o art. 2º da Lei n. 8.001/1990 ao substituir \"tributos incidentes\" por \"tributos efetivamente apurados conforme escrituração fiscal\". O relator, Min. Sérgio Kukina, manteve o entendimento consolidado na Primeira Seção (invocando inclusive precedente do Min. Gurgel de Faria) pela legalidade da IN DNPM n. 6/2000 e impossibilidade de decotamento da base de cálculo pretendido pela mineradora, negando provimento ao agravo interno à unanimidade.\n\n### 12. AgInt no AREsp 3.005.181/DF (Item 24 da pauta) — Processo sob segredo de justiça (Início: 03:21:05)\n- **Matéria:** 9. Poder de Polícia (Exceto Ambiental)\n- **Relator:** Min. Gurgel de Faria\n- **Resultado:** Pedido de vista\n- **Votação:** Aguardando conclusão (após voto do relator negando provimento ao agravo interno, pediu vista antecipada o Min. Paulo Sérgio Domingues)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Apregoado antecipadamente no bloco dos destaques, o relator, Min. Gurgel de Faria, anunciou apenas a conclusão de seu voto pelo desprovimento do agravo interno, reservando eventual debate para após a vista antecipada requerida pelo Min. Paulo Sérgio Domingues. Nota de privacidade: o feito tramita sob segredo de justiça no cadastro oficial da sessão (assunto cadastral: Multas e demais Sanções), razão pela qual não houve exposição de mérito na transmissão oral e este relato omite nomes de partes e advogados.\n\n### 13. AgInt no REsp 1.499.833/PE (Item 18 da pauta) — Recurso contra acórdão de conformação a precedentes repetitivos (Início: 03:22:14)\n- **Matéria:** 2. Desapropriação / Intervenção do Estado\n- **Relator:** Min. Sérgio Kukina (Voto-vista: Min. Gurgel de Faria)\n- **Resultado:** Desprovido\n- **Votação:** Unânime (com acréscimo de fundamentação do voto-vista acolhido pelo relator e acompanhado pela Min. Regina Helena Costa)\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** Realizado juízo de conformação ou retratação pelo órgão julgador de origem em atendimento a precedentes qualificados (Temas 613/STJ e 826/STF), a discussão sobre a aplicação da tese vinculante encerra-se na instância ordinária (QO no Ag 1.154.599/SP), distinguindo-se tal hipótese do recurso especial interposto contra acórdão comum e inadmitido com base no art. 1.030, V, do CPC com subsequente agravo do art. 1.042 do CPC.\n- **Resumo da discussão:** Ao proferir voto-vista, o Min. Gurgel de Faria distinguiu a hipótese dos autos (Usina Petribu S/A vs. União; intervenção no domínio econômico) daquela examinada no `AgInt no AREsp 1.238.838/MG`: enquanto no caso mineiro o recurso impugnava acórdão comum inadmitido pela Súmula 7/STJ e remetido via art. 1.042 do CPC, aqui o recurso especial atacava acórdão proferido em juízo de retratação/conformação aos Temas 613/STJ e 826/STF, atraindo a QO no Ag 1.154.599/SP. O vistor acompanhou o relator pelo desprovimento do agravo interno com ressalva parcial na fundamentação para explicitar essa distinção, sendo o acréscimo aderido pela Min. Regina Helena Costa e incorporado pelo relator, Min. Sérgio Kukina, à unanimidade.\n\n### 14. AgInt no REsp 1.900.817/RJ (Item 19 da pauta) — Astreintes em obrigação ambiental e Súmula 283/STF (Início: 03:29:13)\n- **Matéria:** 12. Direito Ambiental Urbanístico\n- **Relator:** Min. Regina Helena Costa (Voto-vista: Min. Gurgel de Faria)\n- **Resultado:** Desprovido\n- **Votação:** Unânime (acréscimo de fundamentação do voto-vista incorporado pela relatora)\n- **Relevância:** Ordinária\n- **Tese fixada:** Incide a Súmula 283/STF quando a parte recorrente impugna o valor ou a periodicidade das *astreintes* sob a alegação de exiguidade do prazo liminar de 120 dias para retirada de material excedente, mas deixa incólume fundamento autônomo do acórdão regional que previa a possibilidade de alteração técnica desse prazo no curso do cumprimento.\n- **Resumo da discussão:** Prosseguindo no julgamento com voto-vista do Min. Gurgel de Faria, o vistor acompanhou integralmente a relatora, Min. Regina Helena Costa, negando provimento ao agravo interno da Harsco Metals Ltda. (em demanda movida pelo MPF, MPRJ e Município de Volta Redonda), acrescentando a aplicação da Súmula 283/STF pela ausência de impugnação ao fundamento autônomo sobre a flexibilidade do prazo de 120 dias conforme questões técnicas. A relatora agregou os acréscimos e a Turma negou provimento à unanimidade.\n\n### 15. AgInt no REsp 1.962.117/RJ (Item 20 da pauta) — Obrigação ambiental e ausência de prequestionamento (Início: 03:32:34)\n- **Matéria:** 12. Direito Ambiental Urbanístico\n- **Relator:** Min. Regina Helena Costa (Voto-vista: Min. Gurgel de Faria)\n- **Resultado:** Desprovido\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo conexo ao Item 19 envolvendo as mesmas partes (Harsco Metals Ltda. vs. MPF, MPRJ e Município de Volta Redonda). Em voto-vista, o Min. Gurgel de Faria apontou que neste feito a tese da insuficiência do prazo não foi examinada pelo tribunal de origem nem suscitada em embargos de declaração, carecendo de prequestionamento, e acompanhou integralmente a relatora, Min. Regina Helena Costa, pelo desprovimento do agravo interno à unanimidade.\n\n### 16. AgInt no AREsp 2.549.759/SP (Item 14 da pauta) — Indenização por dano material e óbices sumulares (Início: 03:34:24)\n- **Matéria:** 7. Responsabilidade Civil da Administração\n- **Relator:** Min. Benedito Gonçalves (Redator para o acórdão: Min. Gurgel de Faria)\n- **Resultado:** Provido (para conhecer em parte do recurso especial e negar-lhe provimento)\n- **Votação:** Maioria (vencido o relator, Min. Benedito Gonçalves)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Retomado o julgamento com o voto-vista da Min. Regina Helena Costa, que acompanhou a divergência inaugurada pelo Min. Gurgel de Faria e secundada pelo Min. Paulo Sérgio Domingues para dar provimento ao agravo interno da Fazenda do Estado de São Paulo, conhecer em parte do recurso especial e, nessa extensão, negar-lhe provimento, restabelecendo a improcedência dos pedidos diante das Súmulas 5 e 7/STJ e 283/STF. O Min. Sérgio Kukina também acompanhou a divergência, proclamando-se o resultado por maioria, vencido o relator originário, Min. Benedito Gonçalves, e designado redator para o acórdão o Min. Gurgel de Faria.\n\n### 17. AgInt no AREsp 2.720.037/RJ (Item 23 da pauta) — Transporte ferroviário (SuperVia) (Início: 03:37:52)\n- **Matéria:** 7. Responsabilidade Civil da Administração\n- **Relator:** Min. Herman Benjamin\n- **Resultado:** Pedido de vista\n- **Votação:** Aguardando conclusão (após voto do relator negando provimento ao agravo interno, pediu vista antecipada o Min. Paulo Sérgio Domingues)\n- **Relevância:** Ordinária\n- **Manifestação do Min. Herman Benjamin:** Como relator, anunciou o dispositivo de seu voto pelo não provimento do agravo interno da SuperVia Concessionária de Transporte Ferroviário S.A., dispensando a leitura da ementa diante do pedido de vista anunciado.\n- **Resumo da discussão:** Apregoado no bloco dos destaques, o relator, Min. Herman Benjamin, proferiu voto sintético anunciando apenas a conclusão pelo desprovimento do agravo interno. O Min. Paulo Sérgio Domingues pediu vista antecipada para exame mais detido dos autos.\n\n### 18. AgInt no AREsp 3.193.357/DF (Item 13 da pauta) — Royalties de petróleo (FPSO) e impugnação da Súmula 7/STJ (Início: 03:44:55)\n- **Matéria:** 5. Atos Administrativos\n- **Relator:** Min. Benedito Gonçalves (Voto-vista divergente: Min. Paulo Sérgio Domingues)\n- **Resultado:** Provido (para conhecer do agravo em recurso especial e encaminhar ao relator)\n- **Votação:** Maioria (vencido o relator, Min. Benedito Gonçalves)\n- **Relevância:** Ordinária\n- **Tese fixada:** Havendo impugnação específica à aplicação da Súmula 7/STJ e estando os elementos fáticos relativos ao pagamento de *royalties* pela confrontação de município com plataforma FPSO expressamente consignados no acórdão recorrido, impõe-se o conhecimento do agravo para apreciação do recurso especial pelo relator.\n- **Resumo da discussão:** Com voto-vista do Min. Paulo Sérgio Domingues, a divergência sustentou que a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) impugnou adequadamente a Súmula 7/STJ e que o debate sobre a legalidade do pagamento de *royalties* pela confrontação do Município de São Sebastião com plataforma FPSO prescinde de reexame probatório. Acompanhado pela Min. Regina Helena Costa e pelo Min. Sérgio Kukina, o colegiado deu provimento ao agravo interno por maioria (vencido o relator, Min. Benedito Gonçalves; quórum integrado pelo Min. Herman Benjamin, que não votou neste feito). Pedido de esclarecimento de fato formulado da tribuna pelo Dr. André Sérgio Olival após o início da votação foi indeferido pela presidência, com orientação sobre eventual manejo de embargos de declaração.\n\n### 19. AgInt no AREsp 2.962.254/RJ (Item 15 da pauta) — Desapropriação por utilidade pública e omissão sobre índice FIPE-ZAP (Início: 03:48:14)\n- **Matéria:** 2. Desapropriação / Intervenção do Estado\n- **Relator:** Min. Benedito Gonçalves (Voto-vista divergente: Min. Paulo Sérgio Domingues)\n- **Resultado:** Provido (para prover o recurso especial e anular o acórdão dos embargos de declaração na origem)\n- **Votação:** Maioria (vencido o relator, Min. Benedito Gonçalves)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Em voto-vista divergente, o Min. Paulo Sérgio Domingues concluiu que o tribunal de origem incorreu em omissão ao deixar de fundamentar as razões pelas quais adotou exclusivamente o índice FIPE-ZAP para apuração do valor indenizatório em ação de desapropriação (Concessionária Rio Barra S/A vs. Guilherme Gallart Zaczac), bem como outras omissões não supridas nos aclaratórios. Acompanhado pela Min. Regina Helena Costa e pelo Min. Sérgio Kukina, o colegiado deu provimento ao agravo interno por maioria, vencido o relator, Min. Benedito Gonçalves, para prover o recurso especial e anular o acórdão dos embargos de declaração na origem.\n\n### 20. AgInt no AgInt no AREsp 2.662.915/DF (Item 16 da pauta) — Impugnação específica em agravo interno (Início: 03:50:14)\n- **Matéria:** 5. Atos Administrativos\n- **Relator:** Min. Benedito Gonçalves (Voto-vista divergente: Min. Paulo Sérgio Domingues)\n- **Resultado:** Provido (conhecido o agravo interno e reencaminhado ao relator para análise do mérito)\n- **Votação:** Maioria (vencido o relator, Min. Benedito Gonçalves)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Em voto-vista divergente, o Min. Paulo Sérgio Domingues entendeu que a ANP impugnou especificamente os fundamentos da decisão monocrática nas razões do agravo interno (em demanda envolvendo o Município de Paraipaba). Acompanhado pela Min. Regina Helena Costa e pelo Min. Sérgio Kukina, o colegiado divergiu por maioria do relator, Min. Benedito Gonçalves, para conhecer do agravo interno e reencaminhar os autos ao relator para apreciação do mérito recursal (a pauta oficial sintetiza o resultado como `CONHECEU DO RECURSO`).\n\n### 21. EDcl nos EDcl no AgInt no AREsp 2.807.151/RO (Item 26 da pauta) — Enquadramento de servidor público (julgamento em bloco) (Início: 00:24:50)\n- **Matéria:** 4. Servidor Público Civil e Militar\n- **Relator:** Min. Herman Benjamin\n- **Resultado:** Provido (embargos de declaração acolhidos com efeitos modificativos)\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo aprovado em bloco na abertura da sessão (`00:24:50`), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Herman Benjamin, pelo acolhimento dos embargos de declaração com efeitos modificativos (Salmo Mateus dos Santos vs. União; assunto cadastral: Enquadramento).\n\n### 22. EDcl no AgInt no AREsp 2.934.272/DF (Item 27 da pauta) — Enquadramento de servidor público (julgamento em bloco) (Início: 00:24:50)\n- **Matéria:** 4. Servidor Público Civil e Militar\n- **Relator:** Min. Herman Benjamin\n- **Resultado:** Desprovido (embargos de declaração rejeitados)\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo aprovado em bloco na abertura da sessão (`00:24:50`), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Herman Benjamin, pela rejeição dos embargos de declaração (Efigênia dos Santos Gusmão vs. União; assunto cadastral: Enquadramento).\n\n### 23. AgInt no REsp 2.198.480/RJ (Item 28 da pauta) — Violação dos princípios administrativos (julgamento em bloco) (Início: 00:24:50)\n- **Matéria:** 1. Improbidade Administrativa\n- **Relator:** Min. Herman Benjamin\n- **Resultado:** Desprovido\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo aprovado em bloco na abertura da sessão (`00:24:50`), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Herman Benjamin, pelo desprovimento do agravo interno (Paulo Gomes dos Santos Filho e Valdeir Dias Pinna vs. Ministério Público do Estado do Rio de Janeiro; assunto cadastral: Violação dos Princípios Administrativos).\n\n### 24. AgInt no REsp 2.136.563/SC (Item 29 da pauta) — Salário-Educação (julgamento em bloco) (Início: 00:24:50)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Herman Benjamin\n- **Resultado:** Desprovido\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo aprovado em bloco na abertura da sessão (`00:24:50`), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Herman Benjamin, pelo desprovimento do agravo interno da Fazenda Nacional (agravado Hélio Rosina; assunto cadastral: Salário-Educação).\n\n### 25. AgInt no AREsp 3.150.164/DF (Item 30 da pauta) — Descontos indevidos em remuneração (julgamento em bloco) (Início: 00:24:50)\n- **Matéria:** 4. Servidor Público Civil e Militar\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Parcialmente provido\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo aprovado em bloco na abertura da sessão (`00:24:50`), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Sérgio Kukina, pelo parcial provimento do agravo interno (Sindicato Nacional dos Procuradores da Fazenda vs. União; assunto cadastral: Descontos Indevidos).\n\n### 26. REsp 2.246.863/DF (Item 31 da pauta) — Atualização de conta (julgamento em bloco) (Início: 00:24:50)\n- **Matéria:** 4. Servidor Público Civil e Militar\n- **Relator:** Min. Regina Helena Costa\n- **Resultado:** Provido\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo aprovado em bloco na abertura da sessão (`00:24:50`), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto da relatora, Min. Regina Helena Costa, conhecendo do recurso especial e dando-lhe provimento (Waltencir Policarpo Correia vs. Banco do Brasil S.A.; assunto cadastral: Atualização de Conta).\n\n### 27. AREsp 3.272.873/RJ (Item 32 da pauta) — Multas e sanções contratuais (julgamento em bloco) (Início: 00:24:50)\n- **Matéria:** 6. Licitações e Contratos\n- **Relator:** Min. Gurgel de Faria\n- **Resultado:** Conhecido e desprovido\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo aprovado em bloco na abertura da sessão (`00:24:50`), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Gurgel de Faria, conhecendo do agravo e negando-lhe provimento (Petrobras vs. ANG Serviços de Limpeza de Terrenos Ltda.; assunto cadastral: Multas e demais Sanções).\n\n### 28. REsp 2.280.217/MG (Item 33 da pauta) — Direito ambiental (julgamento em bloco) (Início: 00:24:50)\n- **Matéria:** 12. Direito Ambiental Urbanístico\n- **Relator:** Min. Gurgel de Faria\n- **Resultado:** Provido\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo aprovado em bloco na abertura da sessão (`00:24:50`), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Gurgel de Faria, pelo provimento do recurso especial (Ministério Público do Estado de Minas Gerais vs. Município de Santa Luzia; assunto cadastral: Ambiental).\n\n### 29. AgInt no REsp 2.158.163/RS (Item 34 da pauta) — AFRMM (julgamento em bloco) (Início: 00:24:50)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Paulo Sérgio Domingues\n- **Resultado:** Desprovido\n- **Votação:** Unânime\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo aprovado em bloco na abertura da sessão (`00:24:50`), sem destaques nem debate oral individualizado, acompanhando o colegiado à unanimidade o voto do relator, Min. Paulo Sérgio Domingues, negando provimento ao agravo interno da Fazenda Nacional (agravada Reue Comercial Ltda.; assunto cadastral: AFRMM).\n\n### 30. AgInt no REsp 2.138.434/MG (Item 25 da pauta) — Acidente de trânsito em rodovia (adiamento) (Início: 03:41:22)\n- **Matéria:** 7. Responsabilidade Civil da Administração\n- **Relator:** Min. Paulo Sérgio Domingues\n- **Resultado:** Adiado\n- **Votação:** Sem julgamento de mérito\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Inicialmente anunciado por lapso da presidência como \"item 24\" e prontamente retificado para item 25 (`03:41:58`), o relator, Min. Paulo Sérgio Domingues, propôs o adiamento para a sessão de 15/12/2026 por guardar relação temática (responsabilidade civil por acidente em rodovia; Mapfre Seguros Gerais S.A. vs. Autopista Fernão Dias S.A.) com o Item 21, também adiado.\n\n### 31. AgInt no REsp 2.207.685/RN (Item 17 da pauta) — Multa administrativa do CADE (adiamento) (Início: 03:43:11)\n- **Matéria:** 9. Poder de Polícia (Exceto Ambiental)\n- **Relator:** Min. Gurgel de Faria (Vista: Min. Regina Helena Costa)\n- **Resultado:** Adiado\n- **Votação:** Sem julgamento de mérito\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Diante da necessidade de retirada antecipada do relator, Min. Gurgel de Faria, e do adiantado da hora, o julgamento (CADE vs. Socel Sociedade Oeste Ltda. e outros; assunto cadastral: Multas e demais Sanções) foi expressamente adiado para a sessão de 15/12/2026 (`03:43:11` e `03:52:00`).\n\n### 32. REsp 2.208.220/SP (Item 21 da pauta) — Responsabilidade por acidente em rodovia com animal silvestre (adiamento) (Início: 03:42:15)\n- **Matéria:** 7. Responsabilidade Civil da Administração\n- **Relator:** Min. Paulo Sérgio Domingues (Vista: Min. Sérgio Kukina)\n- **Resultado:** Adiado\n- **Votação:** Sem julgamento de mérito\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Feito relativo a responsabilidade civil por atropelamento de animal silvestre em rodovia, já submetido a pedido de vista do Min. Sérgio Kukina e com manifestação também do relator. Por exiguidade de tempo e para assegurar o quórum completo com a presença do Min. Gurgel de Faria (que se retirou antes do encerramento), foi adiado para a sessão de 15/12/2026 (`03:42:15`–`03:43:43` e `03:52:19`). Ressalva cadastral: o JSON e o PDF da pauta registram o vistor (Min. Sérgio Kukina) no campo relator.\n\n### 33. AgInt no REsp 2.158.555/CE (Item 22 da pauta) — Desapropriação indireta (adiamento registrado no calendário oficial)\n- **Matéria:** 2. Desapropriação / Intervenção do Estado\n- **Relator:** Min. Benedito Gonçalves (Vista: Min. Paulo Sérgio Domingues)\n- **Resultado:** Adiado (calendário oficial)\n- **Votação:** Sem julgamento de mérito\n- **Relevância:** Ordinária\n- **Resumo da discussão:** O calendário oficial do STJ registra `ADIAMENTO DE JULGAMENTO` para este feito (Estado do Ceará vs. Indústria Brasileira de Sal S.A. e outros; registro `2024/0258175-7`; assunto cadastral: Desapropriação Indireta), sem apreciação de mérito na sessão de 01/12/2026 (também mencionado na leitura da ata da sessão de 17/11/2026 como adiado pelo Min. Paulo Sérgio Domingues).\n\n### 34. EDcl no AgInt nos EDcl no AREsp 2.642.152/RS (Item 12 da pauta) — ICMS (julgado na sessão anterior de 17/11/2026 conforme ata) (Início: 00:24:15)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Herman Benjamin\n- **Resultado:** Desprovido (embargos de declaração rejeitados conforme leitura da ata de 17/11/2026 e pauta oficial)\n- **Votação:** Unânime (proclamada na sessão de 17/11/2026)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Embora listado no Item 12 da pauta oficial de 01/12/2026 (`Preferências de Julgamento`; Irani Papel e Embalagem S.A. vs. Estado do Rio Grande do Sul; assunto cadastral: ICMS), a leitura da ata da 24ª Sessão Ordinária (17/11/2026) efetuada na abertura dos trabalhos (`00:24:15`) registrou expressamente que este feito já havia sido julgado em 17/11/2026 como preferência sem destaque, oportunidade em que a Primeira Turma, por unanimidade, rejeitou os embargos de declaração nos termos do voto do relator, Min. Herman Benjamin. Não houve nova apreciação oral em 01/12/2026.\n\n---\n\n## Estatísticas\n- Total de registros estruturados (processos e incidentes da pauta oficial): 34 (20 apregoados individualmente na sessão, 9 aprovados em bloco na abertura, 3 adiados em plenário para 15/12/2026, 1 com adiamento registrado no calendário oficial e 1 preferência sem destaque já julgada em 17/11/2026 conforme leitura da ata)\n- Providos (incluindo acolhimento de EDcl com efeitos modificativos): 9 | Parcialmente providos: 1 | Desprovidos / Rejeitados (incluindo o registro em ata de 17/11/2026): 12 | Pedidos de vista: 6 | Adiados / Questões de ordem com suspensão e devolução: 6\n- Processos com atuação ou manifestação efetiva do Min. Herman Benjamin na sessão: 6 registros com manifestação destacada (Itens 10 e 11 — QO conjunta, Item 2 — relatoria, Item 3 — pedido de vista, Item 5 — intervenção sobre contraditório e isonomia, Item 23 — relatoria), além da condução de quórum/organização da pauta e da relatoria de 4 processos aprovados em bloco (Itens 26, 27, 28 e 29) e 1 preferência registrada em ata (Item 12)\n- Ressalvas documentais e de sigilo: o Item 24 (`AgInt no AREsp 3.005.181/DF`) tramita sob segredo de justiça no cadastro oficial (`segredo_justica: true`), sem exposição de partes, advogados ou mérito na transmissão oral nem no resumo; nos Itens 10, 11 e 21, o JSON/PDF da pauta oficial registra o vistor no campo relator (Min. Herman Benjamin nos Itens 10 e 11, sendo relator o Min. Gurgel de Faria; Min. Sérgio Kukina no Item 21, sendo relator o Min. Paulo Sérgio Domingues); no endpoint de sustentações orais do JSON oficial há divergências de vinculação de partes nos Itens 1, 2, 3 e 7–8 em confronto com os advogados e partes efetivamente representados na sessão oral; o Item 12 já constava como julgado na ata de 17/11/2026; os itens adiados remanescentes (Itens 17, 21 e 25) foram anunciados pela presidência para a última sessão do ano em 15/12/2026."
+  },
+  {
     "id": "2026-11-17_primeira_turma",
     "title": "Primeira Turma — 17/11/2026",
     "date": "17/11/2026",
