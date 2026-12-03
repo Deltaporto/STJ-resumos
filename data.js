@@ -79,6 +79,4427 @@ const materiasGabinete = [
 
 const resumosData = [
   {
+    "id": "2026-12-03_primeira_secao",
+    "title": "Primeira Seção — 03/12/2026",
+    "date": "03/12/2026",
+    "isoDate": "2026-12-03",
+    "orgao": "Primeira Seção",
+    "orgaoSlug": "primeira_secao",
+    "videos": [
+      {
+        "label": "Sessão Completa",
+        "title": "Primeira Seção - STJ - 03/12/2026",
+        "url": "https://www.youtube.com/watch?v=T2Xfi-rYF_I"
+      }
+    ],
+    "videoUrls": [
+      "https://www.youtube.com/watch?v=T2Xfi-rYF_I"
+    ],
+    "transcriptUrl": "transcricoes/2026-12-03_primeira_secao_transcricao_revisada.docx",
+    "transcriptDocxUrl": "transcricoes/2026-12-03_primeira_secao_transcricao_revisada.docx",
+    "transcriptMdUrl": "transcricoes/2026-12-03_primeira_secao_transcricao_revisada.md",
+    "transcriptMarkdown": "# Transcrição Revisada e Saneada — Primeira Seção (03/12/2026)\n\n- **Órgão Julgador:** Primeira Seção — Superior Tribunal de Justiça\n- **Data da Sessão:** 03/12/2026\n- **Duração da Transmissão:** 4h 01min\n- **Vídeo Original:** [Primeira Seção - STJ - 03/12/2026](https://www.youtube.com/watch?v=T2Xfi-rYF_I)\n- **Processamento:** Saneamento estrutural, identificação taquigráfica de oradores e revisão textual assistida (gerado em 03/12/2026)\n\n---\n\n## Transcrição Organizada por Minutagem\n\n### [00:22:07] Abertura da Continuação (Sessão de 11/11/2026) — Tema 1415 (REsp 2.238.885/SP e REsp 2.238.889/DF)\n\n**[00:22:07] Min. Gurgel de Faria (Presidente):** Gostaria de dar início aos trabalhos, desejando uma boa tarde a todas e todos aqui presentes. E já eh como temos uma sessão em continuidade, ou seja, não teremos ata agora para aprovar, eu já vou de imediato apregoar o os dois primeiros feitos da relatoria da Min. Maria Thereza de Assis Moura. Eh, Tema 1415. Recursos especiais 2.238.885/SP, 2.238.889 do Distrito Federal. A relatoria, como disse, é da Min. Maria Thereza de Assis Moura. O voto vista é do Min. Paulo Sérgio Domingues, a quem eu concedo a palavra.\n\n[00:22:50] Não vou nem ver como é que tava a ata. Vou tentar agilizar aqui, viu, ministro Paulo? Depois, se a gente tiver alguma dúvida aqui, a gente vai e e esclarece.\n\n**[00:23:01] Min. Paulo Sérgio Domingues:** Obrigado, senhor presidente. Cumprimento Vossa Excelência, todos os eminentes pares, ilustre representante do Ministério Público Federal, senhores advogados, senhores servidores. Eh, presidente, eh, eu não vou ler o voto vista, como já foi adiado, eu já disponibilizei. Ah, não. Oi.\n\n**[00:23:19] Min. Maria Thereza de Assis Moura:** Ainda cadê o Não tem mais, não.\n\n**[00:23:22] Min. Paulo Sérgio Domingues:** Tem uma anotação que a gente fez a leitura, mas tudo bem, também não pretendo.\n\n**[00:23:27] Min. Maria Thereza de Assis Moura:** Mas eu era melhor, né? Entendi.\n\n**[00:23:32] Min. Gurgel de Faria (Presidente):** O que ela disse é que ela também não leu. Cadê o número? O meu voto não foi lido.\n\n**[00:23:36] Min. Maria Thereza de Assis Moura:** Ah, tá. Mas senhor quer quiser ler, eu leio o meu também.\n\n**[00:23:40] Min. Paulo Sérgio Domingues:** Não, olha, é melhor a gente empatar de outra forma. A gente empatar sem leitura e tudo da maneira mais abreviada. Aqui a questão, presidente, é bastante já já reconhecida, os colegas conhecem as posições, é sobre aquela questão da base de cálculo do imposto de renda de questão jurídica e da CSLL e a respeito das parcelas eh aplicação de 32% ou não sobre toda a receita anual permitida RAP nas construções e em concessões de eh transmissão de energia elétrica. Ah, então essa é a questão principal. O que que vai incidir em termos de alíquota sobre as quando se trata das atividades de construção, recuperação, reforma, ampliação ou melhoramento de instalações de transmissão realizadas pela concessionária. Eu faço aqui toda uma uma consideração a respeito da legislação que rege a matéria, apresentando aqui com a devida vênia um entendimento diverso daquele que é trazido pela eminente relatora.\n\n[00:24:45] Eh, a minha conclusão, presidente, vai no sentido de que o que define qual será a alíquota apresentada a ser cobrado no imposto de renda é a natureza da concessão. Aqui se trata de uma concessão para a transmissão de energia elétrica, né, e não de uma concessão que englobe a construção ou realização de obras. Em assim sendo, transcrevo aqui também o contrato de concessão, tudo trazido da do da das decisões estando nos autos. falo sobre o que é a receita anual permitida, né, e apresento a ideia de que a partir daquilo que já decidimos na Primeira Turma, no sentido de que a eh instalação e manutenção das linhas de transmissão é uma condição para o cumprimento do objeto do contrato de de concessão, sendo a construção, operação e manutenção, atividades acessórias.\n\n[00:25:39] Então, eh com isso, o percentual ele eh seria o de 8% enquanto se está falando desta fase. Mais adiante, quando se trata se iniciar a eh atividade de transmissão propriamente dita, né? Eh e isso não se altera, né? Isso não se altera, não. Se a gente for segregar o que é a parte da construção e, portanto, aplicar alíquotas referente a construção e depois quando for transmissão, aplicar atividade referente à transmissão, nós teremos toda vez que houver uma reforma, uma ampliação qualquer, teremos que alterar a a alíquota ou verificar qual é a atividade que está sendo realizada, se é construção, se é manutenção, se vai trocar um parafuso, qual é a alíquota que vai ser aplicada. Então, o que eu trago como critério é qual é o objeto da concessão, né? Entendendo que o fisco não pode dividir em dois o objeto contratual se o ente concedente não o fez, né? Eh, trago precedentes aqui da Primeira Turma e por fim, faço só uma menção a respeito da questão da contabilidade. Nós temos a eh a interpretação técnica e eh ICPC do Comitê de Pronunciamentos Contábeis, que traz uma eh ideia da remuneração, ou melhor, da da natureza da remuneração de acordo com os termos do contrato.\n\n[00:27:03] e que poderia levar à conclusão de que poderíamos ter essa cisão do objeto do contrato para fins de apuração da alíquota. Mas eu vejo que o próprio ICPC acaba trazendo, eu discorro aqui, que o próprio ICPC traz que a que a natureza da remuneração deve ser estabelecida conforme a natureza do contrato em si, dizendo que as regras de contabilização não afetam a tributação incidente sobre o RAP. Eh, trago aqui sobre isso jurisprudência do Supremo e da do STJ. Eh, destaco aqui o tema 1237 aqui do STJ falando que conforme autonomia do direito tributário positivada no artigo 109 do CTN, a definição de efeitos tributários dos institutos de direito civil submete à norma tributária e recebe a classificação contábil lá indicada. Então, eh, digo que é possível concluir que muito embora normas contábeis exijam o registro segregado na receita das concessionárias na contabilidade, tais normas não têm condão de alterar a natureza jurídica de um contrato de concessão, como reconhecido pelo STF, STJ e pelo próprio ICPC 01 (R1). Então aí com a devida vênia, com essa compreensão, que esse é o nosso o ponto de toque da da da divergência, né?\n\n[00:28:14] Eu termino eh com a fixação de tese eh com a seguinte redação: na apuração do IRPJ, da CSLL, pelas concessionárias de serviço de transmissão de energia elétrica, são aplicáveis os coeficientes relativos à atividade de transmissão de energia elétrica, inclusive para a prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público por serem acessórios à atividade de transmissão de energia elétrica. No que diz respeito à modulação, não, eu estou rejeitando a modulação e no caso concreto, entendo que a decisão do tribunal de origem está em consonância com a tese aqui proposta, assim com a devida vênia, eu peço vênia a eminente relatora para conhecer em parte o recurso especial e nessa parte a ele negar provimento.\n\n**[00:28:58] Min. Gurgel de Faria (Presidente):** Resumido bem, pois não, Min. Maria Thereza de Assis Moura.\n\n**[00:29:02] Min. Maria Thereza de Assis Moura (Relatora):** Eu achei que ele não fosse ler, né? De qualquer forma, eu vou então, como eu não li nada do meu voto, apenas a ementa, porque assim a gente pode resumir a questão do nosso ponto de divergência, né? Eh,\n\n**[00:29:16] Min. Gurgel de Faria (Presidente):** fica à vontade.\n\n**[00:29:17] Min. Maria Thereza de Assis Moura (Relatora):** Eu digo que aqui uma parte pelo menos da ementa, eu digo que as empresas de transmissão de energia elétrica disponibilizam e mantêm operacional a infraestrutura necessária à transmissão da energia elétrica. Elas não produzem, comercializam ou distribuem energia elétrica. Seu mistério consiste em erguer e manter operacional as instalações de transmissão para que a energia elétrica chegue de um local ao outro. Há uma correspondência entre a implantação das instalações de transmissão e a norma que determina o coeficiente maior. O texto normativo especifica o multiplicador para prestação de serviço de construção, recuperação, reforma, ampliação, melhoramento da infraestrutura vinculados a contrato de concessão de serviço público. e as concessionárias de transmissão se dedicam à construção, recuperação, reforma, ampliação ou melhoração das instalação das transmissões que são estrutura vinculada a contrato de concessão de serviço público de energia de concessão de energia elétrica. A concessionária é remunerada pela receita anual permitida, cujo pagamento ocorre a partir do momento em que a instalação entra em operação comercial. A construção, e aqui, ministro Paulo, eh, Sérgio, é, eu acho que o nosso ponto de divergência, a construção não é formalmente remunerada.\n\n[00:30:34] Sem embargo, a estrutura econômica do contrato é elaborada de forma a compensar com acréscimo o capital investido para erguer a ordem a obra pública. O cálculo do valor da RAP leva em conta o investimento inicial de forma a permitir sua amortização integral até o final do contrato de concessão. O modelo do contrato de concessão corresponde à concessão de serviço público precedida da execução de obra pública, no qual é remunerado e amortizado mediante a exploração do serviço ou da obra por prazo determinado. O investimento inicial da concessionária na construção total ou parcial da infraestrutura. Então, há um duplo objeto do contrato de concessão, construção da obra pública e operação do serviço público. Se reflete na diferença de tratamento entre as receitas decorrentes de uma e de outra. A interpretação técnica que eu trago aqui determina que a contabilização das receitas de construção e de operação deva ser feito em separado. Seguindo a segregação contábil, as receitas também devem ser oferecidas à tributação de forma diversa. E aqui eu digo que a atividade principal do contribuinte não é o fator determinante para enquadramento das receitas, é a origem de cada receita específica e não o objeto empresarial ou setor da atividade econômica principal do contribuinte que define o coeficiente a ser observado. em relação à CS CSLL, isso fica claro da leitura do texto legal que especifica coeficiente e aqui está no texto da lei para a receita bruta decorrente das atividades mencionadas, artigo 20. No caso do IRPJ, a mesma lógica é observada, muito embora a lei distribui os coeficientes de acordo com as atividades. Deve haver a segregação e aplicação de forma autônoma dos coeficientes relativos às atividades de prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura vinculados a contratos de concessão de serviço público de transmissão de energia elétrica. O enquadramento do serviço de transmissão de energia elétrica como transporte de carga ou não, não é o objeto do recurso especial da União e não está sendo apreciado neste recurso. A minha tese, Min. Paulo Sérgio Domingues, ela diverge de Vossa Excelência no meio dela, porque eu digo que na apuração de IRPJ e CSLL pela concessionária do serviço de transmissão de energia elétrica são aplicáveis de forma autônoma. E aqui que até Vossa Excelência não tem essa parte.\n\n[00:33:13] eh os coeficientes relativos à atividade de prestação de serviço de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão do serviço público. Então, eh, a nossa divergência é frontal na tese, Vossa Excelência entende que tudo está englobado e eu entendo que deva ser eh autonomito e, portanto, haveria uma tributação para um fato e a outra para o outro. Essa é a nossa divergência. É,\n\n**[00:33:46] Min. Paulo Sérgio Domingues:** bem, a divergência é é isso mesmo, a compreensão do que é o objeto do contrato, que também é\n\n**[00:33:51] Min. Maria Thereza de Assis Moura (Relatora):** diferente, né, 13? Aham.\n\n**[00:33:53] Min. Paulo Sérgio Domingues:** Para mim, o objeto do contrato é contrato de transmissão. O resto é realização de coisas que são condição para o exercício do contrato, né? E por isso que acho que não é viável a gente fazer essa segregação. Então, cada vez tiver que trocar um parafuso, instal uma antena, então tem saber se a construção, se a manutenção, qual que é alíquota, qual que não é.\n\n**[00:34:11] Min. Maria Thereza de Assis Moura (Relatora):** Mas enfim, acho que tá bem colocada já a divergência, né? É isso aí. Obrigado.\n\n**[00:34:15] Min. Gurgel de Faria (Presidente):** Como o próprio relator, perdoe o próprio Min. Paulo Sérgio Domingues e a relatora também já colocaram, a divergência está posta, né? Vi que alguns colegas lançaram seus votos vogais, mas eu vou pedir licença para acolher já na sequência os votos, porque, como eu disse, os fundamentos de ambos os colegas já estão colocados e a gente vai eh colhendo o voto de uma maneira mais rápida. Por óbvio, o colega vai poder fazer remissão ao seu voto vogal. Eh, Min. Herman Benjamin, na sequência,\n\n**[00:34:45] Min. Herman Benjamin:** presidente, para ganhar tempo, eu, além do voto vogal, eu fiz uma ementa curta. Eu vou ler a ementa. Com isso. Nós nós ganhamos nós ganhamos tempo. Eh, eu digo que a questão controvertida consiste em definir os coeficientes percentuais aplicáveis no regime de tributação pelo lucro presumido. as receitas denominadas receita anualmente permitida, RAP, percebidas a partir de 2020 por concessionária de serviço público de transmissão de energia elétrica para fins de apuração da base de cálculo eh dos dois eh tributos que nós estamos aqui analisando. O contrato de concessão de transmissão de energia elétrica, quando precedido da execução de obra pública, nos termos do artigo 2o, inciso 3, da Lei 8987, ostenta a natureza jurídica complexa e bifásica. Aqui exatamente a divergência entre a Min. Maria Thereza de Assis Moura e o Min. Paulo Sérgio Domingues. Não se trata de contrato de prestação de serviços puro, tampouco de relação meramente acessória entre a edificação e a transmissão, mas sim de atividades principais interconectadas por um fator temporal de antecedência, construção, e consequência operação, manutenção.\n\n[00:36:27] A fase de construção de linhas de transmissão e substações exige aportes financeiros vultosos e engenharia pesada. Aliás, na Corte Especial nós temos julgados julgado casos de mais de 1 bilhão de de reais, eh configurando obrigação de fazer fungível e autônoma. A RAP corresponde a esta etapa, embora paga de forma diferida após o início da operação. Possui a função específica de amortizar e quitar o ativo contratual, direito de crédito, constituído na fase de construção, não se confundindo como era a remuneração pelo serviço de transporte de carga ou transmissão.\n\n[00:37:15] O advento da Lei 12.973 de 2014 superou a neutralidade fiscal absoluta da contabilidade internacional IFRS, outrora vigente sobre o regime tributário de transição RTT, vinculando expressamente o ponto de partida do lucro à escrituração comercial. O artigo 36 da referida lei prevê expressamente a tributação autônoma da receita reconhecida pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura de concessões públicas. A previsão é expressa. Finalmente, já me me encaminhando pro final, em respeito aos princípios da verdade real, da capacidade contributiva e da isonomia, a receita decorrente da atividade de engenharia civil/construção da infraestrutura de transmissão deve ser tributada pelo coeficiente de 32% para o IRPJ. nos termos, cito aqui o dispositivo e para a CSLL também cito o dispositivo, tal qual ocorre com as demais empreiteiras e concessionárias de outros setores regulados, como o de rodovias.\n\n[00:38:42] Ah, a unificação artificial do fluxo de receitas da RAP com alíquota básica de 8% pro IRPJ e 12% para CSLL CSLL, sob a rubrica exclusiva de serviço de transmissão, geraria assimetria concorrencial injustificável no mercado de infraestrutura. incentivaria o artificialismo corporativo pela internalização de obras e provocaria, com todo respeito, grave erosão multibilionária nas bases de cálculo federais, violando as diretrizes de pragmatismo e análise de consequências previstas no artigo 20 da lei de introdução.\n\n[00:39:32] Coexistência legítima de dois regimes de apuração. Primeiro, incidência do percentual de 32% IRPJ e CSLL sobre a receita segregada e reconhecida de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura e dois incidência dos percentuais de 8% IRPJ e 12% CSLL, estritamente sobre as receitas decorrentes da efetiva operação e manutenção de serviços de transmissão de energia. Então, pedindo as mais respeitosas vênas ao meu querido, queridíssimo amigo e irmão, Min. Paulo Sérgio Domingues, eu acompanho a não menos querida relatora Min. Maria Thereza de Assis Moura para dar provimento ao recurso especial para julgar improcedente a pretensão autoral.\n\n[00:40:30] Tentei simplificar o máximo, presidente.\n\n**[00:40:32] Min. Gurgel de Faria (Presidente):** Pois não, Min. Herman Benjamin. Eu agradeço. Recolho voto agora do Min. Marco Aurélio Bellizze.\n\n**[00:40:36] Min. Marco Aurélio Bellizze:** Presidente, eminente colega, senhoras e senhores, presidente, matéria já tá discutida. Eu tô pedindo a ven da divergência, tô acompanhando o voto da eminente relatora com os acréscimos do Min. Herman Benjamin.\n\n**[00:40:48] Min. Gurgel de Faria (Presidente):** Min. Sérgio Kukina,\n\n**[00:40:49] Min. Sérgio Kukina:** vou fazer a declaração de voto da\n\n**[00:40:51] Min. Gurgel de Faria (Presidente):** presidente. Ah, pois não.\n\n**[00:40:53] Min. Sérgio Kukina:** Pois não, senhor presidente. Meus cumprimentos a todos os pares, né, Vossa Excelência. Eh, estou aqui pedindo vênia a eminente relatora e aos colegas que já a acompanharam para me filiar ao voto divergente do eminente Min. Paulo Sérgio Domingues.\n\n**[00:41:12] Min. Gurgel de Faria (Presidente):** Perfeito, Ministra.\n\n**[00:41:16] Min. Regina Helena Costa:** Senhor presidente, meus colegas, boa tarde a todas e todos que estão nesse plenário. Eh, senhor presidente, esse tema aportou na na Primeira Turma eh e foi bastante discutido. Eh, portanto, eu não vou me alongar, vou pedir licença à senhora senhora relatora e assim também a quem a acompanhou. Eh, não tenho dúvidas em acompanhar, portanto, a divergência inaugurada pelo Min. Paulo Sérgio Domingues. Obrigado.\n\n**[00:41:40] Min. Gurgel de Faria (Presidente):** Pois não, eu que agradeço, Min. Regina Helena Costa. Min. Teodoro Silva Santos.\n\n**[00:41:44] Min. Teodoro Silva Santos:** Eh, boa tarde, presidente de mais pares. Eu vou aqui fazer um resumo bem bem do meu voto. Eh, tive a oportunidade de analisar detidamente os dois laboriosos votos já apresentados que trouxeram substância fundament eh substanciosa fundamentação. De logo eu peço as mais respeitosas vênia, eminente Min. Maria Thereza de Assis Moura, para me acostar à divergência. Uma concessionária que constrói uma linha de transmissão para operar serviço não deve não deve tributar a receita dessa construção como se fosse empresa de construção civil, mas sim como receita de transmissão de energia elétrica, pois a construção é apenas meio para atividade fim. Na linha do voto dissidente, entendo que essas receitas são uma acessória atividade principal, ou seja, transmissão, e devem ser tributadas pelos percentuais menores, ou seja, 8 a 12%, pois não há não há prestação autônoma a serviço de construção civil. Assim, se uma concessionária de transmissão de energia elétrica recebe RAP pela prestação de serviço, toda a receita, inclusive aquela decorrente de obras necessárias a transmissão, deve ser tributada como receita de transmissão, 8% para o IRPJ e 12% para a CSLL e não como receita de construção civil, ou seja, 32%. Com efeito, o mencionado artigo 2º inciso III da Lei 8.987/95, dispõe de forma expressa que a concessão de serviço público precedida de execução de obra prática de obra pública a construção total ou parcial, conservação, reforma, ampliação ou melhoramento de quaisquer obra de interesse público delegados pelo poder concedente mediante licitação na modalidade concorrencial e e o diálogo competitivo, a pessoa jurídica ou consórcio de empresa que demonstre capacidade para sua realização por sua conta e risco, de forma que o investimento de concessionária seja remunerado e amortizado mediante a exploração do serviço e da obra no prazo determinado.\n\n[00:44:11] De maneira que de maneira que com essa essas breves considerações adiro ao voto dissidente, reiterando eh entendimento de que a RAP é a remuneração que as empresas transmissoras recebem pela prestação de serviço público de transmissão energia elétrica. E essa receita ou faturamento não advém de construção civil, pois como bem ressaltou o eminente Min. Paulo Sérgio Domingues, a construção realizada na concessão de serviço público precedida de execução de obra pública não é o serviço público licitado. A autora é uma empresa prestadora de serviços de transmissão de energia elétrica, sendo essa natureza jurídica de suas receitas.\n\n[00:44:58] Desta forma, também acompanhando a solução do caso concreto para conhecer em parte do recurso especial da Fazenda Nacional e nesta parte negar provimento. É como o voto, senhor presidente, de mais pares.\n\n**[00:45:11] Min. Gurgel de Faria (Presidente):** Pois não. Colho agora o voto do Min. Afrânio Vilela.\n\n**[00:45:14] Min. Afrânio Vilela:** Senhor presidente, eminentes pares, senhoras e senhores presentes, eh eu tenho para mim que o edital é a lei que vai reger toda a relação jurídica eh no pós, no futuro. E no caso, a concessão ANEEL número 41/2017 definiu como objeto aspas concessão do serviço público de transmissão e, evidentemente menciona a, se necessária, construção, operação e manutenção das instalações de transmissão, né? O fato é que eh o principal e o que foi licitado, ao meu sentir é a transmissão, até porque esse é eh é o objeto da licitação e foi para isso que o caderno da licitação especificou a todos aqueles que queriam participar.\n\n[00:46:06] Então, nesse caso, a transmissão de energia elétrica serve eh para cumprir o o a parte eh efetiva eh da do que foi concedido, né? E se houver necessidade, como sempre há de fazer alguma obra, eh essa teria que ser feito, como de fato se fez, pela eh pela empresa que obteve o ganho de causa, eh sem que isso, essa construção, que não é eh o ponto principal da atividade comercial da empresa, se transm, né, eh altere até mesmo a sua função contratual. E então, por isso eu renovo o pedido de vênas à eminente relatora e a todos os demais eminentes pares que seguiram, mas empresto eh adiro ao voto divergente do Min. Paulo Sérgio Domingues.\n\n**[00:47:10] Min. Gurgel de Faria (Presidente):** Pois não. E agora colho o voto do Min. Francisco Falcão.\n\n**[00:47:13] Min. Francisco Falcão:** Presidente, eu estou acompanhando a minente relatora devida vem a divergão.\n\n**[00:47:18] Min. Gurgel de Faria (Presidente):** Pronto. Então, nós temos aqui a maioria já formada em prol da tese eh proposta pelo Min. Paulo Sérgio Domingues, que diante da divergência, então, geralmente eu não leio as teses, mas diante da divergência eu vou fazer a leitura abreviada, que a sessão por maioria fixou a seguinte tese. Na apuração do IRPJ e da CSLL, pelas concessionárias do serviço de transmissão de energia elétrica, são aplicáveis os coeficientes relativos às atividades de transmissão de energia elétrica, inclusive para a prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público por serem acessórios à atividade de transmissão de energia elétrica. O Min. Paulo Sérgio Domingues também examinou a questão de modulação, dizendo que não estão presentes os requisitos. E no na análise do caso concreto, eh, ele então propôs conhecerem parte do recurso especial e nessa parte então negar provimento. Eh, como eu disse, foi por maioria. Vencidos eh os ministros Maria Teresa, relatora, Herman Benjamim, Marco Aurélio Bellizze e Francisco Falcão. O resultado do caso concreto vale para ambos os feitos que foram apregoados e lavrará o acordão o Min. Paulo Sérgio Domingues, a quem de imediato eu já concedo a palavra porque ele no caso vai presidir o tema seguinte que é o de número 1370.\n\n[00:48:50] Ministro Paulo Sérgio.\n\n### [00:48:52] Tema 1370 — REsp 2.225.369/RS, REsp 2.205.049/RS e REsp 2.178.138/SC (Voto-Vista)\n\n**[00:48:52] Min. Paulo Sérgio Domingues (Presidente em exercício):** Muito obrigado, Min. Gurgel de Faria. Eu chamo então aqui o feito, os feitos do Tema 1370, REsp 2225369 do Rio Grande do Sul, REsp 2 205049 Rio Grande do Sul e REsp 2178 138 de Santa Catarina. Eh, a discussão de relatoria da ministra eh do Min. Gurgel de Faria, a Min. Regina Helena Costa traz seus votos vistos. Não é isso, meninos? Ministra Regina Helena, com a palavra, então muito obrigado\n\n**[00:49:20] Min. Regina Helena Costa:** e boa tarde, ministro. Boa tarde, Min. Paulo Sérgio Domingues. Muito bem, senhor presidente. Eu eu vou então apresentar esse meu voto e que é um voto extenso. Eu vou vou procurar ler apenas algumas partes mais importantes. Tem ele tem 21 páginas, mas como já é sabido por todos que estão aqui, eu estou trazendo uma leitura diferente daquela que foi apresentada pelo Min. Gurgel de Faria. E penso, Min. Gurgel de Faria, que a nossa distensão diga respeito à extensão da declaração de inconstitucionalidade que foi proferida quando do julgamento eh do Tema 1370, não é? Enfim, então eu vou vou tentar colocar a questão eh mais objetivamente.\n\n[00:50:04] Eh, o que se discute aqui eh é o seguinte, no 1370, que é o que é o nosso lá lá na no repercussão geral, foi o tema 313. Essa que foi a interpretação que o Min. Gurgel de Faria faz sobre a extensão da inconstitucionalidade que foi declarada pelo Supremo Tribunal Federal no julgamento desse tema, não é a mesma que faço. Então o ponto de disensão é esse. O que se submete aqui é saber se no artigo 103 da Lei 8.213 de 1991 estabelece prazos decadenciais distintos e autônomos para revisão do ato de concessão de benefício previdenciário e para a impugnação do ato administrativo que defere ou indefere o pedido de revisão. Então, seriam eh um prazo só para as duas coisas, o ato o ato de revisão e o e a impugnação ou na verdade nós temos prazos decadenciais distintos. Esse é o ponto. Bom, o ministro Gel entende que esse dispositivo da lei 8.213 estabelece prazo do decadencial único de 10 anos para revisão do ato de concessão do benefício previdenciário contada no primeiro dia do mês seguinte ao do recebimento da primeira prestação insuscetível de suspensão, interrupção ou reinício em razão da apresentação de requerimento administrativo de revisão, ainda que formulado antes do esgotamento do prazo decenal.\n\n[00:51:20] Essa compreensão decorre da premissa de que a parte final do dispositivo também teria sido alcançada pela declaração de inconstitucionalidade proferida pelo Supremo. pontuo que a controvérsia, portanto, não diz com a possibilidade de afastar a decadência do direito de revisar benefícios previdenciários já concedidos, mas sim a controvérsia disso com os efeitos jurídicos do exercício tempestivo desse direito perante a administração e com a definição do prazo aplicável à impugnação da decisão administrativa que aprecie o requerimento revisional. Portanto, o que se está examinando no julgamento desses recursos é se o pedido de revisão apresentado dentro do decênio constitui exercício do direito potestativo do segurado e se a decisão administrativa que posteriormente o aprecia se submete ao prazo iniciado com a concessão originária ou a prazo próprio, contado da ciência da decisão definitiva. Cabe registrar ainda que a questão afetada não contempla expressamente a hipótese de ausência de decisão administrativa sobre o requerimento de revisão. Essa circunstância, contudo, está presente em dois dos três recursos que estão submetidos aqui a nossa ao nosso julgamento e também deverá ser examinada a fim de permitir a adequada solução dos casos concretos observados os limites objetivos da afetação. Então eu aqui no no item subsequente começo a falar de moldura normativa e houve uma sucessão de mudanças na legislação. Eu não vou ler, não vou ler. Eh, e apenas gostaria de destacar mais adiante nesse nesse item o seguinte, né? Com a edição da medida provisória número 138/2003 convertida na lei 10.839/2004, o prazo, esse prazo decadencial voltou a ser de 10 anos, permanecendo inalterada a estrutura normativa anteriormente estabelecida. Verifica-se, portanto, que, embora o legislador tenha modificado a duração do prazo decadencial, manteve desde 1997 a previsão de dois termos iniciais para sua contagem. O primeiro correspondente ao primeiro dia do mês seguinte ao recebimento da primeira prestação. E o segundo a data em que o segurado toma conhecimento da decisão indeferitória definitiva no âmbito administrativo. Tal distinção permaneceu inalterada ao longo das modificações legislativas e constitui o ponto central da controvérsia hora examinada. A disciplina administrativa, por sua vez, editada sobre a vigência dessa redação legal, também merece registro. Então eu primeiro lembro de uma instrução normativa do INSS, a 45/2010 que regulamentou a decadência previdenciária introduzida em 97, reproduziu no artigo 441 os dois marcos da outra vez dois prazos distintos, cada um para aqueles atos que eu mencionei.\n\n[00:54:06] Não vou ler. A mesma orientação foi mantida por instrução normativa superveniente, a número 77/2015. Tô transcrevendo aqui também. E para ressaltar o quê? que a própria administração previdenciária, ao regulamentar a redação legal vigente desde 2004, admitia a contagem do prazo decadencial a partir da ciência da decisão quem deferiu o pedido administrativo de revisão. Orientação anterior à alteração legislativa promovida em 2019. Não se desconhece que instruções normativas e portarias constituem atos infralegais, claro, não é? e como tais não podem instituir prazos decadenciais ou modificar aqueles estabelecidos em lei.\n\n[00:54:47] Nesse ponto, eu estou acompanhando, obviamente, o entendimento do Min. Gurgel de Faria. A relevância dessas disposições, contudo, não reside na criação de direito por ato administrativo, mas no fato de evidenciarem a interpretação que o próprio INSS conferiu durante período a parte final do artigo 103 da Lei 8.213/91, ao reconhecer a possibilidade de contagem do prazo decadencial a partir da ciência da decisão que apreciava o pedido revisional. Aí sobreveio a medida provisória 871/2019 convertida na Lei 13.846/2019, cujo artigo 24 conferiu nova redação ao artigo 103 que estamos examinando, ampliando expressamente as hipóteses submetidas à decadência e distinguindo, atenção, distinguindo os marcos temporais aplicáveis. Então esse dispositivo tá aqui, eu não vou ler, mas tem dois incisos, cada um tem um marco temporal distinto. A alteração legislativa passou a contemplar explicitamente entre os atos sujeitos à decadência, o indeferimento, o cancelamento e a cessação de benefícios previdenciários, além das decisões administrativas relacionadas aos pedidos de revisão, distinguindo de forma inequívoca o prazo aplicável à revisão do ato concessório daquele incidente sobre a decisão administrativa que aprecia o requerimento revisional, o que, em princípio, encerraria a controvérsia hora examinada. Contudo, a constitucionalidade dessa disciplina foi objeto de exame pelo Supremo no bojo da ação direta de inconstitucionalidade 6096 do Distrito Federal da relatoria do Min. Edson Fachin, como se verá adiante.\n\n[00:56:28] por sua vez, em âmbito administrativo, mesmo após as alterações promovidas pela Lei 13846 e o julgamento dessa ação direta de inconstitucionalidade, mesmo depois, anote-se, a portaria do INSS 1081/2022 incluiu um parágrafo primeiro em portaria anterior, mantendo expressamente a previsão de contagem do prazo decadencial a partir da ciência da decisão administrativa definitiva de indeferimento do pedido revisional. Tô transcrevendo o dispositivo aqui. Posteriormente, o dispositivo encomento foi expressamente revogado pela portaria 1286/2025, que indicou como fundamento da revogação a decisão vinculante proferida pelo Supremo na ADI mencionada. A sucessão desses atos normativos denota que mesmo após a declaração de inconstitucionalidade das alterações legislativas promovidas em 2019, a administração previdenciária manteve até maio de 2025 disposição regulamentar que vinculava o início da contagem do prazo decadencial à ciência da decisão definitiva de indeferimento do pedido administrativo de revisão.\n\n[00:57:35] Embora posteriormente revogada, essa previsão conserva relevância para a reconstrução histórica da interpretação administrativa, conferida a parte final do artigo 103 da lei 8.213. A evolução legislativa examinada evidencia que essa parte final, ao estabelecer como termo inicial do prazo decadencial, a ciência da decisão indeferitória definitiva no âmbito administrativo, comporta controvérsia quanto ao seu alcance normativo. Portanto, a questão consiste em definir se o dispositivo disciplina exclusivamente a decadência do direito à revisão do ato de concessão de benefício previdenciário, estabelecendo dois termos iniciais para um único prazo decadencial, ou se contempla disciplina própria para a impugnação da decisão administrativa que indefere pedido de revisão tempestivamente formulado pelo segurado. A distinção assume particular relevância diante da interpretação historicamente conferida ao dispositivo pela própria administração previdenciária, que ao regulamentar a matéria, expressamente vinculou o início da contagem do prazo decadencial à ciência da decisão definitiva de indeferimento do pedido administrativo de revisão. Pois bem, dito isso, então eu quero mostrar que a administração previdenciária sempre a toda maneira como pretendo concluir meu voto, né? né? Eu tô colocando isso porque acho importante dizer como é que a administração atuou até ao menos maio de 2025.\n\n[00:58:59] No item subsequente, eu falo do panorama no Supremo Tribunal Federal. Também não vou ler o item todo, mas eu quero dizer o seguinte. Quero dizer o seguinte, que do julgamento desse tema 1000, desse tema 313 de repercussão geral, não emerge declaração de inconstitucionalidade da parte final do artigo 103 da lei 8.213, nem definição de que a expressão, abro aspas, decisão indeferitória definitiva no âmbito administrativo, fecho aspas, deva ser compreendida exclusivamente como referência ao indeferimento da concessão inicial do benefício. O que efetivamente se decidiu, a meu ver, foi a constitucionalidade da instituição do prazo decadencial para a revisão de benefícios previdenciários já concedidos, inclusive daqueles anteriores à medida provisória número 15239 de 97, preservando-se o direito à concessão inicial da prestação previdenciária. permaneceu assim, fora da delimitação específica daquele julgamento, a questão relativa à possibilidade de, a parte do final do artigo 103, disciplinar o prazo para impugnação da decisão administrativa, que indefere pedido de revisão tempestivamente formulado pelo segurado, matéria que constitui precisamente o objeto da presente controvérsia repetitiva. Desse modo, a meu ver, diversamente do que o ministro relator propõe, Min. Gurgel de Faria, não se pode extrair desse Tema 313 de repercussão geral, a conclusão pela supressão de um termo inicial expressamente previsto pelo legislador, muito menos afastar sua aplicação às decisões administrativas revisionais com fundamento em declaração de inconstitucionalidade que não integrou aquele julgamento. Então, por isso que a nossa distensão diz com a interpretação do alcance do que foi declarado inconstitucional. Assinale-se que posteriormente, em 13 de outubro de 2020, no julgamento da ADI 6.096, examinou-se a ampliação das hipóteses de decadência promovida pelo artigo 24 da Lei 13846. A Corte declarou a inconstitucionalidade da alteração legislativa na parte em que submeteu à decadência a pretensão de impugnar atos de indeferimento, cancelamento ou cessação de benefícios previdenciários.\n\n[01:01:10] expressamente proclamou inconstitucionalidade do artigo 24 da Lei 13.846/2019 na parte em que conferiu nova redação ao artigo 103. Desse modo, eu estou acompanhando o senhor relator quanto a aplicação da redação do artigo 103 estabelecida pela Lei 10839 e restabelecida em decorrência do julgamento da DI mencionada. Não obstante, verifico, e esse também me parece um ponto importante, analisando aqui a jurisprudência do Supremo, em decisões posteriores, Supremo Tribunal Federal, por meio de pronunciamentos monocráticos, tem externado compreensão no sentido de que a declaração de inconstitucionalidade proferida naquela ação direta se restringiu à submissão ao prazo decadencial das pretensões relacionadas ao indeferimento, cancelamento ou cessação de benefícios previdenciários sem alcançar especificamente a disciplina da decadência incidente sobre as decisões administrativas proferidas em pedidos de revisão de benefícios já concedidos. Ou seja, o que é o que eu estou apontando aqui é que é o próprio Supremo interpretando a declaração de inconstitucionalidade que ele prolou.\n\n[01:02:18] Então ele interpretando por seus vários ministros em decisões monocráticas o julgamento daquele tema, está decidindo nesse sentido que eu acabei de suplinhar. Ou seja, na reclamação 64.675 do Min. Alexandre de Moraes consignou-se textualmente que a questão relativa à suspensão ou interrupção do prazo decadencial em decorrência do requerimento administrativo e visional não havia sido objeto de discussão da lei. Tá dito expressamente a decisão do ministro Alexandre. Depois, numa outra reclamação, a 75089, ministro André Mendonça afastou por ausência de aderência estrita a alegação de desrespeito à autoridade de julgamento da ADI. Falou que não estava no objeto da declaração de inconstitucionalidade e a outras, mas enfim, vou vou me limitar a essas. Então é o próprio Supremo interpretando a extensão do pronunciamento de inconstitucionalidade que efetuou aqui no Superior Tribunal de Justiça. Qual é o quadro?\n\n[01:03:12] A interpretação deste segundo prazo do artigo 103 já foi objeto de exame. Aqui o julgamento desses desse recurso desse regimental nos declaratórios no REsp 150 512 Paraná da relatoria do ministro Humberto Martins na Segunda Turma manteve o afastamento da decadência em hipótese na qual o segurado havia requerido revisão administrativa antes do decurso do prazo decenal sem que a autarquia tivesse apreciado o pedido. Tá aqui transcrito, não vou mencionar. Depois um outro julgado do Min. Og Fernandes, recurso especial 1647.146.\n\n[01:03:46] A mesma Segunda Turma manteve o afastamento da decadência em situação na qual o pedido administrativo de revisão fora formulado dentro do decênio legal, mas somente indeferido pelo INSS após o transcurso desse prazo. No mesmo sentido, há várias outras aqui que eu estou registrando no voto, não vou ler. Observa-se, portanto, que em ambos os julgados a Segunda Turma admitiu a aplicação da parte final do artigo 103 da Lei 8.213/1991 a requerimentos administrativos de revisão de benefícios realizados tempestivamente pelo segurado. No primeiro caso, considerou que o prazo decadencial não teve início diante da ausência da decisão administrativa sobre o pedido revisional. No segundo, reconheceu a incidência do termo inicial vinculado à ciência do indeferimento administrativo, embora essa decisão tenha sido proferida após o transcurso de 10 anos da concessão originária do benefício. Essa orientação revela compreensão distinta daquela sustentada pelo Min. Gurgel de Faria, para quem a expressão aspas decisão indeferitória definitiva no âmbito administrativo, fechou aspas, constante da da redação conferida pela lei 10839, não se refere ao indeferimento de pedido de revisão de benefício já concedido, mas sim ao indeferimento do pedido de concessão. Então, sua excelência tá entendendo que isso só se refere ao indeferimento do pedido de concessão, mas não ao pedido de revisão. Penso que diversamente, porque se fala decisão indefinitória definitiva, não se diz se é concessão ou revisão, né? Nos precedentes mencionados, distintamente a aplicação desse termo inicial esteve diretamente relacionado ao procedimento administrativo revisional e não emferimento do pedido de concessão.\n\n[01:05:20] Importa observar que ambos os julgamentos antecederam a Lei 13.846/2019, de modo que a interpretação então adotada pela Segunda Turma foi construída a partir da redação do artigo 103 que voltou a reger a matéria após a ADI 6096. Se nós formos num outro patamar jurisprudencial, aqui nós temos TNU e TRF-4 e e TRFs outros. A matéria foi pacificada no âmbito da turma nacional de uniformização dos Juizados Especiais Federais no julgamento do tema 256 em 2021, no qual se reconheceu a existência de dois prazos decadenciais para impugnação do ato original de concessão e do ato de indeferimento de revisão.\n\n[01:06:03] Nos termos que seguem uma longa ementa, peço licença para não ler. Na ocasião, a TNU estabeleceu que o prazo para impugnar o ato concessório tem início no primeiro dia do mês seguinte ao recebimento da primeira prestação, enquanto aquele relativo ao indeferimento definitivo da revisão administrativa se inicia com a ciência do beneficiário e aproveita exclusivamente as matérias suscitadas do requerimento revisional. No mesmo sentido, a Terceira Seção do TRF-4, no julgamento do IAC11, aqui apontado, firmou orientação no mesmo sentido, reconhecendo a existência de prazos decadenciais distintos e autônomos para revisão do ato concessório e para impugnação da decisão administrativa revisional. Transcrevo a ementa e não vou ler.\n\n[01:06:45] No julgamento do incidente, o TRF reconheceu que o 103 da 82013 estabelece dois prazos distintos vou e afastou ainda a compreensão de que o requerimento administrativo tempestivo produziria efeito suspensivo ou interruptivo sobre o prazo decadencial originário, por considerar que sua apresentação constitui o próprio exercício do direito de revisão do ato concessório. Bom, prossigo mais adiante. Eh, a mesma orientação tem sido acolhida no âmbito de outros tribunais regionais federais, reconhecendo que o requerimento administrativo de revisão apresentado dentro do prazo decenal produz efeitos sobre a decadência, de modo a preservar a possibilidade de impugnação judicial das matérias oportunamente submetidas ao INSS. Eh, e aqui eu vou tô transcrevendo, tô indicando, na verdade, essas esses julgados, não vou ler. Para dizer o que com relação a esse panorama jurisprudencial? revela esse panorama que a compreensão segundo a qual o exercício tempestivo do direito de revisão perante o INSS deve ser considerado para definição do prazo de impugnação judicial encontra antecedentes nesta corte e foi posteriormente acolhido em julgamentos qualificados da TNU do Tribunal Regional Federal da Quarta Região, sem que a matéria tenha recebido até o presente julgamento uma solução aqui uniformizada da Primeira Seção. É a partir dessas premissas que se deve examinar a natureza do prazo decadencial e seus efeitos jurídicos. Bom, aqui no item quatro, eu estou analisando exatamente esses pontos e digo o seguinte, o digo o seguinte, eu tô eh eu tô acompanhando o senhor relator quanto a impossibilidade de suspensão, interrupção do prazo decadencial, claro, pela apresentação de requerimento administrativo, mas não se pretende, portanto, reconhecer causa de suspensão ou interrupção não prevista em lei, nem nada disso. O que se busca definir é se o direito potestativo de revisão do ato concessório sujeito à decadência se considera exercido com apresentação tempestiva do requerimento administrativo ou se o exercício desse direito somente se completa com ação judicial. Aqui eu tô transcrevendo, não vou ler. Com a devida vênia, entendo que a premissa reconhecida pelo próprio relator, segundo a qual a apresentação do requerimento administrativo de visão constitui exercício pleno do direito potestativo perante a previdência social, conduz a conclusão diversa por ela adot por ele adotada, perdão.\n\n[01:09:08] Consistindo a decadência na ausência de exercício de um direito dentro do prazo estabelecido em lei, uma vez exercido tempestivamente o direito potestativo de revisão do ato concessório, não se pode considerar que esse mesmo direito tenha sido posteriormente extinto pelo prazo decadencial em razão do transcurso do prazo decorrido enquanto a administração examinava o requerimento. Esse é o ponto, né? Então eu vou repetir, isso me parece fulcral aqui para para decidir, para apreciar controvérsia. Se a se a decadência é o que é e todos nós sabemos o que é, não se pode considerar que o direito potestativo à previdência tenha sido posteriormente extinto pelo prazo decadencial, não é? Porque e se o direito foi exercido tempestivamente em razão do transcurso desse prazo, enquanto a administração examinava o requerimento. Não se trata de suspender ou interromper a contagem do prazo, mas de reconhecer que o ato sujeito ao prazo decadencial foi praticado antes do da extinção desse lapso temporal. Tal distinção entre o exercício tempestivo do direito e a suspensão ou interrupção do prazo decadencial encontra correspondência na própria jurisprudência aqui da Corte, como eu já disse, ao examinar o direito de administração previdenciária a rever seus atos, não é? E aqui eu tô lembrando de um julgamento da Primeira Turma da relatoria do Min. Gurgel de Faria, o agravo interno no AREsp 2.738.126 do Mato Grosso do Sul, eh na no qual a turma reconheceu a instauração tempestiva do procedimento de revisão pelo INSS.\n\n[01:10:37] dizendo que ele constitui exercício do direito de anular o ato concessório, sendo irrelevante para o reconhecimento da decadência o tempo decorrido entre a instauração do procedimento e a sua conclusão. Então aqui tá transcrita a ementa, não vou ler. É certo que o precedente examina o direito de autotutela administrativa previsto no artigo 103A da 8.213. Contudo, revela a compreensão acerca da própria natureza da decadência que deve ser considerada. Primeira turma reconheceu, portanto, que uma vez exercido tempestivamente o direito potestativo, a demora na conclusão do procedimento não acarreta a decadência. Esse entendimento decorre do próprio exercício do direito no prazo legal e não de suspensão ou interrupção de prazo. Para fundamentar essa orientação, o Min. Gurgel de Faria invocou o mandado de segurança 18.671, Distrito Federal, da relatoria do ministro saudoso, Min. Ari Pargendler, saudoso daqui da corte, né? Então, na qual a Primeira Seção examinou, à luz do do artigo 54 da Lei 9784, a decadência do direito da administração pública de anular ato de reconhecimento da condição de anistiado político. E assim vai, eu não vou eh me estender, mas enfim, tô usando esse esse argumento que o Min. Gurgel de Faria usou para reconhecer lá no outro caso. Bom, prossigo bem adiante. A solução, portanto, não pressupõe suspensão, interrupção ou renovação de prazo decadencial originário, decorre de simples reconhecimento que o direito de revisão do ato concessório foi tempestivamente exercido perante o INSS e de que a decisão administrativa que é preciso requerimento possui objeto e termo inicial próprios para fins de impugnação. Por tais razões concluo que a apresentação de requerimento administrativo de revisão dentro do prazo de 10 anos previsto no artigo 103 da 8.213 constitui exercício tempestivo do direito potestativo do segurado, afastando a decadência quanto as matérias nele suscitadas, ainda que a decisão administrativa seja proferida após o encerramento do decênio contado da concessão originária. Muito bem. à vista dessa fundamentação. Então eu vou pedir licença para propor as seguintes teses para o Tema 1370 para esse tema que estamos julgando.\n\n[01:12:48] Primeiro, o artigo 103 da lei 8.213 de 1991, na redação conferida pela lei 10839, estabelece prazos decadenciais distintos e autônomos de 10 anos para o exercício do direito de revisão do ato de concessão de benefício previdenciário e para a impugnação da decisão administrativa que aprecie requerimento revisional tempestivamente apresentado. Segunda tese, o prazo decadencial para o exercício do direito de revisão do ato concessório tem início no primeiro dia do mês seguinte ao do recebimento da primeira prestação, considerando-se tempestivamente exercido esse direito mediante a apresentação de requerimento administrativo de revisão dentro do decênio legal apresentado tempestivamente. Terceira tese, o requerimento administrativo de revisão, o prazo decadencial para a impugnação judicial da decisão que o indefere tem início na data em que o segurado toma conhecimento da decisão indeferitória definitiva, restringindo a discussão às matérias efetivamente submetidas à administração dentro do prazo originário. Assim, enquanto não houver decisão administrativa, não se inicia a contagem desse segundo prazo. Por fim, não há necessidade de modulação de efeitos no presente julgamento, uma vez que a orientação hora adotada não representa alteração da jurisprudência consolidada no âmbito desta Corte, na má definição de controvérsia interpretativa sobre a qual não havia entendimento uniformizado, inexistindo, portanto, superação de precedente apta a justificar a aplicação do artigo 927, parágrafo 3º do código. Bom, passo finalmente ao exame do caso concreto e pontuando, então, penso que o entendimento que eu estou aqui apresentando com a devida licença do Min. Gurgel de Faria, ele está harmonizado com o que o Supremo já disse, com a própria interpretação que o Supremo tá fazendo do julgamento da declaração de inconstitucionalidade no tema 313, por meio dos seus ministros em decisões monocráticas, com o próprio entendimento aqui já do do da Segunda Turma do STJ, de acordo com o entendimento da Turma Nacional de Uniformização, e de julgados também do TRF-4. Então, eu penso que eh esse entendimento, a orientação que eu tô abraçando aqui tá conforme a todos esses essas orientações também. No caso concreto, a parte autora pretende a revisão do benefício de aposentadoria por tempo de contribuição, mediante sua conversão em aposentadoria especial. O primeiro pagamento ocorreu em 22 de setembro de 2011, de modo que o prazo decadencial previsto no artigo 103 teve início em 1º de outubro do mes. Conforme registrado pela Cord de origem, o segurado apresentou o requerimento administrativo de revisão em 12 de dezembro de 2018 com fundamento no reconhecimento da especialidade dos períodos de atividade objeto da presente ação, inexistindo notícia de resposta da autarquia até o ajuizamento da demanda que se deu em 18 de agosto de 2022.\n\n[01:15:31] Verifica-se, portanto, que o direito potestativo de revisão foi exercido perante a administração antes do encerramento do prazo decadencial originário. A circunstância de ação judicial ter sido proposta após o o transcurso do decênio contado do primeiro dia do mês seguinte ao recebendo da pena prestação não conduz à decadência das matérias oportunamente submetidas ao INSS, porquanto o direito de revisão já havia sido tempestivamente exercido. Isso é muito importante. Demais, ausente decisão administrativa sobre o requerimento revisional, não se iniciou a contagem do prazo próprio para sua impugnação judicial. Não se trata de suspensão, interrupção ou renovação do prazo decadencial originário, mas do reconhecimento dos efeitos jurídicos do exercício tempestivo do direito de revisão e da ausência do marco inicial do segundo prazo. O acórdão recorrido consignou ainda que o requerimento administrativo contemplava o reconhecimento da especialidade do labor nos períodos objeto da demanda, observando assim a necessária correspondência entre as matérias oportunamente suscitadas na esfera administrativa e aquelas submetidas à apreciação judicial. Dessa forma, o acórdão recorrido, ao afastar a decadência relativamente às matérias objeto do requerimento administrativo tempestivo ainda não apreciado pelo INSS, encontra-se em consonância com orientação hora proposta. Então, meus colegas, diante de todo o exposto, eu peço vên ao Min. Gurgel de Faria, uma vez mais para dele divergir e negar provimento ao recurso especial interposto pelo INSS. É o voto. Senhor presidente,\n\n**[01:17:09] Min. Paulo Sérgio Domingues (Presidente em exercício):** cumprimento a Min. Regina Helena Costa pelo voto. Eu verifico que há uma ratificação de voto aqui pelo Min. Gurgel de Faria. Então a quem eu concedo a palavra.\n\n**[01:17:16] Min. Gurgel de Faria (Relator):** Obrigado, presidente. Só fazer o registro que igualmente como a Min. Maria Thereza de Assis Moura no feito anterior mencionou que não havia feito a leitura do voto, eu também na sentada anterior eu não havia feito. Então agora o voto é um voto longo, de 20 laudas, mas agora na ratificação voto bem mais curto, são cinco laudas. E ainda assim eu não vou ler, presidente, na íntegra, vou pular que vai dar então talvez aí umas três laudas, mas enfim. Eu destaco que a eminente Min. Regina Helena Costa apresenta importante voto vista, o qual examinei com atenção e, embora reconheça a solidez dos fundamentos, não encontrei neles razão para mudar minha conclusão.\n\n[01:17:55] Inicialmente, noto que os votos concordam em pontos importantes. A redação aplicável do artigo 103 é o da lei número 10839/2004. restabelecida após a ADI 6096. O pedido administrativo de revisão não suspende nem interrompe a decadência por força do artigo 207 do Código Civil. Instruções normativas e portarias não criam nem modificam prazo decadencial. Então são pontos concordantes, Min. Regina Helena Costa, que eu achei interessante aqui eh registrar. A divergência está no alcance da parte final do artigo 103, que conta o prazo, abro aspas, do dia em que tomar conhecimento da decisão indeferitória definitiva no âmbito administrativo. Fecho aspas. Para mim, o texto da lei se refere à decisão que nega o próprio benefício. Para a ministra, alcança também a decisão que indefere o pedido administrativo de revisão de benefícios já concedido. No voto vista, a conclusão é de que a decisão sobre o pedido administrativo de revisão abre novo prazo de 10 anos, contado da ciência e limitado à matérias levadas ao INSS. Sua Excelência invoca a prática do INSS, que por anos contou o prazo da ciência do indeferimento do pedido administrativo de revisão e julgados da Segunda Turma no mesmo sentido. Destaca ainda a compreensão do TRF-4 de que essa leitura já era possível no texto de 2004 e de que a Lei 13.846/2019 apenas a tornou mais evidente. Esse é talvez o ponto de divergência mais relevante da controvérsia e é sobre ele que concentra a resposta. Ao contrário da posição divergente, entendo com todas as vênas que a Lei número 13.846/2019 não se limitou a tornar mais evidente uma regra antiga. No lugar disso, criou efetivamente uma regra nova.\n\n[01:19:49] A redação 2004 tratava da revisão do ato de concessão e na parte final, por meio da expressão quando for o caso, da decisão indeferitória definitiva no âmbito administrativo. Ou seja, não havia referência ao pedido administrativo de revisão, nem a decisão que o aprecia. Foi o texto de 2019 que passou a enumerar atos diferentes, a concessão, o indeferimento, o cancelamento e a cessação do benefício, além do ato de deferimento, indeferimento ou não concessão de revisão de benefício, isto é, a decisão sobre pedido administrativo de revisão.\n\n[01:20:25] Acrescentou também um marco sem correspondente no texto anterior, a data em que a prestação deveria ter sido paga com valor revisto. O texto de 2004 não menciona cancelamento, nem cessação do benefício, nem a decisão que defere o pedido administrativo de revisão. A inclusão do inciso 2 no artigo 103 pela Lei 2019 reforça essa ideia. Para alcançar a decisão sobre o pedido administrativo de revisão, o legislador precisou distingui-la expressamente da decisão que nega o próprio benefício.\n\n[01:20:55] Por isso, contou o prazo da ciência da decisão de indeferimento, cancelamento ou cessação do seu pedido de benefício ou da decisão de deferimento ou indeferimento de revisão de benefício. A lei de 2019, portanto, não esclareceu um dispositivo existente. O texto 2004, a meu ver, tratava apenas do ato que concede ou indefere o próprio benefício. O de 2019 passou a incluir também a decisão que defere ou indefere o pedido administrativo de revisão. Ampliou assim o campo da decadência e lhe deu nova estrutura e a previsão relativa ao pedido administrativo de revisão nasceu dentro dessa ampliação. Acontece que o Supremo declarou inconstitucional essa nova redação na ADI 6.096.\n\n[01:21:40] nos embargos, declaração, rejeitou o pedido de interpretação conforme por entender que a norma não admitia leitura compatível com a Constituição. A previsão relativa à decisão sobre o pedido administrativo de revisão caiu, assim como o restante do texto. A prática administrativa invocada pela divergência não muda essa conclusão. Os atos os atos normativos mostram como o INSS aplicava o dispositivo, mas a interpretação de quem aplica a lei não define seu conteúdo. A própria autarquia, aliás, revogou em maio de 2025, isso a Min. Regina Helena Costa também destacou no seu voto, a última norma interna nesse sentido, invocando a ADI 6.096.\n\n[01:22:20] Mantenho por isso, a leitura do meu voto de que a redação 2004, que repete a de 1997, previa duas hipóteses sujeitas ao mesmo prazo de 10 anos. Se o benefício fosse concedido, o segurado podia buscar a revisão do ato de concessão e o prazo contava do primeiro dia do mês seguinte ao recebimento da primeira prestação. Se o benefício fosse negado, não havia prestação a servir de referência e o prazo contava da ciência da decisão indeferitória do próprio benefício. Essa decisão sem definitiva.\n\n[01:22:52] Mantenham ainda o entendimento de que essa segunda hipótese tornou-se inaplicável a partir do momento em que, no tema 313, o Supremo afirmou que não há prazo decadencial para a concessão inicial do benefício e na ADI 6.096 afastou a decadência sobre o indeferimento por negado o benefício, o próprio direito à prestação fica comprometido. Ainda que nenhuma das duas decisões tenha declarado inconstitucional o trecho final da redação 2004, ambas em conjunto impedem que o termo o tempo, perdoe-me, suprima o próprio direito ao benefício. Assim, penso que resta uma única leitura compatível com a Constituição. O prazo é único, alcança a revisão do ato de concessão e conta da concessão. O trecho final não se converte em prazo para impugnar a decisão sobre pedido administrativo de revisão. hipótese que o texto de 2004 não menciona e que só a lei de 2019 criou. Lei esta que relembro a ADI, no caso, esses dispositivos foram declarados inconstitucionais.\n\n[01:23:56] Entender o contrário seria aplicar ao texto antigo a regra nova. Os julgados da Segunda Turma citados pela divergência foram proferidos antes da Lei 13.846/2019 da ADI 6.096 e de seus embargos. Tenho que aqueles acordos não puderam examinar o dispositivo depois que a lei 2019 tratou da decisão sobre o pedido administrativo de revisão como hipótese própria e depois que o Supremo afastou expressamente a decadência sobre o indeferimento do benefício. As decisões monocráticas nas reclamações 64675 e 75089, ambas do Rio Grande do Sul, como reconhece o voto vista, não representam pronunciamento definitivo do Supremo sobre o tema. Cabe a esta sessão resolvê-lo agora. O agravo interno no AREsp 2.738.126 de minha relatoria também não se aplica.\n\n[01:24:48] Ali se discutiu o direito do INSS de anular os próprios atos, isto é, autotutela administrativa. A lei regula essa essa hipótese de forma expressa no artigo 103-A, parágrafo 2º, da Lei 8.213 de 1991. Considerando o exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato, o MS 18671, também citado, examinou a decadência à luz do artigo 54 da Lei 9784, cujo parágrafo 2º contém regra igual. Além disso, a autotutela se esgota na própria instância administrativa. A administração instaura o procedimento, decide e executa a decisão sem depender de ninguém. O pedido administrativo de revisão funciona de outro modo. Se o INSS o nega, o direito continua insatisfeito e só se realiza por ação judicial. Foi nesse sentido que meu voto afirmou que o pedido administrativo consiste no exercício pleno do direito perante a previdência, mas não exaure o prazo decadencial, nem inaugura novo prazo de decadência. O exercício é pleno na via administrativa, mas não esgota o direito sujeito ao prazo que a lei estende a todo e qualquer direito ou ação. O ponto que mais me preocupa na tese divergente, contudo, é o tempo. A decadência existe para dar estabilidade aos atos de concessão. O Supremo validou o prazo de 10 anos no tema 313, justamente com base na segurança jurídica, no interesse em evitar a a eternização dos litígios e no equilíbrio financeiro e atuarial do sistema. A tese do voto vista na prática dobra esse prazo e em certos casos o elimina.\n\n[01:26:30] Imagine-se um benefício cujo prazo decadencial começa em primeiro de janeiro determinado ano. O segurado pode apresentar o pedido administrativo de revisão no último mês do decênio. Se o INSS decidir esse pedido em definitivo um ano depois, a ação poderá ser proposta nos 10 anos seguintes. Já vai aí 21 anos. Já vai para 21 anos. proposta no último dia, ela levará ao judiciário um ato de concessão praticado renova há mais de 20 anos e o processo judicial ainda estará no começo. Nem esse limite é seguro. A tese proposta estabelece que enquanto não houver decisão administrativa definitiva, não se inicia a contagem desse segundo prazo. Pedidos administrativos sem resposta ou pendentes de recurso administrativo manteriam o ato de concessão aberto sem prazo final. O problema vai além da contagem de anos. A revisão do ato de concessão costuma depender de fatos antigos, como vínculos de trabalho, condições especiais de atividade, cuja prova se torna mais difícil a cada ano. O sistema previdenciário, por sua vez, passaria a conviver com passivos que nunca se estabilizariam. Compreendo, por fim, a preocupação da ministra com a demora do INSS e com o risco de estimular a judicialização antes do fim do procedimento administrativo. O segurado, porém, não fica desprotegido. Se o INSS não responde, a inércia caracteriza resistência à pretensão e faz surgir o interesse de agir sem que o segurado precise esperar indefinidamente.\n\n[01:27:56] reconhece que a tese do prazo único pode, em alguma medida desestimular o pedido administrativo de revisão feito no fim do prazo, mas considero que esse custo é pequeno diante da alternativa. De um lado, alguns segurados podem ir ao judiciário sem esperar a resposta do INSS. De outro, atos de concessão podem ficar abertos à revisão por mais de 20 anos. A segurança jurídica, que a própria razão de ser do prazo decadencial exige aceitar o primeiro risco para evitar no caso segundo. Ante o exposto, renovando o pedido de ven à Min. Regina Helena Costa, eu ratifico o meu voto, senhor presidente. É essa minha posição.\n\n**[01:28:34] Min. Paulo Sérgio Domingues (Presidente em exercício):** Muito obrigado, Min. Gurgel de Faria. Eu então vou colher os votos. Primeiro lugar colho o voto do Min. Teodoro Silva Santos. Obrigado, senhor\n\n**[01:28:43] Min. Teodoro Silva Santos:** presidente. E ouvi os debates aqui, inclusive são os debates tá da Balha. Considero em grau de um grau qualificado e aqui onde predomina a dialeticidade eh que é norteada pelo colegiado. De sorte que o que se observa eh os dois votos aplicam o artigo 103 da lei 8.213 de 91 na redação de 2004 estabelecida após o julgamento da ADI 6.096 do Distrito Federal. Também concordam que o requerimento administrativo não suspende nem interrompe a decadência. A divergência está no significado da expressão legal, decisão indeferitória, indeferitória definitiva. Para o eminente Min. Gurgel de Faria, a expressão se refere a indeferimento da concessão inicial do benefício, hipótese em que o Supremo Tribunal Federal afastou a decadência quando o benefício já foi concedido.\n\n[01:29:47] A lei submete o direito de revisão e a ação judicial ao mesmo decênio. A força dessa leitura está emix em fixar uma data objetiva para restabilizar restabilização do ato concessório. Sua consequência é que o prazo judicial pode terminar enquanto o INSS ainda examina um pedido de apresentado em tempo. Para a eminente Min. Regina Helena Costa, a expressão também alcança o indeferimento da revisão de um benefício já concedido. Seu argumento central é que a decadência pressupõe falta de exercício do direito. Se o assegurado indicou dentro de 10 anos exatamente o que pretendia rever, a demora posterior é da administração. A limitação das matérias já apresentadas preserva a estabilidade do restante da concessão.\n\n[01:30:40] Essa leitura encontra apoio no tema 256 do TNU e do IAC 11 do Tribunal Regional Federal da Quarta Região. Segundo o voto vista, a omissão do INS do INSS estava presente em dois dos três recursos do representativo. A a evidência a evidência que eu eh peço venha para fazer resumidamente para entrar nessa, né, a evidência. Peço vên a à eminente Min. Regina Helena Costa para acompanhar o Min. Gurgel de Faria e assim o faço em autêntica coerência com precedente da Segunda Turma no agravo de instrumento no agravo interno no REsp 2.129959 Rio Grande do Sul da minha relatoria, o qual operou-se a unanimidade.\n\n[01:31:35] Foi feito, entendo que o artigo 103 da lei 8.213 de 1991 estabelece prazo único de 10 anos para revisão do ato de concessão do benefício. Esse prazo começa a correr do primeiro dia dos meses seguintes ao do recebimento da primeira prestação. A meu ver, mesmo quando o segurado pede a revisão ao INSS dentro desses 10 anos, o prazo continua a correr. A decisão administrativa sobre esse pedido tampouco abre novo prazo de 10 anos para discutir o ato de concessão. com essas breves considerações e mais uma vez pedindo, venha a eminente ministra ministra a ministra Helena. Eh, eh, acompanho o relator na tese proposta e no caso concreto dou provimento ao recurso especial de NSS. É como voto, senhor presidente de mais pares.\n\n**[01:32:38] Min. Paulo Sérgio Domingues (Presidente em exercício):** Obrigado, Min. Teodoro Silva Santos. Como vota o Min. Afrânio Vilela? Senhor\n\n**[01:32:42] Min. Afrânio Vilela:** presidente, eh, eminentes pares, eh, Dr. Brasiliano, nosso subprocurador geral da República, que não cumprimentei no início. Eu tive aqui uma que me debruçar sobre essa temática, mas como o eminente Min. Teodoro Silva Santos mencionou, nós já tivemos oportunidade de avaliar a situação idêntica na Segunda Turma e naquele caso o meu posicionamento foi no sentido do posicionamento do eminente relator. Então, por essa razão, por coerência, vou manter o meu posicionamento. não sem antes reconhecer esse trabalho Hercúlio que muito contribui paraa filtragem do direito a ser aplicado, feito pela Min. Regina Helena Costa, o que não poderia ser pensado de outra forma, dada a qualidade de sua excelência e a sua cultura, mas como já tem o posicionamento a com devida vene aos que entendem o contrário e a eminente eh eminente Min. Regina Helena Costa, estou acompanhando o relator.\n\n**[01:33:53] Min. Paulo Sérgio Domingues (Presidente em exercício):** Min. Afrânio Vilela acompanha o inente relator. Como vota ao ministro Francisco\n\n**[01:33:57] Min. Francisco Falcão:** Falcão? Presidente, eu estou acompanhando o ininente relator com a dividida vem da divergência.\n\n**[01:34:02] Min. Paulo Sérgio Domingues (Presidente em exercício):** Acompanhando o relator. Relator. Pois não. Como vota a Min. Maria Thereza de Assis Moura\n\n**[01:34:08] Min. Maria Thereza de Assis Moura:** também, senhor eh presidente. Eh, eu vou pedir v a Min. Regina Helena Costa. Vou acompanhar o relator. Pois\n\n**[01:34:16] Min. Paulo Sérgio Domingues (Presidente em exercício):** não. O Min. Herman Benjamin não assistiu à sustentação oral. se declara habilitado a votar, Min. Herman Benjamin.\n\n**[01:34:21] Min. Herman Benjamin:** Sim, eu me declaro habilitado.\n\n**[01:34:22] Min. Paulo Sérgio Domingues (Presidente em exercício):** Como voto vossa excelência?\n\n**[01:34:23] Min. Herman Benjamin:** Eh, a matéria é estritamente eh de técnica jurídica e, portanto, eh eu me declaro eh habilitado. São dois votos densos e que trazem uma questão que na aparência parece simples, mas na verdade não é. Eu não vou repisar os argumentos nem do voto do relator, nem do voto da eminente Min. Regina Helena Costa, que diverge. Apenas eh realçar um um ponto. Eh, um dos pressupostos do entendimento da Min. Regina Helena Costa é que eh talvez isso não seja dito expressamente no no voto de Sua Excelência. é que neste microssistema eh que nós estamos temos diante de eh de nós, a reclamação ou o pedido extrajudicial eh eh obstaria a decadência. Vej que eu não estou usando a expressão, nem suspende, nem nem eh nem interrompe. E daí a dualidade de eh de marcos temporais, tanto de termo como também eh de eh de prazo.\n\n[01:35:47] Apenas para lembrar que no direito brasileiro, quando sequer o legislador quer deixar claro que uma reclamação ou um pedido obsta decadência, o diz expressamente. Isso está lá, por exemplo, no artigo 26, parágrafo 2º inciso 1, do Código de Defesa do Consumidor, que foi proposta minha e fiquei pensando como que nós iríamos dizer, porque havia aquela eh teoria dominante de que prescrição, decadência não era nem interrompida, nem nem suspendida. Eh, eh, e portanto eu não queria utilizar na na proposta que fiz nenhuma dessas duas expressões. E aí fui no Aurélio, tava lá obstar, então entrou no C de Defesa do Consumidor, Obsta. E mas mesmo assim os puristas ainda criticaram esse esse dispositivo.\n\n[01:36:45] Este é um caso expresso, mas no sistema que previdenciário que nós temos diante de nós, não há até onde eu eh eu encontrei dispositivo expresso a esse respeito. Então vou pedir vênas a eminente Min. Regina Helena Costa, de novo elogiando o estudo aprofundado, não é? O bom da nossa Primeira Seção. Eu nunca participei da segunda e da terceira, mas na nossa nós discutimos em profundidade os temas eh que chegam aqui no guarda-chuva do ou abaixo do guarda-chuva do direito público. Então acompanho o eminente relator.\n\n**[01:37:33] Min. Paulo Sérgio Domingues (Presidente em exercício):** Pois não, Min. Herman Benjamin. O Min. Marco Aurélio Bellizze também não assistiu a sustentação oral. Habilita-se, Min. Marco Aurélio Bellizze.\n\n**[01:37:38] Min. Marco Aurélio Bellizze:** Presidente, matéria técnica também tô tô habilitada. Eu vou pedir a compreensão do eminente relator. Vou acompanhar a Min. Regina Helena Costa.\n\n**[01:37:46] Min. Paulo Sérgio Domingues (Presidente em exercício):** Pois não, Min. Marco Aurélio Bellizze acompanha divergência. Como vota o Min. Sérgio Kukina?\n\n**[01:37:50] Min. Sérgio Kukina:** Pois não, senhor presidente. Aqui acompanhei, não é, os argumentos tanto do eminente relator como da ministra vistora, Min. Regina Helena Costa, densos como sempre, mas no cotejo que fiz, examinei, vou pedir licença à divergência aberta pela Min. Regina Helena Costa para acompanhar o relator.\n\n**[01:38:11] Min. Paulo Sérgio Domingues (Presidente em exercício):** Issoquina, então acompanha o relator. Então, vou proclamar o resultado. Prosseguindo o julgamento, a Primeira Seção vencida à senhora Min. Regina Helena Costa Elena Costa deu provimento aos recursos especiais no termos do voto do senhor ministro relator foram aprovadas por maioria as seguintes teses jurídicas no tema repetitivo 1370 um. A redação vigente do artigo 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004 que discipline exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário. Dois, o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único de 10 anos, contado do dia primeiro do mês seguinte ao do recebimento da primeira prestação e não se suspende, não se interrompe, nem se renova pela formulação de pedido de revisão na via administrativa.\n\n[01:39:01] Vencidos os ministros eh Regina Helena Costa, é verdade. Marco Aurélio Bellizze e o Min. Teodoro Silva Santos.\n\n**[01:39:08] Min. Teodoro Silva Santos:** Verdade.\n\n**[01:39:09] Min. Paulo Sérgio Domingues (Presidente em exercício):** Não, só os dois. Só os dois. Só só Min. Regina Helena Costa e Min. Marco Aurélio Bellizze. E o Min. Teodoro Silva Santos me acompanhou. Desculpa, Min. Teodoro Silva Santos, anotei errado aqui. OK. Então eu devolvo agora a presidência\n\n**[01:39:18] Min. Gurgel de Faria (Presidente):** ao Min. Gurgel de Faria. Obrigado, Min. Paulo Sérgio Domingues. E agora eu chamo a\n\n### [01:39:23] Tema 1275 — EREsp 1.793.915/RJ, EREsp 1.997.816/RJ, REsp 2.170.082/SP, REsp 2.170.092/SP e REsp 2.034.824/RJ (Voto-Vista)\n\n**[01:39:23] Min. Gurgel de Faria (Presidente):** julgamento o Tema 1275, relatoria do Min. Marco Aurélio Bellizze. São embargos em recurso especial 1.793.915, 1.997.816, ambos do Rio de Janeiro. E agora recursos especiais 2.170.082 de São Paulo, 2.170.092 de São Paulo e 2.034.824 do Rio de Janeiro. Após o voto do relator, pediu vista o Min. Paulo Sérgio Domingues, a quem eu concedo a palavra.\n\n**[01:40:00] Min. Paulo Sérgio Domingues:** É um caso aqui também bastante interessante, né? E eu, em primeiro lugar, vou ler de forma bem resumida, que o voto também há bastante longo. Eh, em primeiro lugar, eu trago algumas considerações a respeito da dimensão do tema que inicialmente havia sido afetado para tratar eh do polo eh ativo e depois agora foi estendido pelo polo passivo das ações das entidades terceiras do sistema S. Mas nisso o ministro eminente relator diz que isso faz parte do tema, deixou claro, sem dar spoiler do voto ratificação, não é isso, Min. Marco Aurélio Bellizze. Então, creio que isso não é uma questão que mereça a maior extensão, né?\n\n[01:40:36] Eh, com relação então ao tema em si, eh, a respeito da contribuição geral social geral ao sistema S, eh, eu já deixo claro para delimitar a questão aqui que quanto à contribuição geral destinada às entidades do sistema S, eu acompanho o eminente relator. Eu apresento aqui uma divergência em parte, portanto, em relação à questão da contribuição adicional que é devida ao SENAI, né? Eh, sei que isso foi tratado aqui por esta sessão no eh EREsp eh 1.571.933, né? Eh, mas eh isso foi tratado no âmbito da questão da contribuição geral e e com a devida venda e eu estudando aqui o caso, eu tive a compreensão de que nós não nos debruçamos suficientemente em relação ao regime normativo próprio de arrecadação direta da eh eh da contribuição adicional ao SENAI, que é aquela de 20% que pagam somente as empresas com mais de 500 empregados. Aí, então eu t aqui uma proposta de que eh a gente reveja essa questão do que diz respeito apenas exclusivamente essa contribuição adicional, tá? e entendendo ao final que ela ainda poderia ser arrecadada pelo SENAI, porque há eh suporte normativo legislativo para isso. Faço um histórico todo da contribuição adicional que foi criada em 1942 pelo decreto lei 4048.\n\n[01:42:13] Eh, depois eh, estabelecida a alíquota de no decreto maior majorada no decreto lei 6246 de 44, que também determinou aqui que o SENAI aplicasse o produto dessa regatação em benefício dos próprios estabelecimentos contribuintes por meio de bolsas de estudo e laboratórios. também 62, o decreto que aprovou o regimento do serviço do SENAI previu esta arrecadação direta, né? E eh houve também a possibilidade de de no artigo 50 deste decreto, lei a possibilidade de recolhimento direto pelas empresas aos cofres do SENAI.\n\n[01:42:53] também 1967, um decreto 646 trouxe que o que o adicional de 20% seria pago diretamente ao SENAI por essas empresas. Embora esse decreto de 67 ou 646 tenha sido revogado pelo decreto sem número de 91, como bem abordado pelo ministro relator no seu voto, o regime da contribuição adicional, ele não se exauria naquele decreto. Os elementos essenciais dessa contribuição adicional, a hipótese de incidência, o universo de contribuintes, destinação vinculada do seu produto, estavam presentes nos três decretos-leis anteriores, nenhum deles revogado.\n\n[01:43:28] Então, eu entendo aqui que houve sim uma absorção do sistema tributário desde aquela época, em que pese até essa revogação do decreto lei 67, mantendo os decretos anteriores pelo nosso sistema tributário. O requerimento da contribuição SENAI continuou desde então e até agora. Com o advento da lei da Super-Receita, nós tivemos na sessão a a a compreensão aqui na sessão de que teria havido então a o término da autorização legislativa para a eh arrecadação pelo SENAI dessa contribuição. E aqui eu queria chamar a atenção dos colegas é que o artigo 48 da Lei da Super Receita, ele trazia uma exceção a essa regra que talvez não tenha sido por nós suficientemente abordada. O artigo 48 dizia expressamente que fica mantida, enquanto não modificados pela Secretaria da Receita Federal, a vigência dos convênios celebrados e dos atos normativos e administrativos editados pela Secretaria da Receita Previdenciária, Ministério da Previdência, Ministério da Fazenda e Secretaria da Receita Federal.\n\n[01:44:38] Vale dizer, os atos normativos que disciplinavam a arrecadação direta do adicionar e do SENAI enquadravam-se expressamente nessa categoria. Aqui a matéria era regida pela instrução normativa da da Secretaria da Receita previdenciária que preservava a forma de recolhimento direto até então praticada. Quer dizer, eu não estou fundamentando meu voto nos decretos de lei revogados. Eu fundamento essa compreensão no fato de que o artigo 48 da Lei da Super Receita, ele expressamente mantém a vigência dos convênios e a forma de arrecadação diferente da arrecadação direta pela receita naquilo em que havia supedâneo até então e algo que vinha desde 1940, dos anos 40, naturalmente tinha essa forma de recolhimento preservada. Eu transcrevo ainda aqui a instrução normativa das receitas, essas daqui que dizem que a arrecadação é feita diretamente pelo SENAI. Então, é verdade que as contribuições passaram a ser recolhidas diretamente à Receita Federal com a lei da Super-Receita, a falta de convênio ou previsão legal expressa aqui, desculpe, com a devida vena, então, ao posicionamento do voto eh do eminente relator, eu entendo que aqui nós temos uma expressa expresso convênio, temos uma expressa previsão legal para que essa arrecadação viesse a ser feita. Até quando? Tá aqui no artigo 48 da lei, tá expresso até que venha uma nova regulamentação da Receita Federal.\n\n[01:46:01] Essa questão do artigo 48, ela não foi um argumento inédito aqui na sessão de fato. Ela foi trazida ao exame aqui no julgamento do EREsp 1.571.933 por ocasião de um voto vogal vencido do Min. Mauro Campbell Marques. E eh essa concepção desenvolvida por ele que eu estou trazendo aqui de novo ao debate acrescido das considerações que proponho aqui. Eu não desconheço que o entendimento que prevaleceu naqueles embargos de divergência foi outro, nem propõe sua revisão da contribuição geral. O que sucede é que a própria sessão, quando esta própria sessão quando afetou a matéria, esta matéria ao ritos repetitivos, reconheceu que naquela oportunidade, aspas não foram enfrentados de modo exauriente todos os argumentos relevantes para o desl controvérsia.\n\n[01:46:45] E este aqui é o momento de nós fazermos isso, já que é aqui que estamos fixando a tese, né? De lá para cá, após a lei da Super-Receita, no âmbito administrativo, não houve modificação nenhuma da sistemática de arrecadação da contribuição adicional. Em 2009, a instrução normativa da Recit Federal, com em 2010, com uma nova redação, houve a expressa ressalva da competência para o recolhimento direto à entidade ou ao fundo, tá? Eu transcrevo aqui essa instrução normativa. Parece venha para não ler. Em 2022, portanto, bem recentemente, essa mesma estrutura foi mantida na instrução normativa 2110, hoje ainda em vigor, porque o artigo 81 atribuía arrecadação à Receita Federal das Contribuições com ressalva no parágrafo 5into do adicional da entidade terceira, havendo me convênio entre entidade e etc., né? eu e a empresa contribuinte, eu estou aqui transcrevendo também essa possibilidade de recurimento direto em havendo previsão legal. E repito, a previsão legal estava no artigo 48, que era uma norma transitória vigente até que a receita modificasse o seu entendimento.\n\n[01:47:54] E vejam, desde que houve a adição da lei da Super-Receita, ao longo de 19 anos, houve uma sucessão de atos normativos sem alteração qualquer de conteúdo quanto a recolhimento eh direto. Ao contrário, a administração tributária declarou por escrito que essa arrecadação do adicional não lhe competia. A solução de consulta da receita também desde 2012 concluía que a arrecadação desta desta parte da contribuição é arrecadada e fiscalizada e cobrada pelo próprio Senai e não pela Receita Federal do Brasil. Isso se manteve até abril deste ano, após nós termos iniciado o julgamento.\n\n[01:48:32] A partir deste momento, eh houve a implementação da condição resolutiva do artigo 48 da Lei 11457. Porque em abril de 2026, primeiro de abril, a Secretaria do Receito Federal, ela eh eh divulgou o comunicado e orientou os contribuintes do SES do SENAI, que mantinha um convênio, denominado termo de cooperação técnica e financeira para arrecadação direta das contribuições. Eles deverão passar a partir do período de apuração de maio, recolhimento em junho, a apurar esses valores no eSocial e recolhê-los em DARF junto com os outros tributos. Portanto, entendo que eh eh a partir deste momento equivale a implementação da condução resolutiva, condição resolutiva prevista no artigo 48 da lei de Super-Receita. A partir de agora não há mais convênio, então portanto não há mais base legal.\n\n[01:49:22] Portanto, a partir agora de abril ou de maio, se deve fazer o recolhimento diretamente à Receita Federal. Se nós não entendêsemos desta maneira, com a devida venha, nós levaríamos a um paradoxo. Quer dizer, até essa orientação recente, recente sobre a declaração no eSocial e recolhimento em DARF, a administração tributária não oferecia contribuinte o meio de recolher o adicional Receito Federal e negar ao Senai e atribuição de arrecadá-lo em período anterior essa orientação, deixaria o contribuinte sem saber a quem pagá-lo, o que poderia, obviamente levar a novas demandas judiciais, né, inclusive de repetição do indébito, né?\n\n[01:49:58] Eh, e nas ações que questionam a exigibilidade ou buscam a repetição desses valores, o SENAI, que de fato recebeu esses valores, ser excluído da lei de por legitimidade, a União responderia por quantias que nunca arrecadou. Então, eh, então eu estou entendendo aqui que, eh, esta, este, a, a, o acolhimento deste entendimento, ele não altera, no que diz respeito às demais contribuições do sistema S, o voto da eminente relator, a quem reitero, acompanho, porque para elas não havia previsão normativa específica de contribuição de de arrecadação direta. De modo que os atos mantidos pelo artigo 48, pela norma de transição do artigo 48 do artigo da lei 8 11457 não lhes asseguravam o requerimento à entidade. E a conclusão pela legitimidade ativa e passiva a partir dessa viid dessa lei é nessas hipóteses inteiramente aplicável.\n\n[01:50:47] Aqui também eh eu peço vên para em relação ao não cabimento da assistência simples das entidades terceiras para apresentar uma compreensão distinta. Eu verifico que nesses casos em que a partir de agora, onde houver discussão judicial no polo ativo no passivo da União em relação às receitas do sistema S, a assistência pode ser realizada porque ela um interesse maior do que econômico. A união arrecada em nome delas, né? Então, a partir daí, eu entendo que há um interesse jurídico, há uma relação jurídica do terceiro que pode ser atingida por essa decisão e não não se tratando de interesse econômico e com isso eu entendo viável eh citando aqui eh eh jurisprudência aqui desta corte da Terceira Turma e da Primeira Turma eh e e entendimento doutrinário que é viável que haja a preservação da e intervenção na qualidade de assistente simples, né, das entidades terceiras com a única restrição, claro, também obedecendo a jurisprudência desta sessão no sentido de mandado de segurança, onde o rito abreviado é incompatível com o ingresso de assistentes. Isso também é uma jurisprudência assente, tá? Eh, não acho que a existência simples nas causas ordinárias cause prejuízo ao fluxo processual, nem interfere na legitimidade ordinária e preservem os interesses das instituições do sistema S, que são de extrema relevância social no país. Então, as teses que propõe eh presidente, elas divergem apenas em relação a isso e do eminente e ministro relator. Eh, digo eu, no item um, que os terceiros destinatários a contribuições parafiscais, cuja base de cálculo seja a mesma utilizada para contribuição de previdência patronal. não possuem em regra aptidão para fiscalizar e arrecadar diretamente os tributos em questão e por consequência a legitimidade ativa ad causam para promover ação de cobrança a fim de exigi-los. Nesse ponto, a tese está idêntica ao ininente relator. 1.1 para a contribuição adicional ao SENAI previsto no artigo 6º do decreto lei 4048 de 1942 devida pelos estabelecimentos com mais de 500 empregados. Essa tese só se aplica ou somente se aplica em relação aos fatos geradores ocorridos a partir de 1o de maio de 2026, data em que cessou o regime de arrecadação direta mantido pelo artigo 48 da Lei 11.457/2007 de 2007. E no no item dois, eu falo da assistência. As entidades terceiras que figuram unicamente como destinatárias do produto das contribuições parafiscais, sem, portanto, sustentar capacidade tributária ativa por delegação estabelecida em lei, não possuem legitimidade para compor o polo passivo das ações em que se discute a relação de líquido tributário com o sem pretensão repetitória entre o contribuinte e união. Entretanto, a ausência de legitimidade ad causam não afasta interesse jurídicos das entidades, o qual justifica sua intervenção na qualidade de assistentes simples. Eu talvez possa resumir essa tese só para dizer que é que elas podem ser admitidas como assistentes simples, que eu acho que ficou mesmo grande demais.\n\n[01:53:36] Eh, então isso aqui não é exatamente uma modulação que era o que imaginava fazer anteriormente. É, na verdade um reconhecimento de que até este ano havia, mesmo com a lei da Super-Receita, uma delegação expressa da lei para a manutenção desse recolhimento direto. E a partir de agora de abril não há mais essa esses esses convênios que eram autorizados por lei, então tudo é direto, tá recolhimento direto para a Receita Federal. É apenas essa questão. Então, eh é uma tese que é vale pro passado, né? Pro futuro, ela já não implica mais em nada. apenas para se reificar questões eh passadas.\n\n[01:54:10] Eh, preservando então o lançamento, as ações de cobrança e os demais atos praticados pelo SENAI quanto às fatas geradores ocorridos até 30 de abril de 2026, vedada a instição do processo de resolução do mérito por ilegitimidade. Com relação aos casos concreto, a gente agora eu vou procurar ali de maneira rápida rápida. No caso concreto, no que de final 915, eu estou dando provimento desembar de divergência, eh, reconhecimento da legitimativa do Sen determinando os retornos dos autos ao juízo primeiro grau para prosseguir julgamentação de cobrança no de final 7816 também no item no final 0082, eu me declaro impedido no caso concreto porque participei do julgamento no TRF-3 no item no final 0092.\n\n[01:55:03] Eu estou negando provimento a recurso especial. Não, aqui eu estou, mas é importante aqui é acompanhando o relator no reconheccio da ilegitimidade das entidades terceiras, eh, mantendo o acordão regional e no de final 4824 estou dando parcial pro recurso especial para reconhecer a legitimidade ativa do SENAI e determinar o retorno dos autos ao jurídico de primeiro grau para prosseguir julgamentação de cobrança rapidamente.\n\n**[01:55:35] Min. Gurgel de Faria (Presidente):** Era isso aí presidente. Pois não, ministro Paulo. Eh, aberta a divergência, ainda que parcial, passo a palavra. A palavra passo a palavra ao relator, Min. Marco Aurélio Bellizze.\n\n**[01:55:45] Min. Marco Aurélio Bellizze (Relator):** Presidente, você breve aqui. Esse assunto tá tá bastante tempo aí com os colegas já acho que é a terceira vez que vem. Então eu cumprimento o Min. Paulo Sérgio Domingues, trouxe ponderações. Só vou fazer um. Acho que aqui nós estamos vinculado no EREsp e eu faço, falo aqui que pelo que se do voto do Min. Paulo Sérgio Domingues, a superação parcial do entendimento firmado no EREsp final 93 e reafirmado no agravo no EREsp final 062, estritamente em relação à contribuição adicional, permanecendo íntegro íntegros os precedentes contra a contribuição social geral. Eu digo aqui, todavia, a deliberação da Primeira Seção no EREsp 1.571.933, que dissipou na oportunidade uma intensa divergência existente entre as turmas de direito público, referiu-se especialmente exclusivamente à própria contribuição adicional. Nunca teve problema com a contribuição social geral. Como dito, a discussão relativa à capacidade tributária ativa do SENAI somente guarda a relevância prática em relação à contribuição adicional para o qual foi estabelecido um regime de arrecadação direto, o que não se deu em relação à contribuição compulsória.\n\n[01:56:59] Eu digo aqui, reservado naturalmente a prerrogativa do julgador de manifestar contrariedade ao decidido, é preciso registrar, com a vênia de sua excelência, o Min. Paulo Sérgio Domingues, que o entendimento propõe não a parcial, mas a total superação do posicionamento. então pacificada na Primeira Seção quando do julgamento do EREsp 1.571.933. Não se pode deixar de ponderar no ponto. Sobre a própria conveniência desta Primeira Seção de promover a substancial modificação de sua jurisprudência no âmbito do recurso especial repetitivo, destinado, pelo menos em tese, a promover consolidação de sua jurisprudência.\n\n[01:57:35] Está-se, como dito em dezembro de 2026, promovendo a alteração da jurisprudência, então pacificada por esta Primeira Seção por ocasião do julgamento do EREsp final 933 em 2023 e quealizou seu entendimento coerentemente com a posição adotada contraanto a ilegitimidade passiva de terceiros destinatários em ação em ações que discutem a relação jurídica tributária que foi julgado no EREsp 1.619.954 julgado em abril de 19. Tudo parafraseando o Min. Herman Benjamin é o cuidado da modulação de efeitos e ontem ele já repetiu isso, fruto de alteração legislativa que destaques já ocorreu no distante ano de 2007. Então 2007 até hoje nada foi feito. Agora que tá terminando, eles querem a oportunidade de voltar e corrigir uma uma dificuldade que é interna. Hã, tô voando direto aqui, pulando bastante coisa, dizendo ainda, de acordo com o voto divergente manifestado pelo Min. Paulo Sérgio Domingues, propõe-se a aplicação do entendimento do EREsp 933 somente a partir de 1o de maio de 2026, data em que cessou o regime da arrecadação direta mantida na no mencionado artigo 48 da Lei 11.457/2007.\n\n[01:58:49] Aí faço considerações sobre essa delimitação temporal e vou direto aqui na questão. Digo aqui terceiro, tem vários motivos. terceiro, porque o entendimento adotado no EREsp 93, final 933, conforme se observa do trecho acima citado, assim como do voto proferido por meu voto, esse aqui eu tô lendo a minha complementação de voto, ratificação, eles são expressas em acentuar que em todos os que todos os aspectos da norma tributária impositiva, entre elas a definição do sujeito ativo, no que se insere a possível delegação de capacidade tributária ativa, devem ser estabelecidos em lei em sentido estrito.\n\n[01:59:26] Não se prestando a esse fim, atos normativos secundários revogados pela própria Lei 11.457/2007 e convênio lastreados justamente em tais instrumentos normativos secundários e revogados. Nesse quadro, a subsistência dos convênios e dos atos normativos, enquanto não modificados pela Secretaria da Receita Federal do Brasil prevista no artigo 48 da Lei 11.457/2007 não tem o condão condão, segundo penso, de fazer subsistir a delegação de competência tributária ativa passivo de ser estabelecida. unicamente por lei. É a Lei 11.457/2007, que de modo expresso poderia estabelecer a delegação da capacidade tributária ativa, providência, é certo que não foi levado defeito pelo legislador. Nesse quadro, o convênio ao qual não é dado tratar primariamente de matéria própria de lei em sentido distrito, como é o da delegação de capacidade tributária ativa, lastreado, ressalta-se mais uma vez em decretos superados pela própria lei em comento, não poderia ser alcançado pela norma estabelecida no artigo 48 mencionado, segundo penso. e pulando já e tratando da legitimidade. Por fim, no tocante à tese que tratou da legitimidade passiva ad causam dos terceiros destinatários das contribuições para fiscais, Sua Excelência propõe seja reconhecido na parte final existência de interesse jurídico dest a justificar sua intervenção na qualidade de assistente simples. Entretanto, como consignado lá no voto original, as entidades terceiras, além de não titularizar os direitos discutidos judicialmente, não sofrem qualquer repercussão na sua relação jurídica com a União, a qual se responsabiliza diretamente pelo repasse dos valores arrecadados com a tributação, bem como eventual ressarcimento ao contribuinte, o que evidencia a existência de interesse meramente reflexo e econômico, a impedir seu ingresso, inclusive como assistente simples, tal como subsidiariamente indicado.\n\n[02:01:18] Assim, ainda que não haja, em tese qualquer prejuízo ao andamento processual, sua intervenção recente de respaldo jurídico. Essa compreensão, aliás, foi adotada pela Primeira Seção por ocasião do julgamento do EREsp 1.619.954 da relatoria do eminente ministro presidente Gurgel de Faria, julgado em 10/04/2019, ocasião que este colegiado maior dissipou intensa controvérsia sobre a legitimidade ativa passiva e a reboque delimitou a natureza do interesse titularizado pelas entidades terceiras, meramente reflexo e econômico. Então, pedindo vem ao eminente Min. Paulo Sérgio Domingues. Tô mantendo o voto, presidente, e a tese lá fixada lá fixada nos cinco processos. Eu não sei se depois da da do do resultado final, se um por um eu não retrato Vossa Excelência se tiver esse essa possibilidade. É ratificação de voto, presidente.\n\n**[02:02:14] Min. Paulo Sérgio Domingues:** Posso fazer só uma um comentário? Quando\n\n**[02:02:17] Min. Marco Aurélio Bellizze (Relator):** Pois não, ministro, se me permite.\n\n**[02:02:19] Min. Paulo Sérgio Domingues:** Eh, sim. É, a a proposta aqui não é uma modulação de mudança total do entendimento da do EREsp e nem, né, e de modulação, porque achamos que deve que estava errado, vai, mas vai se aplicar só a partir de agora. Ela é parcial apenas com relação ao adicional. Todas as outras contribuições,\n\n**[02:02:39] Min. Marco Aurélio Bellizze (Relator):** mas só tratamos do adicional né, não trataram da geral, trataram de todas naquele lá\n\n**[02:02:45] Min. Paulo Sérgio Domingues:** e não houve a modulação. E tudo bem, está de acordo? Tô de acordo. Eu estou tratando só deste aqui, né? Eh, e baseado na ideia de que o artigo 48 ele é a base legal. Base legal não era os decretos lei. E a gente dizer que se foi baseado em decreto lei não vale. Valia na época. Uhum. Na época a previsão legal era expressa. Era o decreto lei que tinha valor de lei antes da Constituição de 88. Então essa era a base legal. Eles tinham força de lei. Então não era uma norma apenas regulamentadora. Mas eu acredito que a questão já esteja posta. Não quero cansar os colegas. Min. Marco Aurélio Bellizze, tá tranquilo. Eu só ia propor que a gente depois tratasse a questão da assistência separadamente.\n\n**[02:03:27] Min. Herman Benjamin:** É o que eu propus aqui. Eh, se me permite, presidente, porque qualquer que seja o resultado, a questão da assistência não pode ser. Eu propus aqui a depois de ler os os a ratificação e o voto divergente do Min. Paulo Sérgio Domingues, que nós tratássemos separadamente da assistência simples, porque mesmo no regime novo, eh, esse tema tem relevância. E quando nós fizemos os debates, Vossa Excelência com certeza há de lembrar porque foi o relator no EREsp 194 e de Santa Catarina. nós focamos muito mais em todas as questões, incluindo a modulação, mas não exatamente eh essa temática da assistência simples. E eu, pessoalmente, não vejo incompatibilidade entre a compreensão eh eh trazida pelo eminente relator e nós eh termos um um entendimento que eu diria novo acerca da assistência simples. É uma observação que eu queria fazer.\n\n**[02:04:37] Min. Gurgel de Faria (Presidente):** Pois não, Min. Herman Benjamin. Eu vou agora então eh colher na ordem. Min. Marco Aurélio Bellizze gostaria de se pronunciar ou posso fazer a colheta dos votos na ordem? Então vou fazer aqui na ordem e aí no caso ouço o Min. Sérgio Kukina. Pois não,\n\n**[02:04:53] Min. Sérgio Kukina:** senhor presidente. A ouvi atentamente as considerações do do outro Min. Paulo Sérgio Domingues também havia examinado o voto do relator nos casos todos, né, que estão abrangidos no julgamento. E estou aqui, vou pedir licença ao doutro relator para acompanhar o entendimento do Min. Paulo Sérgio Domingues, que em alguma medida, né, segue, pode deixar aí, po o relator, mas trouxe pontos, né, de distinção que eu compreendo pertinentes estou\n\n**[02:05:32] Min. Gurgel de Faria (Presidente):** acompanhando. Eu só vou fazer um registro pessoal assim que eh lógico, o colegiado aí tem total liberdade de examinar, mas que o julgamento desse precedente tem pouco mais de um ano da relatoria do ministro do ministro eh Mauro Campbell, né? Então, a ideia de um precedente é estabilidade. É, de certa forma tá se alterando um precedente da relatoria do Min. Mauro Campbell Marques, né,\n\n**[02:05:59] Min. Paulo Sérgio Domingues:** que é feita referência ao com o voto do Min. Paulo Sérgio Domingues. Senhor presidente, só para adiantes sentido do voto do ministro. É de Vossa Excelência.\n\n**[02:06:10] Min. Marco Aurélio Bellizze (Relator):** Deixa eu só fazer o registro. o meu julgamento, o meu, eu fui relator de uns embargos de divergência, mas na verdade quando o tema foi apresentado em repetitivo, aí o relator foi o Min. Mauro Campbell Marques. Pode ver, ministro, eu me lembro bem desse\n\n**[02:06:24] Min. Gurgel de Faria (Presidente):** a discussão do desse debate. É isso mesmo. É, foi foi isso. Tô falando, tô nem consultando os autos, tô falando de memória.\n\n**[02:06:32] Min. Sérgio Kukina:** Eu tô trazendo a compreensão do ministro Mauro. Aham. aqui do presidente, do precedente.\n\n**[02:06:38] Min. Gurgel de Faria (Presidente):** Vossa excelência tá tá acho que se eu entendi bem a Vossa Excelência tá alterando totalmente totalmente.\n\n**[02:06:44] Min. Teodoro Silva Santos:** Senhor presidente, só um detalhe interessante. Pois não, ministro, depois da vossa observação da mudança do do eh eh da época em que o ministro Mauro Campo eh funcionou nos autos, eu eu quero adiantar que vou p de vista dos\n\n**[02:07:00] Min. Gurgel de Faria (Presidente):** autos. Pois não, Min. Teodoro, aleluia, ministro.\n\n**[02:07:03] Min. Herman Benjamin:** E só observação final. Salvo engano, tô falando de cabeça. Neste repetitivo, o Min. Mauro Campbell Marques propunha modulação, mas ficou vencido.\n\n**[02:07:14] Min. Gurgel de Faria (Presidente):** Exato. É verdade. Então nós não podemos voltar aqui e eh reabrir a questão da modulação. Já a assistência ficou lá meio ampassando. Então, mas eu\n\n**[02:07:25] Min. Paulo Sérgio Domingues:** gostaria até de lembrar, já que só já tá pedido vista aqui, mas da súmula 666, que não me lembro de alguém ter falado, porque a súmula foi justamente depois do julgamento do Min. Gurgel de Faria e a súmula trata de legitimidade passiva em relação a isso. E eu acho que nós temos uma súmula também que nós precisamos olhar, porque isso é jurisprudência consolidada com carinho, né? Eu queria lembrar que eh aqui que naquele momento eh não se tratou, né, de não se tratou eh aliás ali naquele momento se tratou de modulação e se rejeitou a modulação. Aqui eu não estou tratando de modulação de feitos. Quer deixar claro\n\n**[02:08:05] Min. Gurgel de Faria (Presidente):** para deixar claro que você Mas excelência tá tá propondo mudar totalmente o que se fixou ali.\n\n**[02:08:09] Min. Paulo Sérgio Domingues:** Não, eu estou tô propondo dizer que aqui aqui para contribuição, comecei dizendo para as contribuições gerais não é gerais adicional. Nós estamos falando do adicional é completamente diferente. Do adicional estou dizendo que não adicional podia ser cobrado direto. Sim, eu entendi. Modulação mudança no entendimento.\n\n**[02:08:26] Min. Herman Benjamin:** O ministro Paulo está fazendo um distinguishing eh autêntico, não é? Ou seja, é somos nós próprios e não as partes. Eh, nós autores do precedente, no caso ele, né? Não sou, tô colocando no, no coletivo. E o Min. Paulo Sérgio Domingues, no voto dele faz um distinguish autêntico com o qual eu pessoalmente não concordo e acho que outros colegas também não. Eh, e embora diga que não não está cuidando de modulação, tá? Mas ao fazer o distinguishing e ao mudar, alterar, eh, a altera. Agora, em relação à assistência, ministro, Vossa Excelência pediu vista, por favor, examine se seria possível nós na próxima sessão trarei eh nós aqui eh caso prevaleça a posição do Min. Marco Aurélio Bellizze e eu já adianto que em tese, mas vou aguardar o voto de Vossa Excelência, eu acompanharia a posição do Min. Marco Aurélio Bellizze, mas se nós podemos avançar com mais subsí ídios e com maior debate na questão da assistência eh simples, porque mesmo no regime novo, esse tema é da maior relevância.\n\n**[02:09:50] Min. Paulo Sérgio Domingues:** É, pois não. A gente tá falando no EREsp, foi votado o EREsp há pouco tempo, há pouco tempo. Estou dizendo, ó, já que agora nós vamos fixar a tese, talvez seja o caso de fazer um distingue que não fizemos naquele momento. E dizer, naquela época havia base legal para que a cobrança fosse feita dessa dessa maneira. Tanto que ninguém questionava. São poucas as ações que tratam do dos adicionais. São pouquíssimas as ações. Ninguém questionava, até porque era voluntário aderia ou não ao pagamento direto ao Senar, né? O que eu digo é que como por isso que não é modulação, tô dizendo era possível cobrar e trazendo o fato novo de que a partir de maio não é mais possível. Importante.\n\n[02:10:25] Então isso não éulação, isso é um outro entendimento limitado ao adicional. Paulo, só isso.\n\n**[02:10:30] Min. Gurgel de Faria (Presidente):** Perfeito, ministro Paulo, eh, com o anúncio de que o Min. Teodoro Silva Santos pediria pedirá vista, todos os demais aguardam.\n\n**[02:10:37] Min. Maria Thereza de Assis Moura:** Eh, senhor presidente, embora normalmente eu aguarde, eh, eu gostaria de já deixar eh posto, porque pode ser que em uma sessão específica do mês de fevereiro não esteja.\n\n**[02:10:51] Min. Gurgel de Faria (Presidente):** Pois não, ministro. Então, eh, eu\n\n**[02:10:53] Min. Maria Thereza de Assis Moura:** gostaria já deixar claro que eu vou votar acompanhando o relator.\n\n**[02:10:57] Min. Gurgel de Faria (Presidente):** O relator, pois não, Min. Marco Aurélio Bellizze. Min. Sérgio Kukina, Vossa Excelência tinha votado. Posso já consignar o seu voto, acompanhando a\n\n**[02:11:05] Min. Sérgio Kukina:** divergência? Claro que Aham. após os debates que adviram eventualmente mais. Peço que peço que considere é\n\n**[02:11:15] Min. Gurgel de Faria (Presidente):** tranquilo. Eh, então o julgamento por hora tá empatado do a do eh então após o voto do Min. Paulo Sérgio Domingues, abrindo uma divergência parcial no que foi seguido pelo Min. Sérgio Kukina, pediu vista antecipada o Min. Teodoro Silva Santos. votou antecipadamente a Min. Maria Thereza de Assis Moura acompanhando o relator e, portanto, estão todos em vista, estamos, quer dizer, eu não voto, né? Então, estamos todos em vista coletivo, mas fazendo registro de que eu não voto. Vamos agora para o último processo eh da pauta anterior. Já já a gente chega nas sustentações orais aí, que sei que muitos advogados estão ansiosamente aguardando, mas que vieram votos de repetitivos. Então, há essa necessidade aí de um debate maior e eu então apregou\n\n### [02:12:10] Tema 1397 — REsp 2.148.056/SP e REsp 2.186.838/MG (Voto-Vista)\n\n**[02:12:10] Min. Gurgel de Faria (Presidente):** esse último feito que é o tema 1397, relatoria do Min. Teodoro Silva Santos, eh voto vista do Min. Sérgio Kukina. Os feitos são recursos especiais de número 2.148.056 de São Paulo, 2.186.838 de Minas Gerais. Com a palavra o Min. Sérgio Kukina.\n\n**[02:12:35] Min. Sérgio Kukina:** Senhor presidente, a como o eminente relator, né, Min. Teodoro Silva Santos, de forma muito zelosa, né, eh, comunicou ao colegiado algum em alguns momentos, né, a a a alteração da tese em alguns aspectos, né? Eu só pergunto se sua excelência gostaria de trazer aqui a a redação da tese, sim, que hoje se apresenta, né, atual. E aí eu liria em seguida o voto vista.\n\n**[02:13:13] Min. Gurgel de Faria (Presidente):** Min. Teodoro Silva Santos, se quiser então como relator, já que o Min. Sérgio Kukina disse que gostaria de, se possível, de ouvi-lo previamente, então Vossa Excelência tem a palavra com relação à tese. É isso, Min. Sérgio Kukina. Só para só, só para contextualizar, né?\n\n**[02:13:26] Min. Teodoro Silva Santos (Relator):** Aham. Essa alteração, exatamente porque nós, desde o início que nós e disponibilizamos e acolhia a bem da verdade e fortalecendo o colégio, o princípio colegiado, acolhi sugestões de todos os colegas que fortaleceram a nossa tese e de sorte que eu trago uma minuta bem reduzida que tô fazendo um resumo, é um voto mais de 40 páginas, mas fazer um resumo poucas páginas. Isso apresento aqui um breve resumo do voto que que disponibilizei por se tratar de voto bastante longo. O presente recurso foi afetado ao rito dos recursos repetitivos com a finalidade de definir se a partir da Lei 14.230/2021 exige a comprovação do dolo específico para configuração dos improbidade, inclusive em relação aos casos já em andamento da época da promulgação.\n\n[02:14:21] A luz a à luz do risco do rico debate trazido nos autos da jurisprudência da Corte Superior e de contribuições doutrinárias, procurarei antes de propor a tese precedente precedente de repetitivo, debater a responder as cinco indagações que considero fundamentais na discussão em tela. Um, qual o conteúdo do elemento subjetivo exigido para caracterizar a improbidade administrativa a partir da lei número 14.230 de 2021? Dois, o fim de obter proveito ou benefício indevido. Aí eu trago o artigo 11 para lei de improbidade administrativa, que a praxe forense passou a designar dolo específico.\n\n[02:15:11] Deve ser compreendido como requisito geral para todos os atos de probidade administrativa. Indaga-se três. Em caso afirmativo, essa exigência compromete a efetividade da tutela da probidade ou pode ser operacionada por meio de critérios probatórios compatíveis com o direito administrativo sancionador. Quatro. Essa exigência se aplica aos processos referentes às condutas cometidas antes da Lei 14.230/2021 e cinco, a quinta indagação, como deve ser construída a tese para que cumpra a função do precedente qualificado?\n\n[02:15:53] A partir da nova disciplina normativa, a jurisprudência dessa corte, inclusive julgados de minha relatoria, passou a descrever elemento subjetivo da improbidade por meio de três componentes: a voluntariedade do ato, a consciência da ilicitude que é que equivale à má fé estabelecida na jurisprudência do STJ e o especial fim de obter o proveito ou benefício indevido para si ou para outrem, o que implica na necessidade de reconstrução probatória. de um vínculo subjetivo entre o agente e o resultado ilícito. A fórmula deve ter mérito de tornar verificável nas decisões a presença de cada aspecto exigido pela lei e os precedentes que os empregaram adiante transcritos permanecem válido em sua substância. O debate nessa sessão mostrou, porém, que ela comprova aperfeiçoamento. O o eminente Min. Herman Benjamin advertiu com acerto para dois riscos. O primeiro é de que a menção isolada a voluntariedade, que a lei só refere para dizer que não basta, seja lida como retorno ao antigo paradigma acrescido de requisitos complementares.\n\n[02:17:11] O segundo é é o de que a enumeração deixe na sombra que a definição legal tem de essencial, que é a vontade dirigida ao resultado ilícito próprio de cada tipo. Essa vista acolho, portanto, a ponderação. O dolo deve ser enunciado de forma unitária, tal como definido no artigo 1º, parágrafo 2º, da LIA. E é por essa razão que a tese reformulada faz simples remissão ao dispositivo legal em vez de descompô-lo. Os votos que se seguiram a meu avanç a meu a ao meu avançaram sob questões dogmáticas correlatas, tais como se a vontade do artigo primeiro, pará 2º abrange, além do resultado diretamente perseguido, aquele que o agente sabe decorrer necessariamente do meio acolhido, o dolo direto, segundo grau na terminologia penal. E se no ato do artigo 10 o dolo deve dirigir-se a própria lesão ao erário. São reflexões valiosas e as primeiras delas sustentadas pelo eminente Min. Herman Benjamin parece-me dogmaticamente consistente, pois quem age sabendo que certa consequência decorrerá necessariamente de sua conduta a incluir em sua vontade, ainda que não deseje tais questões, contudo, não foram objeto de controvérsia nos recursos representativo que não discute graus ou modalidade de dolo. registrou as na fundamentação, sem levá-las à tese, pelas razões de método que expus no capítulo 7. Ao dolo, a lei acrescenta um segundo elemento, conforme estabelece o artigo 11, pará primeiro, ao dispor que somente haverá improbidade, abro aspas quando for comprovado na conduta funcional do agente público, a fim de obter proveito ou benefício indevido para si ou para outra pessoa ou entidade. Fez o aspas. O Ministério Público sustenta que a exigência da finalidade especial não pode ser ampliada para além das hipóteses expressamente previstas em cada tipo improbidade, sob pena de introduzir um padrão probatório excessivamente rigoroso e, em última instância, comprometer a efetividade do regime sancionador.\n\n[02:19:42] para o Ministério Público, o parágrafo 1º do artigo 11 seria mera diretriz interpretativa vinculada a conversão de Mérida e o fim especial só será exigido quando a descrição típica locução final expressa. O voto do eminente Min. Sérgio Kukina, acompanhado neste ponto pela Min. Regina Helena Costa, percorre caminho diverso para alegar o resultado próximo. Reconhece que o paráfiro institui verdadeiro requisito, mas o confina ao artigo 11. Para sua excelência, a locução na aplicação deste artigo delimita o âmbito do parágrafo primeiro, de sorte que os parágrafo segundo seria norma de reenvio destinada apenas a uniformizar o elemento subjetivo dos tipos de ofensa aos princípios previstos em leis especiais. Por esse raciocínio, a extensão aos artigos 9º e 10º seria redundante no primeiro e causa de evaseamento do segundo.\n\n[02:20:56] Enquanto a convenção de Mérida só preveria a finalidade de benefício indevido no abuso de função que está lá no artigo 19. Peço venia para manter a posição do voto inaugural na qual fui acompanhado pelo eminente Min. Herman Benjamin. As leituras restritas desconsideram a lógica própria da reforma legislativa em exame. Com efeito, a Lei 14.230/2021 operou não uma simples modificação pontual do elemento subjetivo, mas uma reestruturação da tipicidade ímproba, na qual a finalidade ilícita deixa de ocupar posição contingente para assumir papel construtivo na definição do injusto. Nesta nessa perspectiva, o fim de obter resultado ilícito que beneficie o agente ou outrem não configura como exceção dependente de prévia previsão expressa em cada tipo de improbidade, mas como de elemento estruturante da nova arquitetura normativa.\n\n[02:22:06] A primeira, os limites textuais do do parágrafo segundo. dispositivo manda aplicar o disposto para primeiro aspa a quaisquer ato de improbidade administrativa tipificada na lei e em leis especiais e a quaisquer outro tipo especiais de improbidade administrativa instituído por leis, fecho o aspo. A meu sentir, trata-se de comando legal dotado de muita clareza. São três os universos alcançados. o ato, o os atos tipificados na lei, os tipificados em leis especiais e quaisquer outros tipos especiais instituídos por lei. Se o alcance do dispositivo se limita aos tipos de ofensa a princípios, a referência aos atos praticados nessa lei ficaria sendo objeto, pois os artigos, o artigo 11 já estão cobertos pelo próprio parágrafo primeiro. A lei pode até comentar, pode até conter palavras inúteis, mas não se pode pressupor que todas as construção do parágrafo segundo seja inútil. A única leitura confere função a locução é a que refere também aos artigos 9 10 9 10 da lei. O próprio voto vista reconhece com a lealdade intelectual que o caracteriza, que é a literalidade do parágrafo 2º oferece apoio à leitura ampliativa.\n\n[02:23:38] O que fez a lei, portanto, foi converter a finalidade especial, antes exigida apenas em alguns tipos de improbidades, em requisito de todo e qualquer ato ímprobo, de sorte que se deve identificar alguma finalidade de vantagem indevida, que não está pré-determinado, nem se resume à vantagens patrimoniais. Portanto, o elemento subjetivo da improbidade administrativa a partir da Lei 14.230/2021 compõe-se do dolo definido no artigo primeiro, parágrafo 2o da lei de improbidade administrativa com com a vontade livre e consciente de alcançar o resultado ilícito tipificado e do fim de obter proveito ou benefícios indevidos de qualquer natureza para si ou para outra pessoa ou entidade.\n\n[02:24:39] Esse fim deve ser compreendido como requisito geral para todos os atos da improbidade administrativa, à luz do que consta no dos artigos 11, parágrafo 1eº e segundo da referida lei. Não há nisso nenhuma incompatibilidade com o artigo 28 da Convenção de Mérida, Convenção das Nações Unidas contra a Corrupção. Haja já vista que pode ser racionalmente aferido pelas circunstâncias objetivas aprovadas. Indubitavelmente, um dos principais desafios da exigência do elemento subjetivo especial reside em sua demonstração. Contudo, a exigência da finalidade ilícita não implica a necessidade de prova direta da intenção, sendo plenamente admissível sua inferência a partir das circunstâncias do do caso concreto. A instrução processual através obviamente de um indivíduo processo legal atentará para os aspectos como padrões de conduta, contexto administrativo, repetição de atos, direcionamento de decisões, ligações pessoais e obtenção de vantagens indiretas, dentre outros. Infere-se, portanto, não é pré, porém não é presumir e a lei de improbidade traz com nitidez essa fronteira. De lado exige que a sentença indique de modo preciso os fundamentos que demonstrem os elementos a que se refere os artigos 9º 101 desta lei que não pode ser presumido. Artigo 17C1.\n\n[02:26:17] Do outro lado, veda a imposição de ônos da prova ao réu. Artigo 17, parágrafo 9º, inciso 2, regra mantida pelo Supremo Tribunal Federal no julgamento das ADIs 7.156 e 7.236. Ademais, demonstrei no voto que a exigência introduzida expressamente pela Lei 14.230 1230 não compromete a efetividade da tutela da probidade e pode ser operacionada por meio de critérios probatório compatível com o direito sancionador, como os descritos no capítulo 4 outro sim, a redefinição do elemento subjetivo ouvida pela lei 14230 de 2021 suscita a relevante questão de direito interporal, consistem em determinar se a exigência do fim de obter proveito benefício indevido deve ser aplicada aos processos que versem sobre condutas praticadas sob a égide da redação anterior da Lei 8.429 de 92. A resposta a essa indagação, quando analisada à luz da natureza jurídica da improbidade administrativa, dos princípios estruturantes do direito administrativo sancionador e da jurisprudência consolidada do Supremo Tribunal Federal e do STJ, revela-se afirma revela-se afirmativa, desde que não configurada a coisa julgada.\n\n[02:27:47] Diante dessa dessa larga fundamentação lançada no voto e à luz das relevantes contribuições dos demais ministros na construção do enunciado, inclusive as sugestões redacionais apresentadas pelo Min. Herman Benjamin nesta manhã, propõe a segunda propõe a seguinte tese para o Tema número 1397. A partir da lei 14230/2021, a configuração de qualquer ato de improbidade administrativa exige, além do dolo artigo primeiro, parágrafo 2º da Lei de Improbidade Administrativa, a demonstração do fim de obter proveito ou benefício indevido de natureza patrimonial ou não para si ou para outra pessoa ou entidade. Artigo 11, parágrafo 1eº e segundo da predita lei. O dolo e o fim especial de agir pode ser inferido de circunstâncias objetiva do caso concreto, inclusive da conduta imputada, que deve ser indicada na decisão, dispensando prova direta no ânimo do agente. Três, as alterações aduzidas introduzidas pela Lei 14.230/2021 no elemento subjetivo aplicam-se aos processos relativos aos atos anteriores à sua vigência em que não haja condenação com trânsito em julgado, aferindo-se o elemento subjetivo pelos fatos narrados na causa de pedir e provados nos autos, ainda que a petição inicial não tenha imputado expressamente o fim de obter proveito ou benefício indevido. por conseguinte, quando os recursos especiais ressalvada a a revaloração jurídica dos fatos da elenada no acórdo. A se o acórdo reconheceu o dolo sem circunstância o fim de obter proveito ou benefício devido ou afirmar sem indicar a circunstância objetiva que os revelam, caberá o tribunal de origem proceder esse exame à luz dos fatos já aprovados nos autos. B. Se o acórdo afastar expressamente esse fim, impõe-se o reconhecimento da atipicidade. C. Se o acórdo não reconhecesse fim e indicar ccstâncias objetivas que revelam conclusão, não se sujeita a exame.\n\n[02:30:07] Súmula 7 do STJ. Portanto, passo eh passo a discorrer sobre o caso concreto. São dois casos concretos. O primeiro, entendi que o primeiro nesse caso é o do resto 2.148.056 São Paulo. Estou dando parcial provimento aos recursos. E o parcial provimento, senhor presidente, eu quero pedir permissão que o voto está disponibilizado, ele está exatamente aí bem bem discricionado, de forma que eu passo para tem um segundo caso também. Esse primeiro aqui eu estou dando parcial provimento ao recurso. E no segundo caso que é o R 2.186.838 de Minas Gerais, estou negando provimento ao recurso especial.\n\n[02:30:55] E de maneira que de maneira que nesta situação nesta situação o acóo acréscimo consignou que com a nova legal latão tornou-se ainda mais imperativo aferir o elemento subjetivo e específico, razão pela qual negou o provimento da apelação do do Ministério Público. Traga esse acóo Supremo com base na Tema 1199. E aqui eu digo, não há como acolher a demais argumentos de violação aos artigos 22 inciso 2 do Códig Processo Civil. H já visto que a omissão ventilada pelo parquê afigura-se como irrelevantes no contexto da causa em que as instâncias ordinárias concluíram que a publicação era de caráter institucional regular e não regular e não tinha inequívoco o propósito de enaltecimento do então gestor. O fato de a ação popular ter sido julgado procedente não altera esse panorama, pois conforme fundamentado em meu voto, ação de improbidade administrativa representa um plus em termos de responsabilização do agente público e dadas as suas graves ações as sanções, exige um grau suficiente probatório direcionado em comparação com a ação popular. Logo, não merece reparo a conclusão da instância ordinária que está em plena consonância com a tese hora anunciada, visto que houve tão somente circulação de regular meio impresso informativo do ente municipal desprovido de qualquer elemento de promoção pessoal ou gestor, ante o exposto neo provimento ao recurso especial do Ministério Público de Minas Gerais. É como voto, senhor presidente de mais pares.\n\n**[02:32:37] Min. Gurgel de Faria (Presidente):** Pois não, Min. Teodoro Silva Santos. Eu agora então passo a palavra ao Min. Sérgio Kukina que pediu vista.\n\n**[02:32:43] Min. Sérgio Kukina:** Pois não, senhor presidente. Eh, ouvi com atenção, portanto, né, a o encaminhamento do eminente relator, né, que sempre está aberto, né, ao ao diálogo, a isso é importante no plano do colegiado, sem dúvida, né? Eh, ministro ah, Teodoro, né? Acho que Vossa Excelência também teve acesso ao meu voto e pôde perceber, né, que a nossa dissensão é parcial, né? É parcial. Eh, ela está centrada eminentes pares, né, eh, exatamente na na parte, no segmento em que se discute se essa causa especial de agir, esse fim especial de agir, deve se circunscrever a hipótese do artigo 11 da lei de improbidade, né, ofensa aos princípios, ou se ela se espraiará também para as hipóteses do nome e do 10º, né? enriquecimento ilícito e dano ao erário. O ministro relator está compreendendo que se deve extrair dos parágrafos do artigo 11 a consequência, né, de que se deve exigir essa causa, a comprovação da causa do especial fim de agir para as três figuras previstas na lei de improbidade, né, a partir da da alteração vinda por intermédio da Lei 14.230.\n\n[02:34:27] E no exame que faço, né, não lerei também o voto a vossas excelências e pelo adiantado da hora e, enfim, né, mas sinteticamente, né, no exame a que procedi, estou neste tópico específico, não é, eh, tendo um uma perspectiva diversa, não é? Eh, eu parto do suposto, como diz a lei de improbidade alterada, não é? parto do suposto de que no tocante ao elemento anímico, a lei de improbidade administrativa, ela ocupou-se, hã, de definir esse elemento anímico já no seu artigo primeiro, não é, parágrafo primeiro do artigo primeiro, onde se lê: \"Consideram-se atos de improbidade administrativas condutas dolosas tipificadas nos artigos 9º, 10 e 11, né?\n\n[02:35:25] E parágrafo 2º. Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos artigos 9º, 10 e 11, não bastando a voluntariedade do agente, não é? No entanto, surge, né, esse fator de complexidade situado no artigo 11, quando o legislador da reforma, hã, fez constar dois parágrafos, não é? Eu leio para os senhores parágrafo primeiro do artigo 11, que diz o seguinte: \"Nos termos da Convenção das Nações Unidas contra a corrupção, a chamada Convenção de Mérida, promulgada pelo decreto tal, somente haverá improbidade administrativa na aplicação deste artigo, artigo 11, quando for comprovado na conduta funcional do agente público, o fim de obter proveito ou benefício indevido para si ou para outra pessoa ou entidade. Portanto, um um elemento adicional no campo da do do do campo anímico do agente infrator, né? Eh, aí o parágrafo segundo na sequência diz: \"Aplica-se o disposto no parágrafo primeiro, né, que confina essa esses requisitos a a a situação do 11.\n\n[02:36:56] Aplica-se o disposto no parágrafo primeiro deste artigo a quaisquer atos de improbidade administrativa tipificados nesta lei e em leis especiais e a quaisquer outros tipos especiais de improbidade instituídos por lei, né? Então, cria-se eh como eu disse, essa aparente perplexidade na medida em que o parágrafo primeiro diz: \"Olha, vai se exigir a comprovação dessa causa especial, né, de na conduta do agente em relação aos casos do artigo 11. E dentre os incisos, há alguns que realmente lá se diz expressamente, tem que haver a finalidade, né, direcionada para um ganho indevido, né, uma vantagem indevida.\n\n[02:37:42] Mas daí, portanto, se poderia imaginar na forma do parágrafo 2o que essa exigência haverá de se estender também nas hipóteses tipificadas nos artigos 9º e 10. Entretanto, no exame que fiz, hã, eh precisei, lógico, me louvar na interpretação da convenção de Mérida, não é? e fazendo essa verificação do texto da convenção, texto do documento internacional, eu detecto, e coloco isso no voto, detecto que a Convenção de Mérida, ela expressamente só exige a demonstração dessa causa específica, não é? eh que vai qualificar a conduta do agente, o elemento anímico, só exige essa essa comprovação, né, na hipótese do artigo 19 da Convenção, que é a hipótese relacionada à ofensa a princípios.\n\n[02:38:45] Já nas hipóteses eh indicadas, né, eh com relação a dano ao erário, artigo 17, e enriquecimento ilícito, artigo 20. São esses os dois dispositivos correspondentes na Convenção de Mérida. Lá não se exige, não se faz qualquer alusão, né? Então, portanto, teríamos de partir do suposto de que nessa mesma convenção, ela diz que não se poderá eh diminuir as exigências, não é? E aí nós partimos dessa ideia de que a prevalecer a interpretação agora decorrente do parágrafo 2º do nosso artigo 11 da LIA, né, nós estaríamos impondo exigências a mais além do que aquela que exigiu ou que nos exige, né, a Convenção de Mérida. Portanto, é preciso que se faça uma leitura sistemática. Aí diríamos, né, mas aonde é que vamos aplicar então fora dos artigos 9º e 10 esse parágrafo segundo, né, do artigo 11 da LIA, né? Eu lembro que temos outros tipos de conduta ímprova fora da lei 8429.\n\n[02:40:06] Eu anoto, no meu voto, né, previsão nesse sentido, hipótese de ofensa a princípio no âmbito do Estatuto da Cidade, não é? também temos eh previsão similar no âmbito da lei de acesso à informação a, né? E por último, lembro que a lei 9504, a lei das eleições de 1997, também contempla, né, uma disposição orientada, né, a combater a conduta ímproba que ofenda princípios administrativos, não é? Então, nessa medida, essas disposições que estão fora da LIA, as exigências trazidas no parágrafo primeiro do artigo 11 alcançariam essas disposições numa interpretação sistemática da Convenção de Mérida, mas não há de se exigir a presença em todos os incisos do artigo 9 do artigo 9º e do 10, né, enriquecimento lícito e dano ao erário, né, não há de se exigir essa previsão. ão do artigo 11, né, para essas hipóteses do 9o e 10. Por quê?\n\n[02:41:21] Porque o próprio parágrafo primeiro, ele confina, né, esse elemento adicional, né, à hipótese prevista ou correlata no âmbito da convenção de mérita. E lá só se faz essa exigência, né, exatamente no artigo 19, que traz o regramento similar ao nosso artigo 11. os dois outros dispositivos, não se faz essa exigência. Então, se se tivermos uma uma interpretação para além desse aspecto, né, haverá uma desconformidade, uma assimetria. Min. Teodoro Silva Santos a aqui, no entanto, como disse, eu eu acompanho em parte de Vossa Excelência, né, eh, quando fala que que haverá necessidade de que haja uma comprovação objetiva, né, dados objetivos que que sejam capazes de aferir a intenção do agente. Não podemos, claro, exigir uma prova que faça penetrar nas entranhas, né, da vontade do sujeito, ah, o que ele queria realmente com o seu ato, né? Então, nesse nesse particular aspecto da tese e proposta por Vossa Excelência, eu estou acompanhando e também no tocante a questão da retroatividade de lei, né?\n\n[02:42:43] Essa retroatividade também acompanho a nossa divergência, portanto, está apenas, não é? tá centrada, não é, em que Vossa Excelência dá uma extensão maior à exigência da causa especial, da causa eh finalística, né, adicional indicada apenas, a meu sentir, para hipóteses do artigo 11. E fora dessas hipóteses, leis extravagantes, como aqui mencionei, lei de acesso à informação, Estatuto da Cidade, lei das eleições, mas sempre que encontrem simetria com hipótese do artigo 11, ofensa a princípios.\n\n[02:43:23] Então, nessa medida e e talvez um último ponto, né, é que na na tese que estou a propor digo que deva-se aceitar, não é, a o uso da expressão dolo específico, que, aliás, não foi nem prevista na 14230, né? Mas o previsto, mas o relator não usa não usa. E eu e eu e eu digo que estou na minha tese que estou a propor, estou dizendo que não vejo pecadilho em se em se manter essa essa expressão, né? Até\n\n**[02:43:57] Min. Teodoro Silva Santos (Relator):** porque se vamos consultar, por exemplo, o Supremo Tribunal Federal, é corrente lá o uso da da expressão dolo específico, né? Só uma parte, excelência, interição, só uma parte, não há no por nós temos o direito de sancionador. A lei de improbidade é o direito de sancionador administrativo. Sim. com relação ao dolo específico, e nenhuma parte o do Código Penal Brasileiro, que é o direito sancionador matriz que se aplica analogicamente, nem o Código Processo, nenhum código de direito penal através dos 349 artigos lá existente traz nenhum tipo penal que toque na expressão dolo específico. O dolo específico ele é tetado na parte geral como apenas dolo direto. Dolo direto é o dolo direto é aquele que o indivíduo quer o resultado para atingir um fim específico. Aí sim. É por isso que é a doutrina quem traz esse nome para fazer a distinção do dolo genérico que diz é o que é o dolo genérico é quem o indivíduo não quis o resultado, mas sem fim. E de maneira por isso essa dolo específico é uma é uma teoria é uma doutrina é uma teoria que não há como se confundir com o dolo genérico ou com a culpa. E por outro lado, só um detalhe esclarecedor, nós estamos tratando aqui essa mudança à luz da interpretação do do da Tema 1199 da Repercussão Geral.\n\n[02:45:22] Nós estamos tratando de uma eh de norma penal incriminadora. E quando o legislador aí a interpretação que nós estamos dando aqui ao disposit a a neste neste repetitivo é uma interpretação que ela jamais poderia ter uma leitura restritiva. Por quê? Porque se há o artigo primeiro, artigo segundo, artigo terceiro, há que haver uma contribinação, porque a própria doutrina Paulo Banovidos dizia o seguinte: \"A lei poderá até conter palavras inúteis, até ter palavras inúteis, tá certo? Mas não se pode pressupor que toda construção de uma norma seja exatamente inútil. De sorte que o ministro, o eminente ministro W aqui, quando proferiu uma sugestão e eu a acatei, ele ele e no sentido de que a a leitura restrita desconsidera a lógica própria da reforma legislativa em exame, com efeito a lei que incrimina administrativamente a sanção. E de maneira que por por outro lado a gente examina que esse dispositivo quando ele aplica no parágrafo primeiro a qualquer ato de improbidade administrativa da lei e em leis especiais ou lei a leis extravagantes, mesmo que não esteja na própria lei, mas uma lei especial, ele tem que ser interpretado, porque uma coisa é a gente eh dizer o que é o dolo e outra coisa é conceituar o dolo.\n\n[02:46:54] Quando se fala na interpretação dolo direto, nós estamos interpretando a ação do agente e nós não podemos fazer de forma objetiva, nem tampouco dispensando o devido processo legal à luz da prova produzida. O tribunal pode, o tribunal pode até não considerar, pode até dizer que não houve dolo específico através de exame de prova, mas nós aqui podemos sim, nós não podemos rezem na prova, mas nós podemos sim fazer uma interpretação e valorar a prova e considerar se houve o dolo específico ou não. Quer dizer que de maneira que Mas para fazer isso tem que haver a interpretação conforme não só com a Constituição, mas com os demais dispositivos que também diz respeito à norma penal eh sancionadora administrativa. De maneira que exatamente nosso posicionamento é esse.\n\n[02:47:49] Eu tive a preocupação de trazer especificamente dolo específico porque não há nem na legislação penal, repito, nem na legislação processual. Nós vamos, nós intérpretes da lei, obviamente Vossa Excelência sabe, foi do Ministério Público, inclusive que é do Ministério Público, no crime a gente lidar mais com dolo do que com culpa. E a interpretação nossa é da prova que nós vamos interpretar se o dolo foi específico ou se foi genérico ou se foi preterdolo ou se a ação foi praticada por negligência e imprudência ou imperícia, elemento da culpa. De maneira, por isso que eu concordo com Vossa Excelência no sentido disso aí, mas eu afirmo com toda precisão que nós aqui espancamos duas situações interessantes. Primeira, a primeira é que a lei de improbidade administrativa para mim foi um avanço, foi um avanço do constituinte no sentido de que não está tratando de uma lei para procurar criminosos. Ao contrário, a lei de improbidade administrativa sendo analisada a luz da Constituição, ela está exatamente exigindo que o administrador seja ímprobo, ou seja, pratica os da administração em e e em plena sintonia com os princípios os princípios orientador da administração pública no artigo 37 da Constituição. Agora, aqueles que fogem aqueles princípios, viola aqueles princípios e através dele pratica atos que possa causar prejuízo a si, a terceiro, ele vai ter que se enquadrar de uma das condutas incriminadoras e de maneira, porque é daí que tem essas três condutas. Foi exatamente nesse nesse diagnóstico que eu cheguei a essa conclusão e digo com toda precisão, eu jamais chegaria a essa conclusão não fosse não fosse as sugestões dos meus eminentes pares aqui presentes, inclusive o Min. Sérgio Kukina, o Min. Herman Benjamin e Min. Maria Thereza de Assis Moura, Min. Regina Helena Costa e Min. Paulo Sérgio Domingues.\n\n[02:49:48] Inclusive também conversei muito com o nosso Min. Afrânio Vilela, de maneira que eu fiz tudo para exatamente e e e enxugar essa matéria.\n\n**[02:49:58] Min. Sérgio Kukina:** Não, não. Claro, ministro, posso s intervenção.\n\n### [02:50:02] Registro Antecipado do Julgamento em Bloco (Itens 23 a 30 da Pauta de 03/12/2026)\n\n**[02:50:02] Min. Gurgel de Faria (Presidente):** Pois não. Eh, só fazer um um breve registro, eventualmente algum colega pode precisar sair e aí eu já vou eh registrar com a concordância de todos que o bloco já está julgado, tá certo? O processo do bloco e aí eu devolvo\n\n**[02:50:14] Min. Sérgio Kukina:** perfeitamente. Tá feito o registro da sessão das 14 horas. Tá. Então a palavra então é da 14, viu? Min. Teodoro Silva Santos conversar com depois do carnaval.\n\n### [02:50:26] Continuação do Tema 1397 — Debates e Pedido de Vista\n\n**[02:50:26] Min. Sérgio Kukina:** Min. Teodoro Silva Santos, né? Eu concordo com Vossa Excelência com relação à questão do debate doutrinário. Nem nem a lei penal, nem a lei de improbidade usa a expressão dolo específico, né? Isso surge na doutrina e depois a jurisprudência incorpora, né? Como falei, se formos pesquisar a jurisprudência do Supremo hoje na improbidade, em 50 acórdãos, em 40 eles vão falar de dolo específico, né? Há certas categorias jurídicas que surgem na doutrina, na na jurisprudência até tempos atrás, por exemplo, quando discutíamos a desapropriação, né, juros compensatórios. Juros compensatório não tinha em lugar nenhum escrito, né? só surge depois o decreto 3365 é alterado no seu artigo 15, né? A legislação incorporou uma praxe, um direito costumeiro, usual, enfim. Mas eh eu até fiz questão de dizer no meu voto, né, e na tese que proponho, não é, que para mim essa ideia então do dolo específico se tiver que ser acolhida e e isso também por quê? Porque na própria tese, quando foi ela afetada, a tese foi afetada nos seguintes termos: definir-se a partir da lei 14230, exige-se a comprovação do dolo específico.\n\n[02:51:46] E eu não queria deixar sem resposta nessa questão, por isso que disse dolo específico para mim eu tomo como aquele dolo que está lá no artigo primeiro, parágrafo segundo e terceiro. Agora, aquele elemento subjetivo do artigo 11, parágrafo 2º, eu preciso contextualizá-lo. Por quê? porque ele ele vai imbricado com a Convenção de Mérida. E nesse contexto, nessa interpretação sistemática, Vossa Excelência disse bem, não há palavras inúteis, né? Eu tenho que o parágrafo 2º funciona ali como uma norma de reenvio ao parágrafo primeiro. O parágrafo 2º não diz nada sobre questão de dolo. Ela só diz: \"Ó, observe-se as regras do parágrafo primeiro, né?\" E lá se diz, leis especiais também observarão, quando se tratar de ofensa a princípio, observarão exigência de demonstração do especial fim de agir, né? Mas é só nesse ponto primeiro da tese de Vossa Excelência que eu estou a divergir, entendendo então e termino aqui entendendo que eh a regra do artigo 11, parágrafo primeiro, parágrafos primeiro e segundo, embora possam dar a sensação de que essa exigência, né, de uma conduta com finalidade específica pudesse ser exigida em relação aos tipos do artigo 9º e 10, compreendo que tal não se confirma. afirma a partir da exegese feita de modo sistemático frente à Convenção de Mérida, que é objeto de atenção do artigo 11 da 8429.\n\n[02:53:19] Então, só advir de vossa excelência com relação à primeira ao primeiro item.\n\n**[02:53:24] Min. Gurgel de Faria (Presidente):** Obrigado, colega. Temporariamente aqui temporariamentei, por favor. É, presidente, temporariamente exercendo. Gostaria de seciar, Min. Herman Benjamin?\n\n**[02:53:38] Min. Herman Benjamin:** Não, nós estamos eh nós estamos em debate. Ainda não estou votando, mas eu queria aqui elogiar o voto do Min. Teodoro Silva Santos no método e na substância. no método, porque sua excelência teve o cuidado de ouvir todos nós. Aqui nós estamos numa matéria que é fundamental pro país, fazendo aquilo que Cortes Supremas e colegiados em outros países normalmente eh tem como forma de atuação. não são decisões coletivas, mas decisões colegiadas, no sentido de que nós acrescentamos, dialogamos e o relator o viu todos nós.\n\n[02:54:33] Então, este é o método que eu queria aqui eh saudar. Na essência também praticamente não há divergência, é só neste neste pequeno aspecto. E aí me ocorreu ir à convenção de Mérida, ao que eu não havia feito antes, para verificar no texto em inglês o artigo 17. E qual não foi a minha surpresa? Eu nunca vi isso acontecer em convenções interna internalizadas pelo Brasil. O texto em português não confere com o texto em inglês. E aí a dúvida que aqui eh me assola é em situação como essa, qual o texto que prevalece? Porque veja o que está dito em inglês. Eu não vou ler o texto inglês eh por inteiro, mas lá pelo meio diz: \"For his or her benefit or for the benefit of another person or entity.\" Esse ponto sumiu da tradução em português.\n\n[02:55:57] Acho, Min. Teodoro Silva Santos, que seria interessante, embora não haja uma conexão direta com o debate que nós estamos tendo aqui acerca da prevalência da nossa compreensão apenas pro artigo 11 ou para a generalidade, tanto da lei da improbidade administrativa como para o ordenamento jurídico, de nós examinarmos eh exatamente o que o que ocorreu. que se a Convenção de Mérida está é a base para o dispositivo que nós estamos debatendo aqui, como é que o texto em português não eh e olha que eu trabalho muito com o direito internacional, como todos sabem, no campo ambiental, não é?\n\n[02:56:43] praticamente em tudo nós temos convenções, nós temos declarações. Eu nunca vi um texto eh que não seja num eventualmente num preâmbulo que não tem efeito vinculativo, mas aqui nós estamos falando de dispositivo com efeito vinculativo. Então, Min. Teodoro Silva Santos, eh eu primeiro elogio Vossa Excelência no método e na substância. elogiu também a preocupação do Min. Sérgio Kukina, que é pontual, mas como eu fiquei com esta dúvida que não afeta em nada a qualidade do seu voto, nem o o começo meio em fim eh do seu voto, se os colegas me permitissem pedir vista para trazer na próxima sessão comoamos,\n\n**[02:57:38] Min. Teodoro Silva Santos (Relator):** simulamos,\n\n**[02:57:39] Min. Herman Benjamin:** não? E veja, e concordando já de antemão com tudo que o ministro eh eh Teodoro colocou no seu voto, que está magistral, queria que eh deixar isso registrado aqui. Só queria, Min. Herman Benjamin, fazer observação, né, de que me servi, claro, do texto traduzido, né, e que vai em anexo ao decreto que internalizou essa mesma Convenção de Mérida, né, é o Decreto 5.687/2006. Sim, Vossa Excelência, todos nós nos baseamos, todos nós nos baseamos no texto em português, mas a pergunta que me ocorreu agora, eu não tenho resposta.\n\n[02:58:17] Talvez aqui os especialistas em direito internacional possam nos ajudar, mas não vão poder nos ajudar agora, porque a plateia não não pode soprar eh para eh o o colegiado já a solução. Mas eu eu não eu nunca vi isso e não sei em uma situação como essa qual o texto normativo que prevalece se é o da da tradução. Eu já vi tradução ruim. Por exemplo, aqui nós jogamos praticamente todos os dias, todo em todas as sessões ou em quase todas as sessões, temas de sequestro de eh de crianças. a Convenção da Haia ali é tradução ruim, não é? A expressão sequestro, se é sequestro ou não é sequestro, etc. Aqui não. Aqui é um um uma desconformidade por omissão de uma passagem eh e fundamental para nós, embora não para decidir o tema trazido pelo pelo essa pequena divergência entre os dois os dois colegas. Então, se\n\n**[02:59:27] Min. Teodoro Silva Santos (Relator):** min, um detalhe, nós nos limitamos ao que estava nos autos, ao que foi decidido. Todos nós, nós como afetamos essa matéria, nós quando afetamos essa matéria assim o fizemos baseado baseado nos paradigmas e baseado, ou seja, os paradigmas, decisões da Primeira Seção, decisão da Segunda Seção e de maneira que o aspecto, esse aspecto com relação a o dolo que nós estamos discutindo aqui era porque a bem da verdade não foi discutido na Tema 1199 da Repercussão Geral no Supremo. E até porque eles fizeram isso absolutamente sabendo que a matéria quando de que fala de dolo, essa matéria é de é absolutamente de interpretação infraconstitucional. E Vossa Excelência, se me permite, está corretíssimo, porque o fato de estar na afetação, foi ter sido utilizado a expressão dolo específico, não nos obriga, na tese, a usar a mesma expressão, até para dizer que não é caso de dolo específico a existência do dolo que está definido na em lei, nós temos lei subsidiária, temos uma lei de improbidade administrativa, eu não necessariamente eu vou ter que buscar eh eh é documentos internacionais. A gente cita um tratado, um uma convenção internacional, às vezes exatamente para dar um reforço a uma norma positivada nossa. Mas a rigor, a rigor, o limite dos debates aqui é com relação se o a improbidade administrativa ela precede do dolo genérico ou do dolo específico que, como bem disse o Min. Sérgio Kukina, coquina é matéria de interpretação penal sancionadora que compete ao intérprete da lei. O legislador não traz isso para nós. Nós somos intérpretes da lei, é que examinamos a matéria. Portanto, eu procurei me cercar de tudo que se do limite do que foi do que foi decidido a partir a partir do momento que foi ensejou exatamente a afetação do tema. Nós estamos trabalhando em cima dos fatos que vieram afetação do tema e para definir exclusivamente se o dólar é específico ou genérico. Mais ou menos isso, entendeu? Mais ou menos isso.\n\n**[03:01:50] Min. Herman Benjamin:** O voto de Vossa Excelência está escorreito porque Vossa Excelência cita o o artigo 11, parágrafo primeiro e parágrafo 2º e e deixa muito claro lá que quem está faz a menção à convenção eh de Mérida, que é a Convenção das Nações Unidas contra a Corrupção, é o parágrafo primeiro do artigo 11. Então, não há nenhuma ressalva a eh ao voto de Vossa Excelência, é simplesmente porque ao consultar o texto em na no original, me deparei com essa situação inusitada que eu nunca vi, não é em 20 anos do STJ, eu nunca vi desde que me formei e na faculdade de\n\n**[03:02:32] Min. Gurgel de Faria (Presidente):** direito. Então precisa dizer o tempo, como\n\n**[03:02:36] Min. Herman Benjamin:** aí não precisa dizer o tempo, você falou o tempo que a fala, ó. Não, aqui no STJ eu falo o tempo, mas eu não comemoro o tempo. São 20 anos de STJ. Eu não comemoro 1, 2, 3, 4, como sabe, né? Eu mencionei os 20 anos apenas para dramatizar um pouco. Eh, eh, senhor presidente, eu ratifico meu voto por eh Vossa Excelência que comando Chabate, fica à vontade. Eu ratifico meu voto. Agradeço mais uma vez a colaboração de todos que que exatamente trouxeram os trouxeram elementos muito importantes\n\n**[03:03:13] Min. Teodoro Silva Santos (Relator):** para formação dessa nossa opinião colegiada e de maneira que eu ratifico meu voto in totum. Perfeito, ministro\n\n**[03:03:22] Min. Gurgel de Faria (Presidente):** Teodoro. Eh, o Min. Sérgio Kukina então apresentou um voto vista eh parcialmente divergente, Vossa Excelência, e o Min. Herman Benjamin agora então pede vista e acredito que\n\n**[03:03:34] Min. Herman Benjamin:** Mas eu vou trazer na próxima sessão, eu só vou tirar essa dúvida para mim mesmo.\n\n**[03:03:37] Min. Gurgel de Faria (Presidente):** Eu quero é uma vista antecipada e aí eu indago se todos os demais irão aguardar.\n\n**[03:03:43] Min. Maria Thereza de Assis Moura:** Senhor presidente, eu aguardo. Eu só tenho, falei ao Min. Teodoro Silva Santos lendo mais uma vez aqui a proposta de tese dele, tendo em vista a recente decisão do Supremo Tribunal Federal no tema 309, eh aqui no item três, as alterações introduzidas pela lei 14230 no elemento subjetivo aplicam-se aos processos relativos a atos anteriores à sua vigência, em que não haja condenação transitada em julgado. da entrada em vigor da lei, que foi assim que o Supremo deliberou, só era já tá na lei, né? Essa matéria não foi o tema agora decidido no Supremo.\n\n[03:04:22] Sim. Nessa interpretação última que ele diz que eh inclusive não se aplica trânsito em julgado nem no nem no nas normas eh eh eh eh eh culposas que a própria lei já lançou. E agora ele diz que só se aplica, só se aplica a retroatividade nos processos que não foram alcançados ou por trânsito em julgado ou já se encontra em fase de execução até a entrada em vigor da lei, né, que eles ex tranquilo. E eu falei que exatamente isso a gente acrescenta, tranquilo. É apenas para dar uma mas fica mais amarrado.\n\n[03:04:55] Exato.\n\n**[03:04:56] Min. Gurgel de Faria (Presidente):** Perfeito. O Min. Afrânio Vilela gostaria de se pronunciar, ministro.\n\n**[03:05:01] Min. Afrânio Vilela:** Senhor presidente, mineiro não laça boi com imbira, não pula em gás seco, não põe a mão na com buca e sempre espera um pedido de vista.\n\n**[03:05:10] Min. Gurgel de Faria (Presidente):** Então, pronto. Vamos lá.\n\n**[03:05:11] Min. Regina Helena Costa:** Ministro, posso? Eu só queria registrar que eu tenho um voto vista no sistema, mas eu não vou apresentar. Voto vogal. É, eu não vou apresentar, tá? Eu vou aguardar. Eu ia apresentar, mas não vou não vou apresentar.\n\n**[03:05:23] Min. Gurgel de Faria (Presidente):** Então vamos todos aguardar. E eu queria\n\n**[03:05:25] Min. Regina Helena Costa:** Também, se me permite, mais uma última observação. Eu estou acompanhando também o relator pois na nos aplicação da das teses aos casos concretos. Eu tinha uma dúvida e que eh pus num num voto em relação ao processo de Minas Gerais, ministro eh eh Afrânio, mas fui ler melhor e estou acompanhando em relação a isso. Portanto, eh não é para para nenhuma dúvida sobre a aplicação das teses ao aos casos concretos também, tá?\n\n**[03:06:00] Min. Gurgel de Faria (Presidente):** Perfeito. Então, reiterando que fica o Min. Herman Benjamin com vista e aí por óbvios, por óbvio, como é a segunda, a vista é coletiva. Tá bom? Vamos agora,\n\n### [03:06:12] Abertura da Sessão Ordinária das 14h (03/12/2026), Ata, Bloco, Adiamentos e Retiradas de Pauta\n\n**[03:06:12] Min. Gurgel de Faria (Presidente):** finalmente abrir a sessão das 14 horas. O bloco já foi, no caso, anunciado, a ata já foi, no caso, eh, distribuída para todos. Não observação, então, considero aprovada e passo a palavra para a Dra. Mariana indicar feitos que serão adiados ou retirados de pauta.\n\n**[03:06:34] Dra. Mariana (Secretária):** Adiados pelo senhor Min. Paulo Sérgio Domingues, o EREsp 2.152.055 de São Paulo. Pelo senhor Min. Marco Aurélio Bellizze, voto-vista na Ação Rescisória 7.416/DF; relator do senhor Min. Herman Benjamin, Mandado de Segurança 32.229 do DF; retirados de pauta, de autoria do senhor Min. Francisco Falcão, REsp 2.228.998, agravo interno na ação rescisória 6368 e ação rescisória 7793 da Bahia.\n\n**[03:07:10] Min. Teodoro Silva Santos:** Pois não, ministro. conversar acerca desse processo com a eminente Min. Maria Thereza de Assis Moura e para eh eh aplicando aqui o princípio da instrumentalidade das formas, da celeridade, eu troquei uma certa ideia com ela, eu prefiro retirá-lo de pauta, certo? Esse primeiro que seria julga que eu ia anunciar agora é isso, só para ficar claro. Então os embargos na Ação Rescisória 2.702, exatamente, é 2702 de Minas Gerais. Então, Dra. Gabriela, ele tá retirado de pauta, tá? Obrigado.\n\n**[03:07:42] Dra. Mariana (Secretária):** E de relatoria do senhor Min. Paulo Sérgio Domingues, agravo interno nos EREsp 1.428.953 da Bahia.\n\n**[03:07:50] Min. Gurgel de Faria (Presidente):** Eh, eu então vou para o feito seguinte. Convido o Dr. Vicente Cândido e o Dr. Cleilton de Paiva Lima, que vão falar pela parte impetrante, o senhor Isaac Ramiro Bentes. E aí os ilustres advogados já podem vir para a tribuna. E\n\n### [03:08:08] MS 32.224/DF (Item 4 da Pauta) e Organização da Pauta com Anúncio Antecipado de Adiamentos\n\n**[03:08:08] Min. Gurgel de Faria (Presidente):** aí então eu apregou o mandado de segurança 32.224 do Distrito Federal eh da relatoria do Min. Sérgio Kukina.\n\n**[03:08:21] Min. Paulo Sérgio Domingues:** Posso falar só umação? Pois não, ministro Paulo. Eu retirei de pauta aqui também outros casos aqui. O EREsp 1428953 da Bahia. apenas para deixar registrado que eu recebi as partes que manifestaram interesse na realização do acordo. Ele já está aqui nos julgados, né? Só para mencionar isso aqui.\n\n**[03:08:40] Min. Gurgel de Faria (Presidente):** Ah, então obrigado. Já, já. Perfeito. Tá ótimo. Dr. Cleilton, Dr. Vicente Cândido que viria também, só o senhor que vai falar? Só eu, meu, senhor presidente, é porque pelo registro aqui inicial tava também o Dr. Vicente, mas por favor,\n\n**[03:09:01] Min. Herman Benjamin:** pois não. Com essa primeira sustentação da pauta eh das 14 horas, eh eu vejo que nós temos aqui eh pauta das 14, nós nós temos listadas ali listados três, seis sete processos com sustentação oral. Com sustentação, não é? Eu indago de Vossa Excelência e confio na prudência de Vossa Excelência, senão seria melhor já alertar paraas doutoras e doutores advogados eh os acerca dos processos que nós não teremos condições eh de examinar aqui. E também acho que se vamos dar preferência às sustentações orais, não vamos poder examinar os votos vista.\n\n**[03:09:51] Min. Gurgel de Faria (Presidente):** Perfeito, Min. Herman Benjamin. Eu então antes de passar a palavra ao ilustre advogado, eu indago aos meus eminentes pares se podemos programar para irmos até às 18 horas, que é o horário regulamentar. E isso com as 18 horas a previsão é de julgarmos quatro processos. Assim, talvez não dê para ser os quatro, mas Uhum. Então posso eh os que vierem e não vou dizer, não vou poder garantir que a gente vá porque depender de debates, mas a ideia é que então eu vou pedir para a Dra. Mariana indicar a partir desse quinto processo aqui, então ficarão adiados para a próxima sessão. Dra.\n\n[03:10:36] Mariana vai indicar,\n\n**[03:10:37] Min. Herman Benjamin:** não indicar os que nós vamos tentar julgar, não é isso?\n\n**[03:10:41] Min. Gurgel de Faria (Presidente):** E na verdade a indicação sempre é do adiamento, Min. Herman Benjamin. Aí os demais ficam, porque a gente sempre faz a indicação dos adiamentos. É lógico que e e eh e eh os demais a gente\n\n**[03:10:53] Min. Herman Benjamin:** é que é um número tão grande,\n\n**[03:10:55] Min. Gurgel de Faria (Presidente):** não, não é tão grande não. Eh, por favor, e eu vou deixar suspens\n\n**[03:11:01] Min. Herman Benjamin:** pode, mas mas vamos é mas vamos indicar os processos que não poderão ser julgados hoje.\n\n**[03:11:06] Min. Gurgel de Faria (Presidente):** Vossa Excelência é o presidente. Eu eu pois pois não, ministro Ros.\n\n**[03:11:10] Dra. Mariana (Secretária):** Agravo interno nos embargos de declaração nos EREsp 1.882.561 de Alagoas, Ação Rescisória 7.525 do DF, EREsp 2.134.586 do Rio Grande do Sul. Os votos-vista: PUIL 5.696, agravos internos nos EREsp 1.896.035 da Bahia, os EREsp 2.182.950 e 2.215.482, e destaques também: agravo interno no Conflito de Competência 209.462 e EREsp 1.708.660.\n\n**[03:12:01] Min. Gurgel de Faria (Presidente):** Pois não. Então, retomando ao mandado de segurança 32224, indago ao ilustre advogado se dispensa a leitura do relatório, pois não. Então, a palavra tá com Vossa Excelência por até 15 minutos nos termos regimentais.\n\n**[03:12:15] Dr. Cleilton de Paiva Lima (Advogado — Impetrante):** Perfeito, presidente. Agradeço a oportunidade de estar aqui, eh, ilustríssimo senhor presidente, excelentíssimo senhor presidente, na pessoa de quem cumprimenta os demais ministros e ministras dessa sessão. Excelentíssimo senhor relator, Min. Sérgio Kukina, muito boa tarde. Dado o avançar do tempo e também o volumoso trabalho que temos pela frente ainda, eu vou tentar ser breve, o presidente mandado de segurança, presidente, ele trata de vergastar um ato do ministro advogado geral da união, que naquela oportunidade ele inadmitiu, ele não conheceu de um pedido de revisão de PAD que foi instaurado e sob a sua ótica ele justifica que não estariam presentes os pressupostos do artigo 174 da lei 8112, quais sejam o fato novo estaria ausente e, portanto, não estaria autorizada a instauração de um processo revisional, eh, assim como também o artigo 176 seguinte do mesmo diploma legal, porque justificou se tratar de mera irresignação e, portanto, não estaria autorizada a instalação. E aqui, senhor presidente, eu vou me permitir fazer só um breve apanhado do caso para que a gente seja mais contextualizado acerca de de toda a celeuma. O processo ele se inaugura, o caso ele se inaugura lá em 2017, quando foi noticiada uma delação premiada de um executivo da JBS e naquela oportunidade teria ele contratado um escritório de advocacia para promover um parecer jurídico tributário. Só que esse essa contratação ela teria se dado de forma simulada, que é que seria o objeto, na verdade de lavagem de dinheiro.\n\n[03:13:42] ocorre que a partir dessa dessas notícias foi instal foi instaurado o PAD no âmbito da AGU e em 2022 esse PAD chegou à conclusão com a demissão de um servidor procurador da Fazenda Nacional com a acusação de que ele teria feito advocacia privada, mas sobretudo o que dava aso paraa demissão seria a simulação em si, que ele teria auferido essa vantagem ilícita em benefício próprio e celebrando esses negócio jurídico simulado com aquela parte. E aí, excelências, com o avançar do processo do inquérito em 2024, supervenientemente a 2022, quando a demissão aconteceu, o Ministério Público peticionou no inquérito no Supremo Tribunal Federal, onde ele mesmo reconheceu que não tinha logrado êxito em demonstrar que naquela oportunidade teria acontecido a simulação ou não.\n\n[03:14:30] Essa decisão, esse posicionamento também foi adotado pelo Min. Fachin, que determinou o arquivamento e nas palavras dele foram: \"Não ficou demonstrado, não foi possível a demonstração de que o negócio jurídico simulado teria sido celebrado dessa maneira\". Dito isto, levamos até a advocacia geral da União essa notícia de que teria sido eh arquivado supervenientemente o inquérito e, portanto, estaria justificado a instauração do processo revisional. e fomos surpreendidos com essa decisão. E aqui mora a nossa resignação de verdade, né, onde nós refutamos o ato do advogado geral da União. Por quê? Porque quando o advogado geral da união ele substancia o ato dele somente em inadmitir esse esse processo revisional com base não ter alegado o fato novo, ele ignora a segunda parte do artigo 174 que diz respeito às circunstâncias que venham ou tenham uma capacidade aptidão de declarar a inocência daquele acusado ou que declarem a inaplicabilidade daquela pena. Portanto, estaria sendo ignorada a segunda parte do artigo, assim como o artigo 176, ele também fala que sim, a mera irresignação contra aquela demissão não seria apta a inaugurar um processo revisional. Entretanto, se houver circunstâncias, elementos novos que não tenham sido analisados na época do PAD originário, deve ser instaurado o processo revisional.\n\n[03:15:52] E aí, seguindo esta lógica, a advocacia geral da União, ela invoca aqui neste mandado de segurança a súmula 655 para dizer que esse egrégio STJ não pode se debruçar sobre a matéria, tendo em vista que no mérito administrativo estaria esse STJ afastado. Mas a mesma súmula, ela também afirma que sim, sobre mérito administrativo não se pode debruçar, mas sobre a violação ao procedimento pode-se e é exatamente o que nós pedimos: se inadmite, meramente por não haver fato novo a ser analisado, se estamos deixando de instaurar um processo revisional direito daquele, mesmo tendo circunstância superveniente no Supremo Tribunal Federal, mesmo tendo posicionamento do do do Ministério Público em relação a não ser possível demonstrar que a simulação teria acontecido. E a gente fulmina de de vez o direito do impetrante de ter um processo devido processo legal administrativo, ampla defesa, enfim, todos os direitos inerentes ao seu cargo. Ou seja, o Ministério Público chegou à conclusão de que não foi possível demonstrar a, mais uma vez sendo redundante e assim peço desculpas, não foi possível demonstrar que houve a simulação, portanto não seria instaurado nenhuma denúncia, mas a advocacia do geral da união, ela tem a espinha dorsal nessa mesma simulação para aplicar a pena mais gravosa da lei 8112, que é a demissão. São essas excelências, de maneira muito objetiva, as razões que a gente sustenta para que seja concedida a segurança e esperamos que que seja deferida.\n\n**[03:17:27] Min. Gurgel de Faria (Presidente):** Pois não, agradeço a objetividade na sua exposição e passo a palavra de imediato ao relator, Min. Sérgio Kukina, eh, registrando que não há destaque, ministro.\n\n**[03:17:38] Min. Sérgio Kukina (Relator):** Pois não. Eh, eu quero de início cumprimentar, né, o Dr. Cleilton, não é? Acho que estivemos no gabinete, inclusive, nem esteve em visita ao gabinete a ouvi atentamente, examinei o os argumentos todos trazidos com muita atenção, né, como a Vossa Excelência bem pontuou, né, caso de pedido de revisão indeferido na administração, né, no âmbito de um processo administrativo que resultou na demissão do do impetrante, dos quadros da procuradoria da fazenda nacional. né? Eh, eu no exame que fiz, no entanto aqui rogando todas as vênas ao Dr. Cleilton, né, pela consistência da argumentação, mas estou entendendo eh no sentido contrário e e trago aqui de forma sintética, até pelo adiantado, né, também a o quanto consta da ementa que apresentei aos pares. Digo, a revisão do processo administrativo disciplinar, embora admissível a qualquer tempo, pressupõe a apresentação de fatos novos ou circunstâncias desconhecidas à época do julgamento, suscetíveis de justificar a inocência do servidor ou a inadequação da penalidade aplicada, nos exatos termos do artigo 174 da Lei 8112.\n\n[03:19:05] Dois. O requerimento revisional pode ser indeferido administrativamente em juízo prévio de admissibilidade, na forma do artigo 177 da mesma 8112, quando os elementos apresentados não ostentarem caráter materialmente inovador, não se prestando a revisão à rediscussão de provas, fundamentos jurídicos e teses defensivas já apreciadas no processo disciplinar. Três, o parecer do Ministério Público Federal, pela ausência de justa causa para o oferecimento de denúncia e a subsequente decisão judicial de arquivamento do inquérito não constituem fatos novos aptos a autorizar a revisão disciplinar. A superveniência desses pronunciamentos, quando restritos à valoração jurídica de circunstâncias fáticas pré-existentes, não se confunde com a revelação de fatos materialmente inéditos. revelando ao invés o tão só propósito de ver discutida sob nova perspectiva jurídica o mesmo contexto fático probatório já examinado e decidido pela administração. Quatro. Em virtude da independência entre as instâncias penal e administrativa, o juízo de insuficiência probatória para o oferecimento de denúncia e o consequente arquivamento do inquérito policial não vinculam à administração, tampouco afastam a responsabilidade disciplinar do servidor, sobretudo quanto a penalidade aplicada se apoia em conjunto probatório autônomo, autônomo, não invalidado por decisão judicial. Se a absolvição eh se a absolvição criminal por insuficiência de provas não repercute na esfera administrativa, com maior razão não produzirá esse mesmo efeito o mero arquivamento de investigação criminal.\n\n[03:20:57] Seis. distinguem-se da hipótese precedentes em que a revisão disciplinar foi admitida em decorrência de decisões judiciais definitivas, as quais tenham reconhecido a ilicitude das provas utilizadas no procedimento administrativo ou hajam afastado pressupostos materiais da responsabilização, circunstâncias não verificadas no caso. Conclui então pela denegação da segurança. Como voto, senhor presidente?\n\n**[03:21:25] Min. Gurgel de Faria (Presidente):** Pois não, não há nenhum destaque no sistema. De maneira que eu já proclamo, a sessão a unanimidade denegou a segurança e julgou prejudicado o agravo interno de folhas 742/752, nos termos do voto do relator. Eu agradeço ao Dr. Cleilton a participação\n\n### [03:21:43] EREsp 1.882.358/PE (Item 6 da Pauta) — Sustentações Orais e Julgamento\n\n**[03:21:43] Min. Gurgel de Faria (Presidente):** e já vou convidando a Dra. Rebeca Santa Cruz e o Dr. André Fonseca para que possam se dirigir à tribuna enquanto eu vou no caso apregoando feito que é da relatoria da Min. Regina Helena Costa. São os embargos em recurso especial 1.882.358 358 de Pernambuco. Eu indago aos ilustres advogados se dispensam a leitura do relatório. A leitura do relatório tá dispensada. Então eu vou pedir inicialmente, pela metodologia que adotamos que a Dra. Rebeca, no caso, venha a fazer a sua sustentação oral e depois, se houver necessidade, a gente vai ouvir o Dr.\n\n[03:22:34] André. Mas inicialmente, Dra. Rebeca, representando a parte embargada, o INSS. Por favor, Vossa Excelência tem a palavra nos termos regimentais por até 15 minutos.\n\n**[03:22:46] Dra. Rebeca Santa Cruz (Procuradora Federal — INSS):** Senhor presidente, senhora ministra relatora Regina Helena, eh na pessoa de quem cumprimento os demais integrantes dessa sessão, eu falo hoje aqui em nome da Procuradoria Geral Federal, representando o INSS, que figura como embargado no presente recurso. Permitam-me inicialmente registrar a alegria e a satisfação de estar aqui pela primeira vez ocupando a tribuna desta corte. Inclusive, é uma feliz coincidência, porque hoje é meu aniversário, o que faz esse esse momento se tornar ainda mais significativo e especial.\n\n[03:23:19] E pois bem, excelências, eu tô a eh a o INS INSS aqui hoje vem prestigiar o acordão que foi proferido pela Segunda Turma de relatoria do Min. Francisco Falcão, eh no qual foi decidido a manutenção de um bloqueio que visava garantir o resultado útil. de uma ação rescisória que na época ainda estava em curso. Foi um acórdão preferido, proferido em 202 e posteriormente essa ação rescisória veio transitar em julgado em 2024. Inclusive, esse isso é um elemento novo que precisa ser considerado.\n\n[03:23:58] Eh, e a gente tá discutindo aqui uma relevante questão jurídica que vai orientar a jurisprudência dessa Corte eh, sobre a os o efeito das ações rescisórias que desconstituem condenações do INSS ao pagamento de valores que depois vieram a se revelar indevidos. E justamente por isso eu peço cautela de Vossas Excelências, porque este caso tem fatos muito particulares que precisam ser levados em consideração. Eh, a gente tá tratando aqui de uma revisão de uma aposentadoria de ex combatente. O cálculo foi feito por uma tabela do sindicato. O cálculo foi feito lá em 2008 por uma tabela do sindicato que traziam dados incorretos e um benefício que deveria ter sido concedido. Isso é um benefício que é é bem superior ao teto do RGPS, né, que é aquele da aposentadoria do ex combatente. Eem um benefício que deveria ter sido concedido no valor pouco mais de R$ 2.000, foi concedido no valor de R$ 14.000, o que gerou um atrasado enorme eh eem um precatório do de mais de R$ 2 milhões de reais.\n\n[03:25:05] O o INSS apontou esse erro nos embargos à execução, que foram inclusive acolhidos no primeiro momento pelo juízo da execução, sendo que esse julgamento ele foi revertido pelo Tribunal Regional Federal da Quinta Região por uma questão processual de de preclusão. Não ficou debatido se os valores eram devidos ou indevidos, porque isso não se discute. Os valores eram claramente indevidos. Inclusive o exequente deveria restituir a a execução de negativa, então, eh, era uma execução zero, não tinha não tinha nada a pagar.\n\n[03:25:43] Eh, esse acordo, como eu falei, transitou em julgado, né, agora em 2024, não, o acordo da rescisória. Mas assim, o esses embargos, a execução assim que que transit estar em julgado, o INSS agiu diligentemente eh ajuizando uma ação rescisória 3 meses depois do trânsito emjulgado. E nessa ação rescisória, o INSS pediu a suspensão do levantamento do precatório que estava para ocorrer e, infelizmente, a antecipação de tutela não foi concedida e o levantamento ocorreu poucos meses depois da da contestação apresentada pelo segurado. Eh, o levantamento ocorreu, eh, a rescisória foi julgada procedente, tran julgado, né, como eu disse.\n\n[03:26:32] E depois do levantamento desse precatório, o segurado veio a falecer e o valor que inicialmente tinha uma natureza de verba alimentar, eh, o INSS entende que deixou de ter porque ele passou a integrar o inventário, né, o que restou, né, passou a integrar o inventário do segurado. Eh, e não estamos falando aqui claramente de devolução de verbas de subsistência recebida aos poucos, ao longo de anos e que depois, depois de muito tempo, INSS veio, a juizou ação rescisória e tá pedindo a devolução dos valores de substância. Não é isso. A gente tá falando aqui de valores levantados depois de uma contestação de uma ação rescisória, que o erro do cálculo já estava muito claro, não se discutia que o erro, que o cálculo estava errado, o INSS não devia nada.\n\n[03:27:24] A execução, como eu disse, era negativa e esse valor, esse montante passou a integrar a o inventário. Então, os fundamentos da irrepetibilidade, do acordo paradigma, eles simplesmente não estão presentes aqui, né? A gente não tem como falar de proteção, de subsistência e nem de confiança legítima. E confiamos nem de boa fé. O debate da boa fé não foi trazido em momento algum, mas eh o segurado sabia claramente que aqueles valores eram indevidos. quando do levantamento precatório. Então, o INSS pede aqui, em primeiro lugar, o conhecimento dos embargos pela falta de similitude fático jurídica com o único paradigma remanescente.\n\n[03:28:04] Eh, a similitude, ela não pode ser extraída apenas pelo fato comum de estarmos aqui diante de uma decisão, uma discussão de um efeito de uma decisão judicial rescindida. Como eu mostrei aqui, existem fatos peculiares que precisam ser levados em consideração. E no paradigma, o INSS ele descontou os valores na condição de empregador, tá? No acordo um paradigma. Com base no artigo 46 da lei 8112, os valores recebidos por força do título rescindido foram descontados depois pela pelo INSS no eu tô me referindo aqui ao acordão paradigma. E o INSS fez isso 3 anos 13 anos depois do precatório e 6 anos depois da rescisória ter produzido seus efeitos. Então assim, nada tem a ver com o que a gente tá julgando, a gente tá debruçada aqui hoje. A gente tá falando de de um de uma ação rescisória que foi ajuizada muito rapidamente e de levantamento de valores que hoje integram o inventário e que no quando levantamento o segurado já sabia que era indevido. Então, eh o argumento da irrepetibilidade dos valores de verba alimentar de da da natureza pré OK, o o a verba eh tem natureza. O precatório original tinha natureza alimentar por se tratar de verba previdenciária. Mas a partir do momento em que isso vira herança, a gente cai por terra o argumento da da verba alimentar e da e da proteção que a gente precisa dar a verba alimentar.\n\n[03:29:35] Eh, e o acordo embargado, ele se apoiou no efeito imediato da rescisão sobre execução vinculada e no dever de ressarcimento do artigo 776 do CPC. O artigo 776 do CPC traz a obrigação do exequente restituir, né, os valores que eh se ocorreu a a se o título que embasou a obrigação deixar de existir. Então, se a gente simplesmente negar vigência aqui ao artigo 776, a gente vai ficar com a rescisória sem qualquer efeito prático. Eh, e o e a incidência do artigo 776 não foi analisada no acordo paradigma. é outro elemento também que afasta a similitude, ou seja, as vias de ressarcimento foram distintas e a discussão jurídica também.\n\n[03:30:26] Então, os fatos são peculiares e o que o INSS vem pedir primeiramente é a o não conhecimento dos embargos de divergência por falta de similitude fáticojurídica entre os acordos paradigma e o presente caso. Mas caso não conhecido os presentes embargos neste ponto da da questão do do e e que seja adentrado no mérito, né? Eh, o que sinceramente o INSS não espera, mas o mérito, o julgamento precisa levar em consideração de que não havia confiança legítima protegida nesse caso, né? O erro no nos cálculos não foi descoberto depois do pagamento. O erro dos nos cálculos era muito claro desde antes. E aqui a gente precisa fazer um paralelo com as razões de decidir o tema 69. Eu não quero, lógico que o tema 692 decidiu eh a questão da da irrepetibilidade em caso de decisão precária, mas lá se apoiou no fundamento da confiança legítima. E aqui a gente tem a a gente precisa analisar a questão da falta de confiança legítima. O segurado ele não podia fazer crer, não não era dado ele a fazer crer que o os o o esse levantamento de valores não poderia ser revertido via essa rescisória que já estava em curso, já estava ajuizada.\n\n[03:31:40] eh uma tese genérica nesse caso de que não é cabível a restituição do que foi recebido com base em um título, depois rescindido apenas por esse argumento das verbas de natureza alimentar, esvaziaria a utilidade prática da ação rescisória e deixaria sem aplicação o artigo 776 do CPC. Eh, me encaminho pro fechamento. O INSS pede o não conhecimento dos embargos de divergência por falta de similitude fática e jurídica ou sucessivamente a sua rejeição, mantendo o acórdão na Segunda Turma. garantindo a restituição dos valores que foram levantados após o ajustamento da da ação rescisória. Muito obrigada, excelências, pela atenção.\n\n**[03:32:17] Min. Gurgel de Faria (Presidente):** Pois não, Dra. Rebeca. Eu passo a palavra para a Min. Regina Helena Costa, eh, que no caso também aqui eu faço o registro de que não houve qualquer destaque pelos colegas.\n\n**[03:32:27] Min. Regina Helena Costa (Relatora):** Pois não, Min. Gurgel de Faria. Quero cumprimentar a senhora então duplamente pela sustentação e pelo aniversário, já que não é todo dia que temos um aniversariante na tribuna. Eh, então, presidente, já que não há não há destaques, eu vou apenas fazer uma primeira observação e depois vou me limitar à leitura da ema. A observação que faço em função do que a senhora sustentou é de que eu estou eu estou aqui ratificando a minha decisão de de admissibilidade, não é, por entender que o o os embargos de divergência são são admissíveis, não é? Então, eu tô ratificando aqui, portanto, eh aquela decisão que eu já havia já havia eh proferido, né, no sentido de que eh fica claro aqui para mim de que da demonstrada na forma preconizada pelos artigos 1043 do CPC e 266 e seguintes do regimento interno, adoção de entendimentos divergentes por órgãos fracionários dessa Primeira Seção acerca da questão jurídica. Então, a admissibilidade eh me parece clara. E com relação então ao mérito, eu vou me limitar à leitura da ementa. Aqui nós temos embargo de divergência opostos contracórdão da Segunda Turma para dirimir divergência entre os órgãos fracionários da Primeira Seção quanto à necessidade de o segurado devolver valores de benefício recebidos por força de decisão judicial transitada em julgado, posteriormente desconstituída em ação rescisória. O que toca a devolução da quantia paga título de benefício de caráter alimentar por força e decisão judicial trasar julgado, impõe-se reconhecer que a época do pagamento e do levantamento não se tratava de satisfação de crédito indevido, mas de prestação amparada por título judicial dotado de definitividade.\n\n[03:34:10] A causa jurídica daquele pagamento foi a ordem judicial válida, então existente, posteriormente desconstituída, apenas em sede de rescisória, quando os valores já haviam sido incorporados à esfera patrimonial do beneficiário e, por sua natureza alimentar, presumidamente consumidos para a subsistência. O acórdão ao embargado contrariou o entendimento pacificado nesta corte, segundo o qual é incabível a devolução de valores percebidos por servidor público ou segurado de boa fé decorrente de decisão transitada em julgado, ainda que posteriormente rescindidos eh ainda que posteriormente e rescindidos. Só, só um minuto aqui. Isso. Rescindidos, ainda que posteriormente rescindida.\n\n[03:34:54] precedentes da primeira e da segunda turmas considerados um, a boa fé do segurado e a presunção de definitividade da ordem judicial que amparou o pagamento do precatório. Dois, o caráter alimentar das prestações em questão. E três, o fato incontrovam levantados antes da desconstituição do título executivo pela ação rescisória, deve-se concluir pela inviabilidade da repetição das quantias já pagas e levantadas sob a então definitiva. Então, é com base nessas razões, resumidamente, senhor presidente, meus colegas, que eu estou que estou provendo os embargos de divergência para negar provimento ao recurso especial.\n\n[03:35:34] Obrigado.\n\n**[03:35:35] Min. Gurgel de Faria (Presidente):** Pois não. Eh, como eu já havia anunciado e a própria relatora também confirmou, não há nenhum destaque. Indaga ao Dr. André se no caso dispensa a sua sustentação. Então eu vou proclamar eh a sessão a unanimidade eh deu provimento aos embargos de divergência nos para negar provimento ao recurso especial nos termos do voto da relatora. Eu agradeço aos ilustres advogados e também dos cumprimentos que já foram feitos pela Min. Regina Helena Costa pelo seu aniversário.\n\n**[03:36:07] Dra. Rebeca Santa Cruz (Procuradora Federal — INSS):** Obrigada, excelência.\n\n**[03:36:08] Min. Gurgel de Faria (Presidente):** Obrigado. E agora eu passo a presidência para o Min. Paulo Sérgio Domingues para eh no caso, eh, conduzir o julgamento dos dois, não só do do próximo, mas dos dois próximos feitos que são da minha relatoria.\n\n### [03:36:29] EREsp 1.988.295/SP (Item 7 da Pauta) — Sustentações Orais e Julgamento\n\n**[03:36:29] Min. Paulo Sérgio Domingues (Presidente em exercício):** Então, presidente, ô, agora sou eu, né? O EREsp 1.988.295. Chamo este EREsp 1988, o Dr. Leandro Aguiar Piccino, pela embargante Segurança e Vigilância Sudeste e o Dr. Leonardo Quintas Furtado pelo embargado Fazenda Nacional. Boa tarde.\n\n**[03:37:03] Dr. Leandro Aguiar Piccino (Advogado — Embargante):** Boa tarde, senhor presidente.\n\n**[03:37:06] Min. Paulo Sérgio Domingues (Presidente em exercício):** Dr. Leonardo também está presente por videoconferência. Indago se os doutores dispensam a leitura do relatório. Perfeitamente. Muito bem. Então eu de imediato passo a palavra ao Dr. Leandro Aguiar Piccino pelo prazo regimental.\n\n**[03:37:22] Dr. Leandro Aguiar Piccino (Advogado — Embargante):** Eh, muito boa tarde, senhor presidente. Boa tarde, senhor ministro relator, senhoras ministras, senhores ministros, subprocurador geral, advogados aqui presentes, os serventuários. Eh, essa causa é uma causa sobejamente conhecida da sessão, né? Eh, trata-se na origem de uma ação rescisória eh fundada no então artigo 485, inciso 5 do CPC de 73, né, por violação eh a literal disposição de lei, em que a União pretende desconstituir um acórdão de 2004 do TRF da terceira região que garantiu a isenção da COFINS a a embargante, eh, sob o argumento de que a lei ordinária posterior, à lei complementar não poderia ter revogado aquela isenção.\n\n[03:38:35] Como dito no início, é uma matéria eh muito conhecida aqui da sessão. A nossa ponderação é no sentido de que eh o acórdão rescindendo é de 2004. O tema 71 do STF é de 2008, quatro, portanto, 4 anos após o acordam rescindendo. Então, na visão do embargante, eh se aplica o tema 136 do STF. bem como a súmula 343, súmula esta que eh tem campo de incidência próprio nas rescisórias eh ajuizadas por violação a a a literal dispositivo de lei, né? Aqui vale ressaltar que a rescisória ela foi julgada procedente por violação literal ao artigo 56 da Lei 9430.\n\n[03:39:42] Muito bem. O acórdão embargado, eh, ele negou o provimento ao recurso especial, sustentando que na ADC número um, eh, eh, já havia uma manifestação do Supremo Tribunal Federal, no sentido de que a Lei Complementar 70, ela possuía a natureza de uma lei ordinária, né? Eh, e aí, com todo respeito, eh, nós divergimos dessa dessa observação. Eh, primeiro porque na ADC número um, ela se limitou a declarar a constitucionalidade de alguns artigos da lei complementar, mas ela não se manifestou sobre a natureza jurídica daquela lei.\n\n[03:40:32] Aliás, eh, se o tema 71 surgiu em 2008, foi justamente porque a ADC número um não tratou do tema. Então, a o tema 71 é a prova concreta de que a ADC1 não tratou em hipótese alguma da da questão da natureza da lei. Eh, o ministro Carlos Veloso, ao negar uma medida cautelar numa numa reclamação número 2475, ele ele indeferiu a medida cautelar com o registro de que houve um obiter dictum do relator por ocasião do julgamento da ADC número 1, né? Mas ele negou a medida cautelar. E em 2007 o plenário do Supremo negou provimento ao agravo da União contra a decisão do Min. Carlos Velloso. Então não há dúvidas de que a DC número um não tratou da natureza eh da natureza jurídica dessa lei complementar. Eh, aliás, eh, na Segunda Turma, né, eh, a decisão foi mantida, a decisão do TRF foi mantida por maioria, vencido o Min. Teodoro Silva Santos, que na ocasião justamente examinou essa questão do conteúdo da ADC número um, para, eh, firmar a posição de que não havia a época do acordão rescindente tendo nenhuma jurisprudência fixada pelo Supremo Tribunal Federal. Ao contrário, aqui no no âmbito do STJ existia a súmula 276 do STJ, que tinha aqui eh a lei ordinária não poderia revogar a isenção concedida pela lei complementar. E no âmbito do Supremo Tribunal Federal, eh, por ocasião do julgamento do tema 71, eh o próprio ministro Ricardo Lewandowski fez questão de registrar que no que no Supremo sistematicamente se considerava eh que o esse conflito de lei era uma matéria infraconstitucional, referendando então o posicionamento aqui do STJ, né? Eh, senhores ministros, em razão do do adiantado da hora, eu vou tentar encurtar o máximo a a sustentação. A questão que se põe é a seguinte, eh tem os temas 881, 885, 136.\n\n[03:43:27] Eu não tenho notícia de que o tema 136 tenha sido cancelado pelo Supremo Tribunal Federal, mesmo depois da da aprovação dos temas 881 e 885. Então, o que defende eh o embargante é a aplicação do tema 136 e da súmula 343 para julgarem procedente a rescisória. Alternativamente, caso se entenda que a solução passa pela aplicação dos temas 881 e 885, que se dê eh a essa rescisória o mesmo desfecho que foi dado na rescisória 541, relatada pelo eminente Min. Sérgio Kukina, em que se reconheceu a perda superveniente do interesse de agir da União. eh e em razão da cessação automática dos efeitos da coisa julgada, né? Quero também deixar registrado que o embargante eh não deixou passar despercebido o recente julgamento da ação 5500, da ação rescisória 5541 por parte dessa sessão relatado pela eminente Min. Regina Helena Costa que acabou admitindo ação rescisória, mas ali a hipótese era outra. Era uma hipótese que tratava da incompetência absoluta de um acórdão da Segunda Turma do próprio STJ, né? Então, nessa ação 5541, o fundamento era a incompetência absoluta do órgão julgador. Segundo a turma do STJ. Eh, nesse caso, o fundamento é realmente a a o artigo 485, inciso 5, do CPC de 73, né? Ou seja, é uma ação rescisória fundada no na suposta violação literal eh do dispositivo legal, né? Eh, para antes de finalizar, eu quero só registrar que a coisa julgada, ela não protege apenas as decisões que acertam a tese que prevalecerá no futuro.\n\n[03:45:54] A coisa julgada protege também as decisões que aplicaram corretamente o direito da sua época. E nesse sentido aqui, então, eh, a gente entende que deve ser prestigiado o tema 136 e a súmula 343 do STF. Com base nessas considerações, senhores ministros, senhoras ministras, eh nós encerramos a sustentação oral agradecendo a a oportunidade de ocupar a tribuna e já 3 de dezembro desejando a todos excelentes festas, excelente final de ano a todos. Muito obrigado.\n\n**[03:46:40] Min. Paulo Sérgio Domingues (Presidente em exercício):** Cumprimento o Dr. Leandro pela sustentação e Dr. Leonardo, adotando a metodologia da Primeira Seção. De início, eu vou passar a palavra ao eminente relator, depois doutor poderá fazer uso da palavra. Com a palavra o Min. Gurgel de Faria. Pois não,\n\n**[03:46:53] Min. Gurgel de Faria (Relator):** presidente. Eu endosso os cumprimentos que já foram feitos aos ilustres advogados, tanto que está na tribuna física como na tribuna virtual, Dr. Leandro e Dr. Leonardo. E como não há nenhum destaque, eu vou para o resumo do voto, destacando que eu ressalvo a minha posição individual quanto à matéria, mas destaco que o acórdão embargado se mostra em harmonia com a recente orientação firmada pela Primeira Seção desta corte nos autos das ARs 5.541 e 5.584, que firmou compreensão no sentido do conhecimento da procedência de pedido de ação rescisória que visa desconstituir decisão proferida em desconformidade com o posicionamento do Supremo exarado nos autos da ADC 1 do Distrito Federal, posteriormente consolidado no julgamento do tema 71 da repercussão geral, em que se fixou a seguinte tese: É legítima a revogação da isenção estabelecida no artigo 6º, inciso 2 da Lei Complementar número 70 de 1991 pelo artigo 56 da Lei 9430 de 96, dado que a lei lei complementar 70 de 1991 é apenas formalmente complementar, mas materialmente ordinária com relação aos dispositivos concernentes à contribuição social por ela instituída. Nessa hipótese, atento às diretrizes da súmula 343 do Supremo e do tema 136 da repercussão geral, a ação rescisória é cabível ao tempo em que se pronuncia a violação manifesta a norma jurídica consistente na interpretação sobre o preceito contido no artigo 56 da Lei 9430 de 96 declarado constitucional pelo Supremo que revogou a isenção da COFINS relativamente às sociedades civis de prestação de serviços de profissão regulamentada. embargo de divergência desprovidos. E aí, apenas para fazer um breve registro, presidente, porque como eu tô ressalvando, parece que eu daria provimento in totum, não era só para deixar claro, é que eu fiquei vencido assim junto com o Min. Sérgio Kukina nessas ações rescisórias que eu entendia que com o julgamento do tema 881 e 885, a matéria estaria no caso solucionada, não precisaria de rescisória para no caso, digamos assim, pegar o que foi, deixou de ser pago para trás, mas o colegiado eh entendeu que não, que a rescisória é cabível, que deve ser julgada procedente. E a gente então passou a fazer essa ressalva. Eu digo isso para depois não parecer que é não. Então o meu é porque o julgamento seria por completo e essa não é tem que respeitar a tese do Supremo. É porque na interpretação o tema 881, os temas 881 e 885 resolveria essa questão, mas o colegiado entendeu de maneira distinta, então negamos provimento aos embargos de divergência. É o resumo do voto.\n\n**[03:49:42] Min. Paulo Sérgio Domingues (Presidente em exercício):** Eu não verifico a existência de destaques do sistema, porém verif. Então, eh, Dr. Dr. Leonardo, tá satisfeito com pois não, mas eu eu vejo um voto vogal do Min. Afrânio Vilela.\n\n**[03:49:58] Min. Afrânio Vilela:** Está que só acompanhando? Perfeitamente.\n\n**[03:50:00] Min. Paulo Sérgio Domingues (Presidente em exercício):** Então eu proclamo o resultado. A Primeira Seção por unanimidade negou o provimento embargos de divergência nos termos do voto do senhor ministro relator. Boa tarde, obrigado.\n\n**[03:50:10] Dr. Leandro Aguiar Piccino (Advogado — Embargante):** Votos retribuídos de boas festas. Eu\n\n### [03:50:14] EREsp 2.115.919/PR (Item 8 da Pauta) — Sustentações Orais, Julgamento e Suspensão da Sessão\n\n**[03:50:14] Min. Paulo Sérgio Domingues (Presidente em exercício):** prossigo chamando o EREsp 2.115.919 do Paraná, Dr. Francisco Paludo, pela embargante Gazin Indústria e Comércio de Móveis eletrodomésticos e Dr. Thiago Kerensky de Morais Couto pelo embargado Fazenda Nacional, ambos por videoconferência. Estão todos, estão ambos presentes?\n\n**[03:50:36] Dr. Francisco Paludo (Advogado — Embargantes):** Presencial. Ah,\n\n**[03:50:38] Min. Paulo Sérgio Domingues (Presidente em exercício):** tinha anotado aqui, tinha anotação aqui para videoconferência. Dr. Francisco. Muito bem. Indago a ambos se dispensam a leitura do relatório.\n\n**[03:50:46] Dr. Francisco Paludo (Advogado — Embargantes):** Sim, excelência. Dispensa. Sim, excelência.\n\n**[03:50:50] Min. Paulo Sérgio Domingues (Presidente em exercício):** Perfeito. Agradeço. Então, o Dr. Francisco tem a palavra pelo prazo regimental de 15 minutos. Perfeito. Eh, cumprimento vossas excelências pelo adiantado da hora. Desculpa, eu não estou escutando. Ah, tá. Doutor, tá com a palavra.\n\n**[03:51:10] Dr. Francisco Paludo (Advogado — Embargantes):** Perfeito. Então, trata-se na origem de mandado de segurança, no qual as empresas buscam o direito líquido e certo de não incluir o ICMS nas bases de cálculo do PIS, da contribuição para o PIS e da COFINS, transferido nas faturas de energia elétrica que a empresa, essas empresas que são as recorrentes compram das concessionárias, porquanto tal imposto não representa faturamento nos termos do artigo 195 1B da Constituição. Então, a o porquê disso, a energia elétrica comprada é feita com concessionárias e essas empresas arcam contributos que podem ser indevidos, como é o caso dos autos, né? O ICMS não deve integrar a base de cálculo do PIS e da COFINS. Por isso se pediu a segurança, a qual foi negada e com recurso chegou ao colendo superior Tribunal de Justiça. A decisão para anteciparmos, para darmos um pouco mais de velocidade, tendo em vista o horário avançado, a decisão, ela acabou por divergir, né, de o acórdão da Primeira Turma. Então, a Segunda Turma divergiu da Primeira Turma que não tratou, a Primeira Turma não tratou sobre demanda contratada e não utilizada. O referido paradigma trata precisamente da legitimidade do contribuinte de fato de buscar a exclusão do ICMS da base de cálculo do PIS e da COFINS, incidente sobre as faturas de energia elétrica.\n\n[03:52:38] Isso fica claro pela simples leitura do acordão. Ele diz na ementa: \"E exclusão do ICMS das bases de cálculo das contribuições para o PISA da COFINS, fatura de energia elétrica, legitimidade ativa do contribuinte. De fato, a questão das contribuições é, e aqui vai a minha palavra, se não for feita a o pedido de restituição pelas empresas que compram esse serviço, a concessionária não vai discutir isso, né? Nós estamos numa situação em que as empresas recorrentes estão vulneráveis porque elas não têm o domínio da situação. Quem faz todo o recolhimento é a concessionária e está incluir incluiu indevidamente o ICMS na base de cálculo de contribuições. Questão que o Supremo já disse que não era para ter acontecido. Então as empresas precisam ter esse ressarcimento via, claro, o mandado de segurança com futura compensação.\n\n[03:53:34] A, o texto da ementa da Primeira Turma, ele é bem claro ao tratar do ICMS. A orientação firmada e no tema número 537 do STJ sobre o contribuinte de fato ter legitimidade para a propor ação declaratória combinada com repetição do indébito, na qual se busca afastar no tocante ao fornecimento da energia elétrica a incidência do ICMS sobre a demanda contratada e não utilizada. se aplica às demandas em que o consumidor final busca discutir a tributação, incidentes sobre serviço prestado por concessionária de serviço público, precedentes. Então essa decisão da primeira ah turma, ela vem coroar a tese que as empresas aqui recorrentes defendem. Para evidenciar isso, basta analisar o texto no qual se transcreve claramente a o parágrafo inicial do voto, né, do qual a própria turma ressalta que a controvérsia assinada não guarda sim deit tudo com a apreciada no REsp 1.299.303 de Santa Catarina. Aqui para tentar abreviar ainda mais excelências. Ah, a decisão da Segunda Turma foi no sentido de que havia ilegitimidade de causa das embargantes. Foi interposto o agrave interno e a Segunda Turma manteve esse entendimento por considerar que a orientação do REsp 1.299.303 Santa Catarina não se aplicaria ao caso, pois teria tratado de hipótese excepcional de legitimação do contribuinte. E aqui precisa ser feito justiça, excelências. A questão da da dos tributos que são pagos indevidamente aparenta totalmente injusto que não possa ser pedido por empresas que vão sofrer esse encargo, que são contribuintes, de fato, sim, consumidoras finais, mas as concessionárias não vão fazer essa discussão nunca. E elas, até porque se fizerem a discussão artigo 66 do CTN, elas não vão ter o dinheiro de volta. Então nós ficamos numa situação que uma lei inconstitucional, uma cobrança indevida, ilegal, vai ser coroada com uma não devolução pela fazenda. A fazenda cobra indevidamente e vai ser beneficiada por essa cobrança indevida, porque a concessionária não terá legitimidade pelo artigo 66 do CTN e o contribuinte de fato também não terá. Então essa situação parece de todo injusta. Em ambas demandas, o contribuinte de fato, tanto na Primeira Turma a quanto na na questão da do paradigma da Segunda Turma, o contribinte de fato busca o reconhecimento do direito de excluir o ICMS da base de cálculo do PIS e da COFINS, incidenta sobre as compras de energia, bem como a restituição dos valores indevidamente recolhidos. Apesar da identidade das situações, o paradigma da Primeira Turma reconheceu a a legitimidade do contribuindo de fato conforme o REsp 1.299.303.\n\n[03:56:24] ao passo que no acórdão embargado a Segunda Turma afastou a questão da da legitimidade sob o argumento de que aquele precedente trataria de caso excepcional, por isso não se aplicaria a hipótese. Entretanto, o entendimento do REsp 1.299.303/SC deve ser aplicado para reconhecer a legitimidade do consumidor, contribuinte de fato em qualquer demanda que discuta a tributação, incidente sobre o serviço prestado por concessionárias de serviço público. dadas as particularidades dessa relação.\n\n[03:56:54] Uma coisa, excelências, é uma empresa, por exemplo, n tá recebendo de uma empresa privada normal, não uma conária de serviço público, né, uma um valor e ter sido cobrado PIS/COFINS. Neste caso, a empresa consumidor de fato não teria direito. Agora estamos aqui a tratar de uma concessão de serviço público. A empresa comprou da concessionária que não discute isso, que não pode discutir isso porque vai ser alegado o artigo 66 na sequência. E aí como fica? Ficaria sem devolver esse valor. Por isso que nos serviços prestados por concessionárias, a legitimidade deve ser analisada à luz das normas pertinentes à própria concessão. Nessa relação, estado concedente e a concessionária estão no mesmo patamar. E o consumidor final, que é contribuinte de fato, figura como uma parte vulnerável. Então as empresas pedem que seja cumprida a decisão do Supremo, excluindo da base de cálculo do PIS e da COFINS, porque elas suportam esse encargo, porque a concessionária não vai fazer essa discussão e não é de se esperar que um tributo sabidamente indevido nunca seja devolvido. É o que eu tinha para falar com a brevidade possível, né? e agradeço a atenção de vossas excelências.\n\n**[03:58:14] Min. Paulo Sérgio Domingues (Presidente em exercício):** Cumprimento o Dr. Francisco Paludo pela sustentação oral. Dr. Thiago, eu não verifico a existência de destaques no sistema, então vou primeiro passar a palavra a eminente relator, depois o Dr. se manifestar. Então com a palavra o\n\n**[03:58:29] Min. Gurgel de Faria (Relator):** Min. Gurgel de Faria. Obrigado, presidente. Eu endosso os cumprimentos ao Dr. Francisco e ao Dr. Thiago. E passo ao resumo. Eh, a questão em discussão consiste em saber se o consumidor final de energia elétrica possui legitimidade ativa para pleitear a exclusão do ICMS destacado nas faturas da base de cálculo do PIS da COFINS. A Primeira Seção, no julgamento do tema 173, concluiu que o contribuinte, de fato, na hipótese distribuidora de bebidas que arcavam com o IPI acrescido no preço do produto, não tem legitimidade para pleitear a restituição do tributo, pois não integra a relação jurídico-ributária.\n\n[03:59:06] Em outras palavras, adotou a compreensão de que a mera possibilidade de o custo tributário ser repassado ao adquirente não faz deste sujeito da relação com o fisco. O artigo 166 do CTN condiciona a repetição de indébito de tributos que comportam repercussão econômica ao contribuinte de direito, não conferindo legitimidade ativa ao contribuinte de fato para demandar diretamente contra a fazenda pública. O consumidor final de energia elétrica não possui legitimidade ativa para discutir a exclusão do ICMS nas bases de cálculo do PIS e da COFINS, incidentes nas faturas de energia elétrica, pois não compõe a relação jurídico tributária relativa às contribuições sociais em questão, embargos de divergência desprovidos.\n\n**[03:59:50] Min. Paulo Sérgio Domingues (Presidente em exercício):** Bem, eu não verifico aqui a existência de destaques no sistema. Tem, vejo um voto vogal do Min. Afrânio Vilela que tem que estar concordando com o eminente\n\n**[04:00:00] Min. Afrânio Vilela:** relator. Eu tô não, sem mais esclarecimento. Muito obrigado, excelência.\n\n**[04:00:06] Min. Paulo Sérgio Domingues (Presidente em exercício):** Pois não. Então eu proclamo resultado. A Primeira Seção por unanimidade negou o provimento aos embargos de divergência nos termos do voto do senhor ministro relator. E com isso, boa tarde, doutor. Com isso devolvo a palavra ao Min. Gurgel de Faria, ou melhor, a presidência ao Min. Gurgel de Faria.\n\n**[04:00:22] Min. Gurgel de Faria (Presidente):** Obrigado, Min. Paulo Sérgio Domingues. Então, com isso e de acordo com o que a gente havia programado previamente e dentro praticamente do horário regimental, que é até às 18 horas, então a gente vai, no caso, suspender essa sessão para ter continuidade com os processos que ficaram adiados. Essa continuidade será às 13:59 da próxima quarta-feira, dia 9 de dezembro. agradecendo a participação e a colaboração de todos. Então eu declaro a é encerrada, né, na verdade a suspensão da presente sessão. Muito obrigado.\n",
+    "stats": {
+      "total": 42,
+      "pautaTotal": 30,
+      "providos": 9,
+      "desprovidos": 6,
+      "parciais": 0,
+      "vistasAdiados": 25,
+      "hermanCount": 4,
+      "relevantCount": 16,
+      "thesesCount": 16
+    },
+    "pauta": {
+      "seq_sessao": 2050235997,
+      "orgao_slug": "primeira_secao",
+      "cod_orgao_stj": "S1",
+      "nome_orgao": "Primeira Seção",
+      "data_iso": "2026-12-03",
+      "data_br": "03/12/2026",
+      "tipo_sessao": "Ordinária",
+      "hora_inicio": "",
+      "url_pauta_pdf": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411351217/pdf",
+      "seq_doc_pauta": 411351217,
+      "tem_pdf_original": true,
+      "url_ata_pdf": "",
+      "documentos": [
+        {
+          "seq_documento": 411351217,
+          "cod_tipo": 40,
+          "tipo": "PAUTA DE JULGAMENTOS",
+          "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411351217/pdf"
+        },
+        {
+          "seq_documento": null,
+          "cod_tipo": 0,
+          "tipo": "SUST. ORAL",
+          "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/2050235997/sustentacoes-orais"
+        }
+      ],
+      "total_itens": 30,
+      "total_sustentacoes": 23,
+      "itens": [
+        {
+          "item": 1,
+          "num_registro": "202601845674",
+          "registro_formatado": "2026/0184567-4",
+          "sg_classe": "MS",
+          "classe_completa": "MS",
+          "num_proc_classe": "32229",
+          "numero_formatado": "32229",
+          "uf": "DF",
+          "processo": "MS 32.229/DF",
+          "cabecalho_pdf": "MANDADO DE SEGURANÇA Nº 32229 - DF (2026/0184567-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Destaque da Presidência",
+          "ind_categoria": "DP",
+          "assunto": "Repasse de Verbas Públicas",
+          "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Impetrante",
+              "nome": "OTTO ROBERTO MENDONCA DE ALENCAR FILHO"
+            },
+            {
+              "papel": "Impetrado",
+              "nome": "MINISTRO DAS RELAÇÕES INSTITUCIONAIS DA PRESIDÊNCIA"
+            }
+          ],
+          "advogados": [
+            "TIAGO ASSIS SILVA - BA027027"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "PAULO ALVES DOS SANTOS",
+              "partes": "UNIÃO"
+            },
+            {
+              "advogado": "TIAGO ASSIS SILVA",
+              "partes": "OTTO ROBERTO MENDONCA DE ALENCAR FILHO"
+            }
+          ],
+          "matchedProcessIndex": 25,
+          "timestamp": "03:06:50",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11210s"
+        },
+        {
+          "item": 2,
+          "num_registro": "201201165981",
+          "registro_formatado": "2012/0116598-1",
+          "sg_classe": "EAR",
+          "classe_completa": "EMBARGOS INFRINGENTES EM AR",
+          "num_proc_classe": "2702",
+          "numero_formatado": "2702",
+          "uf": "MG",
+          "processo": "EMBARGOS INFRINGENTES EM AR 2.702/MG",
+          "cabecalho_pdf": "EMBARGOS INFRINGENTES EM AR Nº 2702 - MG (2012/0116598-1)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Teodoro Silva Santos",
+          "vistor": "",
+          "ministro_sessao": "Min. Teodoro Silva Santos",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "ICMS/ Imposto sobre Circulação de Mercadorias",
+          "resultado_oficial": "RETIRADA DE PAUTA",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "ARCELORMITTAL INOX BRASIL S/A"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "ESTADO DE MINAS GERAIS"
+            }
+          ],
+          "advogados": [
+            "CARLOS MARIO DA SILVA VELLOSO FILHO E OUTRO(S) -",
+            "CARLOS VICTOR MUZZI FILHO E OUTRO(S) - MG059966"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "GABRIELA DOURADO MATTOS",
+              "partes": "ARCELORMITTAL INOX BRASIL S/A"
+            }
+          ],
+          "matchedProcessIndex": 26,
+          "timestamp": "03:07:10",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11230s"
+        },
+        {
+          "item": 3,
+          "num_registro": "201400039511",
+          "registro_formatado": "2014/0003951-1",
+          "sg_classe": "EREsp",
+          "classe_completa": "AgInt nos EREsp",
+          "num_proc_classe": "1428953",
+          "numero_formatado": "1428953",
+          "uf": "BA",
+          "processo": "AgInt nos EREsp 1.428.953/BA",
+          "cabecalho_pdf": "AgInt nos EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1428953 - BA (2014/0003951-1)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Paulo Sérgio Domingues",
+          "vistor": "",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Dívida Ativa (Execução Fiscal)",
+          "resultado_oficial": "RETIRADA DE PAUTA",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "KIA MOTORS CORPORATION"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "FAZENDA NACIONAL"
+            }
+          ],
+          "advogados": [
+            "SERGIO BERMUDES E OUTRO(S) - RJ017587"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "LEONARDO QUINTAS FURTADO",
+              "partes": "ALB VEICULOS ESPECIAIS LTDA"
+            }
+          ],
+          "matchedProcessIndex": 27,
+          "timestamp": "03:07:42",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11262s"
+        },
+        {
+          "item": 4,
+          "num_registro": "202601794575",
+          "registro_formatado": "2026/0179457-5",
+          "sg_classe": "MS",
+          "classe_completa": "MS",
+          "num_proc_classe": "32224",
+          "numero_formatado": "32224",
+          "uf": "DF",
+          "processo": "MS 32.224/DF",
+          "cabecalho_pdf": "MANDADO DE SEGURANÇA Nº 32224 - DF (2026/0179457-5)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Demissão ou Exoneração",
+          "resultado_oficial": "DENEGOU A SEGURANÇA",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Impetrante",
+              "nome": "ISAAC RAMIRO BENTES"
+            },
+            {
+              "papel": "Impetrado",
+              "nome": "ADVOGADO GERAL DA UNIÃO"
+            }
+          ],
+          "advogados": [
+            "RICARDO INNOCENTI - SP036381"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "VICENTE CANDIDO DA SILVA",
+              "partes": "ISAAC RAMIRO BENTES"
+            },
+            {
+              "advogado": "CLEILTON DE PAIVA LIMA",
+              "partes": "ISAAC RAMIRO BENTES"
+            }
+          ],
+          "matchedProcessIndex": 13,
+          "timestamp": "03:08:08",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11288s"
+        },
+        {
+          "item": 5,
+          "num_registro": "202403922513",
+          "registro_formatado": "2024/0392251-3",
+          "sg_classe": "AR",
+          "classe_completa": "AR",
+          "num_proc_classe": "7793",
+          "numero_formatado": "7.793",
+          "uf": "",
+          "processo": "AR 7.793",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Francisco Falcão",
+          "vistor": "",
+          "ministro_sessao": "Min. Francisco Falcão",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO",
+          "resultado_oficial": "RETIRADA DE PAUTA",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [
+            {
+              "advogado": "BRUNO ESPINEIRA LEMOS",
+              "partes": "ESTADO DA BAHIA"
+            },
+            {
+              "advogado": "ADRIANO JOSÉ BORGES SILVA",
+              "partes": "JOSE ROBERTO DA SILVA LEMOS"
+            }
+          ],
+          "matchedProcessIndex": 28,
+          "timestamp": "03:07:06",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11226s"
+        },
+        {
+          "item": 6,
+          "num_registro": "202001628656",
+          "registro_formatado": "2020/0162865-6",
+          "sg_classe": "REsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "1882358",
+          "numero_formatado": "1882358",
+          "uf": "PE",
+          "processo": "EREsp 1.882.358/PE",
+          "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1882358 - PE (2020/0162865-6)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Regina Helena Costa",
+          "vistor": "",
+          "ministro_sessao": "Min. Regina Helena Costa",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Ex-combatentes",
+          "resultado_oficial": "DEU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "JOSÉ AUGUSTO FERREIRA DA SILVA - ESPÓLIO"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+            }
+          ],
+          "advogados": [
+            "LITIO TADEU COSTA RODRIGUES DOS SANTOS - PE018075"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "ANDRE FONSECA ROLLER",
+              "partes": "JOSÉ AUGUSTO FERREIRA DA SILVA"
+            },
+            {
+              "advogado": "Rebeca Santa Cruz",
+              "partes": "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+            }
+          ],
+          "matchedProcessIndex": 14,
+          "timestamp": "03:21:43",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=12103s"
+        },
+        {
+          "item": 7,
+          "num_registro": "202200572344",
+          "registro_formatado": "2022/0057234-4",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "1988295",
+          "numero_formatado": "1988295",
+          "uf": "SP",
+          "processo": "EREsp 1.988.295/SP",
+          "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1988295 - SP (2022/0057234-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Gurgel de Faria",
+          "vistor": "",
+          "ministro_sessao": "Min. Gurgel de Faria",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Cofins",
+          "resultado_oficial": "NEGOU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "SEGURANCA E VIGILANCIA SUDESTE LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "FAZENDA NACIONAL"
+            }
+          ],
+          "advogados": [
+            "LEANDRO AGUIAR PICCINO - SP162464"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "LEANDRO AGUIAR PICCINO",
+              "partes": "SEGURANCA E VIGILANCIA SUDESTE LTDA"
+            },
+            {
+              "advogado": "LEONARDO QUINTAS FURTADO",
+              "partes": "FAZENDA NACIONAL"
+            }
+          ],
+          "matchedProcessIndex": 15,
+          "timestamp": "03:36:29",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=12989s"
+        },
+        {
+          "item": 8,
+          "num_registro": "202304282627",
+          "registro_formatado": "2023/0428262-7",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "2115919",
+          "numero_formatado": "2115919",
+          "uf": "PR",
+          "processo": "EREsp 2.115.919/PR",
+          "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 2115919 - PR (2023/0428262-7)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Gurgel de Faria",
+          "vistor": "",
+          "ministro_sessao": "Min. Gurgel de Faria",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "PIS",
+          "resultado_oficial": "NEGOU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "GAZIN INDUSTRIA E COMERCIO DE MOVEIS E"
+            },
+            {
+              "papel": "Embargante",
+              "nome": "GAZIN INDUSTRIA DE COLCHOES LTDA."
+            },
+            {
+              "papel": "Embargante",
+              "nome": "GAZIN INDUSTRIA E COMERCIO DE MOLAS LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "FAZENDA NACIONAL"
+            }
+          ],
+          "advogados": [
+            "ARLI PINTO DA SILVA - PR020260"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "FRANCISCO PALUDO",
+              "partes": "GAZIN INDUSTRIA DE COLCHOES LTDA.; GAZIN INDUSTRIA E COMERCIO DE MOLAS LTDA; GAZIN INDUSTRIA E COMERCIO DE MOVEIS E ELETRODOMESTICOS S.A"
+            },
+            {
+              "advogado": "THIAGO KERENSKY DE MORAIS COUTO",
+              "partes": "FAZENDA NACIONAL"
+            }
+          ],
+          "matchedProcessIndex": 16,
+          "timestamp": "03:50:14",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=13814s"
+        },
+        {
+          "item": 9,
+          "num_registro": "202001641729",
+          "registro_formatado": "2020/0164172-9",
+          "sg_classe": "AgInt nos EDcl nos EREsp",
+          "classe_completa": "AgInt nos EDcl nos EREsp",
+          "num_proc_classe": "1882561",
+          "numero_formatado": "1882561",
+          "uf": "AL",
+          "processo": "AgInt nos EDcl nos EREsp 1.882.561/AL",
+          "cabecalho_pdf": "AgInt nos EDcl nos EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1882561 - AL (2020/0164172-9)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Teodoro Silva Santos",
+          "vistor": "",
+          "ministro_sessao": "Min. Teodoro Silva Santos",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Dívida Ativa (Execução Fiscal)",
+          "resultado_oficial": "NEGOU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "CONVENCAO BATISTA ALAGOANA"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "FAZENDA NACIONAL"
+            }
+          ],
+          "advogados": [
+            "CELSO PEREIRA DE ARAÚJO - AL011028",
+            "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "PEDRO LUCA DE BARROS MELO",
+              "partes": "GLAUDSON SANTANA MORAIS DE SOUZA"
+            }
+          ],
+          "matchedProcessIndex": 33,
+          "timestamp": "03:11:10",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11470s"
+        },
+        {
+          "item": 10,
+          "num_registro": "202402238128",
+          "registro_formatado": "2024/0223812-8",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "2152055",
+          "numero_formatado": "2152055",
+          "uf": "SP",
+          "processo": "EREsp 2.152.055/SP",
+          "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 2152055 - SP (2024/0223812-8)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Paulo Sérgio Domingues",
+          "vistor": "",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "PIS",
+          "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "DI MARINO COMERCIO DE BOLSAS E ACESSORIOS - LESTE"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "FAZENDA NACIONAL"
+            }
+          ],
+          "advogados": [
+            "BRUNO ROMERO PEDROSA MONTEIRO - SP161899"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "RODRIGO NUNES CUNHA DOS SANTOS",
+              "partes": "DI MARINO COMERCIO DE BOLSAS E ACESSORIOS - LESTE LTDA."
+            }
+          ],
+          "matchedProcessIndex": 29,
+          "timestamp": "03:06:34",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11194s"
+        },
+        {
+          "item": 11,
+          "num_registro": "201901431677",
+          "registro_formatado": "2019/0143167-7",
+          "sg_classe": "REsp",
+          "classe_completa": "REsp",
+          "num_proc_classe": "2228998",
+          "numero_formatado": "2.228.998",
+          "uf": "",
+          "processo": "REsp 2.228.998",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Francisco Falcão",
+          "vistor": "",
+          "ministro_sessao": "Min. Francisco Falcão",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Cofins",
+          "resultado_oficial": "RETIRADA DE PAUTA",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [
+            {
+              "advogado": "JOÃO RAFAEL LAVANDEIRA GÂNDARA DE CARVALHO",
+              "partes": "TIM CELULAR S.A"
+            },
+            {
+              "advogado": "THIAGO KERENSKY DE MORAIS COUTO",
+              "partes": "FAZENDA NACIONAL"
+            },
+            {
+              "advogado": "ANDRE TORRES DOS SANTOS",
+              "partes": "TIM CELULAR S.A"
+            }
+          ],
+          "matchedProcessIndex": 30,
+          "timestamp": "03:07:00",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11220s"
+        },
+        {
+          "item": 12,
+          "num_registro": "202302041598",
+          "registro_formatado": "2023/0204159-8",
+          "sg_classe": "AR",
+          "classe_completa": "AR",
+          "num_proc_classe": "7525",
+          "numero_formatado": "7525",
+          "uf": "DF",
+          "processo": "AR 7.525/DF",
+          "cabecalho_pdf": "AÇÃO RESCISÓRIA Nº 7525 - DF (2023/0204159-8)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Regina Helena Costa",
+          "vistor": "",
+          "ministro_sessao": "Min. Regina Helena Costa",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "Anistia Política",
+          "resultado_oficial": "JULGOU PROCEDENTE",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Autor",
+              "nome": "UNIÃO"
+            },
+            {
+              "papel": "Réu",
+              "nome": "WERNER KANNENBERG"
+            }
+          ],
+          "advogados": [
+            "FLÁVIO RENÊ CLAUDY GOMES - RS080573"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "FLÁVIO RENÊ CLAUDY GOMES",
+              "partes": "WERNER KANNENBERG"
+            },
+            {
+              "advogado": "MARCELO ELIAS DE ANDRADE",
+              "partes": "UNIÃO"
+            }
+          ],
+          "matchedProcessIndex": 34,
+          "timestamp": "03:11:15",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11475s"
+        },
+        {
+          "item": 13,
+          "num_registro": "202401117705",
+          "registro_formatado": "2024/0111770-5",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "2134586",
+          "numero_formatado": "2134586",
+          "uf": "RS",
+          "processo": "EREsp 2.134.586/RS",
+          "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 2134586 - RS (2024/0111770-5)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Paulo Sérgio Domingues",
+          "vistor": "",
+          "ministro_sessao": "Min. Paulo Sérgio Domingues",
+          "categoria": "Sustentações Orais",
+          "ind_categoria": "SO",
+          "assunto": "PIS",
+          "resultado_oficial": "DEU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "FAZENDA NACIONAL"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "COPESUL-CIA PETROQUIMICA DO SUL"
+            }
+          ],
+          "advogados": [
+            "MARCIA MALLMANN LIPPERT - RS035570"
+          ],
+          "sustentacoes_orais": [
+            {
+              "advogado": "FABIO LUIS DE LUCA",
+              "partes": "COPESUL-CIA PETROQUIMICA DO SUL"
+            },
+            {
+              "advogado": "RENATO CESAR GUEDES GRILO",
+              "partes": "FAZENDA NACIONAL"
+            }
+          ],
+          "matchedProcessIndex": 35,
+          "timestamp": "03:11:22",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11482s"
+        },
+        {
+          "item": 14,
+          "num_registro": "202203942951",
+          "registro_formatado": "2022/0394295-1",
+          "sg_classe": "AR",
+          "classe_completa": "AR",
+          "num_proc_classe": "7416",
+          "numero_formatado": "7.416",
+          "uf": "",
+          "processo": "AR 7.416",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Marco Aurélio Bellizze",
+          "vistor": "",
+          "ministro_sessao": "Min. Marco Aurélio Bellizze",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Cofins",
+          "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 31,
+          "timestamp": "03:06:44",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11204s"
+        },
+        {
+          "item": 15,
+          "num_registro": "202504905751",
+          "registro_formatado": "2025/0490575-1",
+          "sg_classe": "PUIL",
+          "classe_completa": "PEDIDO DE UNIFORMIZAÇÃO DE INTERPRETAÇÃO DE LEI",
+          "num_proc_classe": "5696",
+          "numero_formatado": "5696",
+          "uf": "MS",
+          "processo": "PEDIDO DE UNIFORMIZAÇÃO DE INTERPRETAÇÃO DE LEI 5.696/MS",
+          "cabecalho_pdf": "PEDIDO DE UNIFORMIZAÇÃO DE INTERPRETAÇÃO DE LEI Nº 5696 - MS (2025/0490575-1)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Teodoro Silva Santos",
+          "vistor": "Min. Sérgio Kukina",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Contrato Temporário de Mão de Obra L 8.745/1993",
+          "resultado_oficial": "",
+          "segredo_justica": true,
+          "partes": [
+            {
+              "papel": "Requerente",
+              "nome": "ESTADO DE MATO GROSSO DO SUL"
+            },
+            {
+              "papel": "Requerido",
+              "nome": "J L F"
+            }
+          ],
+          "advogados": [
+            "FELIPE DE QUADRO DOS SANTOS RAMOS - MS027794",
+            "DANILO FERRO CAMARGO - MS015105"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 36,
+          "timestamp": "03:11:31",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11491s"
+        },
+        {
+          "item": 16,
+          "num_registro": "202002433073",
+          "registro_formatado": "2020/0243307-3",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "1896035",
+          "numero_formatado": "1896035",
+          "uf": "BA",
+          "processo": "EREsp 1.896.035/BA",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": true,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "Min. Afrânio Vilela",
+          "ministro_sessao": "Min. Afrânio Vilela",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Desapropriação",
+          "resultado_oficial": "DEU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 37,
+          "timestamp": "03:11:33",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11493s"
+        },
+        {
+          "item": 17,
+          "num_registro": "202002433073",
+          "registro_formatado": "2020/0243307-3",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "1896035",
+          "numero_formatado": "1896035",
+          "uf": "BA",
+          "processo": "EREsp 1.896.035/BA",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": true,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "Min. Afrânio Vilela",
+          "ministro_sessao": "Min. Afrânio Vilela",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "Desapropriação",
+          "resultado_oficial": "DEU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 37,
+          "timestamp": "03:11:33",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11493s"
+        },
+        {
+          "item": 18,
+          "num_registro": "202404315947",
+          "registro_formatado": "2024/0431594-7",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "2182950",
+          "numero_formatado": "2.182.950",
+          "uf": "",
+          "processo": "EREsp 2.182.950",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Regina Helena Costa",
+          "vistor": "",
+          "ministro_sessao": "Min. Regina Helena Costa",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "PIS",
+          "resultado_oficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 39,
+          "timestamp": "03:11:41",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11501s"
+        },
+        {
+          "item": 19,
+          "num_registro": "202501174923",
+          "registro_formatado": "2025/0117492-3",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "2215482",
+          "numero_formatado": "2.215.482",
+          "uf": "",
+          "processo": "EREsp 2.215.482",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Regina Helena Costa",
+          "vistor": "",
+          "ministro_sessao": "Min. Regina Helena Costa",
+          "categoria": "Votos-Vista",
+          "ind_categoria": "VV",
+          "assunto": "PIS",
+          "resultado_oficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 40,
+          "timestamp": "03:11:44",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11504s"
+        },
+        {
+          "item": 20,
+          "num_registro": "201803187621",
+          "registro_formatado": "2018/0318762-1",
+          "sg_classe": "AR",
+          "classe_completa": "AR",
+          "num_proc_classe": "6368",
+          "numero_formatado": "6.368",
+          "uf": "",
+          "processo": "AR 6.368",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Francisco Falcão",
+          "vistor": "",
+          "ministro_sessao": "Min. Francisco Falcão",
+          "categoria": "Destaques",
+          "ind_categoria": "DM",
+          "assunto": "Cofins",
+          "resultado_oficial": "RETIRADA DE PAUTA",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 32,
+          "timestamp": "03:07:03",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11223s"
+        },
+        {
+          "item": 21,
+          "num_registro": "202404201814",
+          "registro_formatado": "2024/0420181-4",
+          "sg_classe": "CC",
+          "classe_completa": "AgInt no CC",
+          "num_proc_classe": "209462",
+          "numero_formatado": "209462",
+          "uf": "MG",
+          "processo": "AgInt no CC 209.462/MG",
+          "cabecalho_pdf": "AgInt no CONFLITO DE COMPETÊNCIA Nº 209462 - MG (2024/0420181-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Herman Benjamin",
+          "vistor": "",
+          "ministro_sessao": "Min. Herman Benjamin",
+          "categoria": "Destaques",
+          "ind_categoria": "DM",
+          "assunto": "Registro Sindical",
+          "resultado_oficial": "NEGOU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Agravante",
+              "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+            },
+            {
+              "papel": "Agravado",
+              "nome": "SINDICATO DOS SERVIDORES ADMINISTRATIVOS DA POLICIA"
+            },
+            {
+              "papel": "Suscitante",
+              "nome": "JUÍZO DA 2A VARA DO TRABALHO DE BELO HORIZONTE - MG"
+            },
+            {
+              "papel": "Suscitado",
+              "nome": "JUÍZO DE DIREITO DA 14A VARA CÍVEL DE BELO HORIZONTE -"
+            }
+          ],
+          "advogados": [
+            "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M",
+            "JOSE ADOLFO MELO - MG056347"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 41,
+          "timestamp": "03:11:51",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11511s"
+        },
+        {
+          "item": 22,
+          "num_registro": "201702466415",
+          "registro_formatado": "2017/0246641-5",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "1708660",
+          "numero_formatado": "1708660",
+          "uf": "SC",
+          "processo": "EREsp 1.708.660/SC",
+          "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1708660 - SC (2017/0246641-5)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Afrânio Vilela",
+          "vistor": "",
+          "ministro_sessao": "Min. Afrânio Vilela",
+          "categoria": "Destaques",
+          "ind_categoria": "DM",
+          "assunto": "Dívida Ativa (Execução Fiscal)",
+          "resultado_oficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "KARIOLANA CARVALHO DE SOUSA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "FAZENDA NACIONAL"
+            }
+          ],
+          "advogados": [
+            "PAULO RICARDO ROTT BRAZEIRO E OUTRO(S) - PA008225A",
+            "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 42,
+          "timestamp": "03:11:56",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11516s"
+        },
+        {
+          "item": 23,
+          "num_registro": "202402964300",
+          "registro_formatado": "2024/0296430-0",
+          "sg_classe": "EAREsp",
+          "classe_completa": "EAREsp",
+          "num_proc_classe": "2716614",
+          "numero_formatado": "2716614",
+          "uf": "GO",
+          "processo": "EAREsp 2.716.614/GO",
+          "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM AGRAVO EM RECURSO ESPECIAL Nº 2716614 - GO (2024/0296430-0)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Maria Thereza de Assis Moura",
+          "vistor": "",
+          "ministro_sessao": "Min. Maria Thereza de Assis Moura",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "ICMS/ Imposto sobre Circulação de Mercadorias",
+          "resultado_oficial": "DEU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "AUTO POSTO ANTENA 104 LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "AUTO POSTO RIANAPOLIS LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "EFAM COMERCIO VAREJISTA DE COMBUSTIVEIS LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "AUTO POSTO GUAPO LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "AUTO POSTO K 59 LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "POSTO ALTO HORIZONTE LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "AUTO POSTO K 62 LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "TRANSPORTES SAO BENTO EIRELI"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "LIBERDADE COMBUSTIVEIS LTDA"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "L M COMERCIO DE DERIVADOS DE PETROLEO LTDA"
+            }
+          ],
+          "advogados": [
+            "DANIEL PUGA - GO021324",
+            "FLAVIO DOURADO GABALDO - GO064974"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 17,
+          "timestamp": "02:50:02",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s"
+        },
+        {
+          "item": 24,
+          "num_registro": "202400458504",
+          "registro_formatado": "2024/0045850-4",
+          "sg_classe": "AR",
+          "classe_completa": "AR",
+          "num_proc_classe": "7672",
+          "numero_formatado": "7672",
+          "uf": "MS",
+          "processo": "AR 7.672/MS",
+          "cabecalho_pdf": "AÇÃO RESCISÓRIA Nº 7672 - MS (2024/0045850-4)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Marco Aurélio Bellizze",
+          "vistor": "",
+          "ministro_sessao": "Min. Marco Aurélio Bellizze",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Área de Preservação Permanente",
+          "resultado_oficial": "JULGOU IMPROCEDENTE",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Autor",
+              "nome": "JOÃO ALBERTO DE OLIVEIRA"
+            },
+            {
+              "papel": "Autor",
+              "nome": "EDMÉA APARECIDA GARCIA DE OLIVEIRA"
+            },
+            {
+              "papel": "Réu",
+              "nome": "MINISTÉRIO PÚBLICO DO ESTADO DE MATO GROSSO DO SUL"
+            }
+          ],
+          "advogados": [
+            "GIOVANA CAMPOS VERONESI - MS010399"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 18,
+          "timestamp": "02:50:02",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s"
+        },
+        {
+          "item": 25,
+          "num_registro": "201000425686",
+          "registro_formatado": "2010/0042568-6",
+          "sg_classe": "EREsp",
+          "classe_completa": "EREsp",
+          "num_proc_classe": "1184023",
+          "numero_formatado": "1184023",
+          "uf": "RS",
+          "processo": "EREsp 1.184.023/RS",
+          "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1184023 - RS (2010/0042568-6)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Marco Aurélio Bellizze",
+          "vistor": "",
+          "ministro_sessao": "Min. Marco Aurélio Bellizze",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "IRPF/Imposto de Renda de Pessoa Física",
+          "resultado_oficial": "DEU PROVIMENTO",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "CAIRO MEDEIROS RODRIGUES"
+            },
+            {
+              "papel": "Embargante",
+              "nome": "GELSON CARDOSO AZAMBUJA"
+            },
+            {
+              "papel": "Embargante",
+              "nome": "DALVENIR PEREIRA DE OLIVEIRA"
+            },
+            {
+              "papel": "Embargante",
+              "nome": "CLEBER RODRIGUES TELES"
+            },
+            {
+              "papel": "Embargante",
+              "nome": "GILBERTO MENDES ANTUNES"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "FAZENDA NACIONAL"
+            }
+          ],
+          "advogados": [
+            "ANDREA BUENO MAGNANI MARIN DOS SANTOS E OUTRO(S) -"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 19,
+          "timestamp": "02:50:02",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s"
+        },
+        {
+          "item": 26,
+          "num_registro": "202502985039",
+          "registro_formatado": "2025/0298503-9",
+          "sg_classe": "Rcl",
+          "classe_completa": "EDcl na Rcl",
+          "num_proc_classe": "49675",
+          "numero_formatado": "49675",
+          "uf": "DF",
+          "processo": "EDcl na Rcl 49.675/DF",
+          "cabecalho_pdf": "EDcl na RECLAMAÇÃO Nº 49675 - DF (2025/0298503-9)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Política de Preço Mínimo",
+          "resultado_oficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "UNIÃO"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "USINA CAETE S A"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "DELTA SUCROENERGIA S.A - ASSISTENTE"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "SG 4870 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "SG 4870 II FUNDO DE INVESTIMENTO EM DIREITOS"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "QG DISTRESSED FUNDO DE INVESTIMENTO EM DIREITOS"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "QG PRIM FUNDO DE INVESTIMENTO EM DIREITOS"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "QG DISTRESSED II FUNDO DE INVESTIMENTO EM DIREITOS"
+            }
+          ],
+          "advogados": [
+            "DANIEL CORREA SZELBRACIKOWSKI - DF028468",
+            "EDUARDO ANTÔNIO DE CAMPOS LOPES - DF075772",
+            "GUILHERME SILVEIRA COELHO - DF033133",
+            "DANIEL CORREA SZELBRACIKOWSKI - DF028468"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 20,
+          "timestamp": "02:50:02",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s"
+        },
+        {
+          "item": 27,
+          "num_registro": "202502248243",
+          "registro_formatado": "2025/0224824-3",
+          "sg_classe": "Rcl",
+          "classe_completa": "EDcl na Rcl",
+          "num_proc_classe": "49376",
+          "numero_formatado": "49376",
+          "uf": "DF",
+          "processo": "EDcl na Rcl 49.376/DF",
+          "cabecalho_pdf": "EDcl na RECLAMAÇÃO Nº 49376 - DF (2025/0224824-3)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Responsabilidade da Administração",
+          "resultado_oficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "UNIÃO"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "USINAS REUNIDAS SERESTA S/A - EM RECUPERACAO JUDICIAL"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "QG DISTRESSED FUNDO DE INVESTIMENTO EM DIREITOS"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "QG PRIM FUNDO DE INVESTIMENTO EM DIREITOS"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "QG DISTRESSED II FUNDO DE INVESTIMENTO EM DIREITOS"
+            }
+          ],
+          "advogados": [
+            "DANIEL CORREA SZELBRACIKOWSKI - DF028468",
+            "DANIEL CORREA SZELBRACIKOWSKI - DF028468"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 21,
+          "timestamp": "02:50:02",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s"
+        },
+        {
+          "item": 28,
+          "num_registro": "202502069016",
+          "registro_formatado": "2025/0206901-6",
+          "sg_classe": "Rcl",
+          "classe_completa": "EDcl na Rcl",
+          "num_proc_classe": "49305",
+          "numero_formatado": "49305",
+          "uf": "DF",
+          "processo": "EDcl na Rcl 49.305/DF",
+          "cabecalho_pdf": "EDcl na RECLAMAÇÃO Nº 49305 - DF (2025/0206901-6)",
+          "incidentes_pdf_multiplos": false,
+          "tema_repetitivo": "",
+          "relator": "Min. Sérgio Kukina",
+          "vistor": "",
+          "ministro_sessao": "Min. Sérgio Kukina",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Responsabilidade da Administração",
+          "resultado_oficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+          "segredo_justica": false,
+          "partes": [
+            {
+              "papel": "Embargante",
+              "nome": "UNIÃO"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "USINA CANSANCAO DE SINIMBU SA - EM RECUPERACAO"
+            },
+            {
+              "papel": "Embargado",
+              "nome": "BANCO MÁXIMA S/A"
+            }
+          ],
+          "advogados": [
+            "RAFAEL NARITA DE BARROS NUNES - DF015182",
+            "GABRIEL JOSÉ DE ORLEANS E BRAGANÇA - SP282419"
+          ],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 22,
+          "timestamp": "02:50:02",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s"
+        },
+        {
+          "item": 29,
+          "num_registro": "202402743102",
+          "registro_formatado": "2024/0274310-2",
+          "sg_classe": "CC",
+          "classe_completa": "CC",
+          "num_proc_classe": "206921",
+          "numero_formatado": "206921",
+          "uf": "DF",
+          "processo": "CC 206.921/DF",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": true,
+          "tema_repetitivo": "",
+          "relator": "Min. Afrânio Vilela",
+          "vistor": "",
+          "ministro_sessao": "Min. Afrânio Vilela",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Improbidade Administrativa",
+          "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 23,
+          "timestamp": "02:50:02",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s"
+        },
+        {
+          "item": 30,
+          "num_registro": "202402743102",
+          "registro_formatado": "2024/0274310-2",
+          "sg_classe": "CC",
+          "classe_completa": "CC",
+          "num_proc_classe": "206921",
+          "numero_formatado": "206921",
+          "uf": "DF",
+          "processo": "CC 206.921/DF",
+          "cabecalho_pdf": "",
+          "incidentes_pdf_multiplos": true,
+          "tema_repetitivo": "",
+          "relator": "Min. Afrânio Vilela",
+          "vistor": "",
+          "ministro_sessao": "Min. Afrânio Vilela",
+          "categoria": "Bloco",
+          "ind_categoria": "BL",
+          "assunto": "Improbidade Administrativa",
+          "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+          "segredo_justica": false,
+          "partes": [],
+          "advogados": [],
+          "sustentacoes_orais": [],
+          "matchedProcessIndex": 23,
+          "timestamp": "02:50:02",
+          "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s"
+        }
+      ]
+    },
+    "pautaPdfUrl": "pautas/2026-12-03_primeira_secao_pauta.pdf",
+    "pautaOfficialUrl": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411351217/pdf",
+    "hermanHighlights": [
+      {
+        "title": "Tema 1415 — IRPJ e CSLL sobre a Receita Anual Permitida (RAP) de Transmissoras de Energia Elétrica (REsp 2.238.885/SP e REsp 2.238.889/DF)",
+        "text": "Proferiu voto vogal lendo ementa resumida para acompanhar a relatora, Min. Maria Thereza de Assis Moura, pelo provimento dos recursos especiais da Fazenda Nacional. Defendeu que o contrato de concessão de transmissão precedido de obra pública (art. 2º, III, da Lei 8.987/1995) ostenta natureza bifásica, impondo a tributação autônoma das receitas segregadas de construção/infraestrutura pelo coeficiente de 32% (art. 36 da Lei 12.973/2014) e de 8% (IRPJ) e 12% (CSLL) sobre operação e manutenção, em observância à capacidade contributiva, à isonomia concorrencial e ao art. 20 da LINDB. Ficou vencido na maioria (5x4) formada em torno do voto-vista divergente do Min. Paulo Sérgio Domingues.",
+        "timestamp": "00:34:45",
+        "seconds": 2085,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=2085s",
+        "processIndex": 1
+      },
+      {
+        "title": "Tema 1370 — Prazo Decadencial Único para Revisão de Benefício Previdenciário (REsp 2.225.369/RS, REsp 2.205.049/RS e REsp 2.178.138/SC)",
+        "text": "Declarou-se habilitado por tratar-se de questão estritamente jurídica e acompanhou integralmente o relator, Min. Gurgel de Faria, pelo provimento dos recursos do INSS. Pontuou que, no ordenamento brasileiro, quando o legislador pretende atribuir a reclamação ou pedido extrajudicial o efeito de obstar a decadência, fá-lo de modo expresso (citando o art. 26, § 2º, I, do Código de Defesa do Consumidor, de sua própria proposta legislativa, em que empregou o verbo \"obstar\" para evitar falar em suspensão ou interrupção), inexistindo previsão equivalente no art. 103 da Lei 8.213/1991.",
+        "timestamp": "01:34:21",
+        "seconds": 5661,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5661s",
+        "processIndex": 3
+      },
+      {
+        "title": "Tema 1275 — Contribuição Adicional ao SENAI e Assistência Simples das Entidades do Sistema S (EREsp 1.793.915/RJ, EREsp 1.997.816/RJ, REsp 2.170.082/SP, REsp 2.170.092/SP e REsp 2.034.824/RJ)",
+        "text": "Interveio às 02:03:27–02:04:36, 02:07:03–02:07:13 e 02:08:26–02:09:50, propondo destacar em separado a discussão sobre a admissibilidade da assistência simples das entidades terceiras (por sua relevância mesmo após a unificação da arrecadação), recordando que o Min. Mauro Campbell Marques ficara vencido quanto à modulação no repetitivo anterior, apontando que o voto-vista do Min. Paulo Sérgio Domingues operava um distinguishing autêntico com o qual não concordava, e adiantando, em tese, adesão ao relator, Min. Marco Aurélio Bellizze, sem prejuízo de aguardar o voto-vista antecipado do Min. Teodoro Silva Santos.",
+        "timestamp": "02:03:27",
+        "seconds": 7407,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=7407s",
+        "processIndex": 6
+      },
+      {
+        "title": "Tema 1397 — Dolo e Fim Especial de Agir na Lei de Improbidade Administrativa (REsp 2.148.056/SP e REsp 2.186.838/MG)",
+        "text": "Além de apresentar sugestões redacionais prévias incorporadas pelo relator, Min. Teodoro Silva Santos, na reformulação da tese (02:16:49, 02:18:24 e 02:28:01), interveio nos debates elogiando o método colegiado e apontando divergência textual inédita entre a tradução oficial em português (Decreto 5.687/2006) e o texto original em inglês do art. 17 da Convenção de Mérida (omissão da cláusula \"for his or her benefit or for the benefit of another person or entity\"). Pediu vista antecipada às 02:57:30 para esclarecer qual texto prevalece, antecipando concordância com o voto do relator e suspendendo o julgamento em vista coletiva.",
+        "timestamp": "02:53:38",
+        "seconds": 10418,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10418s",
+        "processIndex": 11
+      },
+      {
+        "title": "Organização da Pauta das 14h e Anúncio Antecipado de Adiamentos",
+        "text": "Após a abertura da sessão ordinária das 14h e antes da primeira sustentação oral no MS 32.224/DF, alertou a Presidência sobre a inviabilidade de julgar os sete processos com sustentação oral e os votos-vista dentro do horário regimental (até 18h), sugerindo avisar desde logo aos advogados quais feitos não seriam alcançados. A Presidência acolheu a ponderação e determinou o anúncio imediato dos adiamentos dos Itens 9, 12, 13, 15, 16, 17, 18, 19, 21 e 22 para 09/12/2026.",
+        "timestamp": "03:09:01",
+        "seconds": 11341,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11341s"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Tema 1415 — Tributação de IRPJ e CSLL sobre a RAP de Transmissoras de Energia Elétrica",
+        "text": "Por maioria (5x4), a Primeira Seção acompanhou o voto-vista divergente do Min. Paulo Sérgio Domingues (designado redator para o acórdão), vencidos a relatora, Min. Maria Thereza de Assis Moura, e os Ministros Herman Benjamin, Marco Aurélio Bellizze e Francisco Falcão. A tese aprovada aplica os coeficientes da atividade de transmissão (8% IRPJ e 12% CSLL) também às atividades acessórias de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculadas ao contrato de concessão, rejeitada a modulação de efeitos e desprovidos os recursos especiais da Fazenda Nacional.",
+        "timestamp": "00:22:07",
+        "seconds": 1327,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=1327s"
+      },
+      {
+        "title": "Tema 1370 — Prazo Decadencial Único para Revisão de Benefício Previdenciário",
+        "text": "Por maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze), a Seção acompanhou o relator, Min. Gurgel de Faria, dando provimento aos recursos do INSS e fixando duas teses: a redação vigente do art. 103 da Lei 8.213/1991 é a da Lei 10.839/2004, e o prazo decadencial para revisão do ato concessório é único (10 anos a partir do primeiro dia do mês seguinte ao recebimento da primeira prestação), não se suspendendo, interrompendo nem renovando pelo requerimento administrativo de revisão.",
+        "timestamp": "00:48:52",
+        "seconds": 2932,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=2932s"
+      },
+      {
+        "title": "Tema 1275 — Contribuição Adicional ao SENAI e Assistência Simples das Entidades do Sistema S",
+        "text": "O Min. Paulo Sérgio Domingues abriu divergência parcial ao relator, Min. Marco Aurélio Bellizze, sustentando a subsistência da arrecadação direta do adicional de 20% do SENAI até 30/04/2026 com base no art. 48 da Lei 11.457/2007 e o cabimento da assistência simples em ações ordinárias. O Min. Sérgio Kukina acompanhou a divergência (com reserva de revisão) e a Min. Maria Thereza de Assis Moura antecipou voto acompanhando o relator; o julgamento foi suspenso por pedido de vista antecipada do Min. Teodoro Silva Santos (vista coletiva).",
+        "timestamp": "01:39:23",
+        "seconds": 5963,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s"
+      },
+      {
+        "title": "Tema 1397 — Dolo e Fim Especial de Agir na Lei de Improbidade Administrativa",
+        "text": "Após ratificação do relator, Min. Teodoro Silva Santos, incorporando sugestões do Min. Herman Benjamin na formulação unitária do dolo e mantendo a exigência geral do fim especial de agir (art. 11, §§ 1º e 2º, da LIA) para todos os tipos de improbidade, o Min. Sérgio Kukina proferiu voto-vista parcialmente divergente para confinar tal requisito ao art. 11 e tipos extravagantes correlatos à luz da Convenção de Mérida. O Min. Herman Benjamin pediu vista antecipada para confrontar a omissão na tradução oficial do art. 17 da Convenção de Mérida frente ao original em inglês.",
+        "timestamp": "02:12:10",
+        "seconds": 7930,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=7930s"
+      },
+      {
+        "title": "MS 32.224/DF — Arquivamento de Inquérito no STF e Revisão de PAD",
+        "text": "À unanimidade, a Seção acompanhou o relator, Min. Sérgio Kukina, para denegar a segurança a ex-Procurador da Fazenda Nacional demitido e julgar prejudicado o agravo interno, assentando que parecer do MPF pela ausência de justa causa e arquivamento de inquérito penal por insuficiência probatória não configuram fato novo materialmente inédito apto a autorizar revisão disciplinar (arts. 174 e 177 da Lei 8.112/1990).",
+        "timestamp": "03:08:08",
+        "seconds": 11288,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11288s"
+      },
+      {
+        "title": "EREsp 1.882.358/PE — Irrepetibilidade de Valores Alimentares Recebidos por Título Transitado em Julgado Posteriormente Rescindido",
+        "text": "À unanimidade, a Seção acompanhou a relatora, Min. Regina Helena Costa, provendo os embargos de divergência para negar provimento ao recurso especial do INSS, reafirmando que valores de caráter alimentar recebidos de boa-fé por força de decisão definitiva antes de sua desconstituição em ação rescisória não são restituíveis.",
+        "timestamp": "03:21:43",
+        "seconds": 12103,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=12103s"
+      },
+      {
+        "title": "EREsp 1.988.295/SP e EREsp 2.115.919/PR — COFINS/LC 70/1991 e Ilegitimidade do Contribuinte de Fato",
+        "text": "Em dois julgamentos unânimes sob relatoria do Min. Gurgel de Faria, a Seção negou provimento aos embargos de divergência: no primeiro, alinhou-se às ARs 5.541 e 5.584 sobre o cabimento da rescisória fundada na ADC 1 e no Tema 71/STF (revogação da isenção da COFINS pela Lei 9.430/1996); no segundo, reafirmou (Tema 173/STJ e art. 166 do CTN) que o consumidor final de energia elétrica não tem legitimidade ativa para pleitear exclusão do ICMS da base de cálculo de PIS/COFINS.",
+        "timestamp": "03:36:29",
+        "seconds": 12989,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=12989s"
+      },
+      {
+        "title": "Julgamento em Bloco e Suspensão da Sessão para 09/12/2026 (Início: 02:50:02 e 04:00:22)",
+        "text": "A Seção aprovou antecipadamente os 8 processos em bloco (Itens 23 a 30 da pauta), homologou 8 adiamentos/retiradas na abertura das 14h e suspendeu a sessão às 04:00:22 para continuidade em 09/12/2026 às 13h59, com prioridade para os 10 feitos adiados em plenário (Itens 9, 12, 13, 15, 16, 17, 18, 19, 21 e 22).",
+        "timestamp": "",
+        "seconds": 0,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I"
+      }
+    ],
+    "processes": [
+      {
+        "index": 1,
+        "heading": "REsp 2.238.885/SP - Tema 1415 (Item 42 da pauta de 11/11/2026) — Coeficientes de IRPJ e CSLL sobre a RAP de transmissoras de energia elétrica",
+        "processNumber": "REsp 2.238.885/SP",
+        "theme": "Tema 1415 (Item 42 da pauta de 11/11/2026) — Coeficientes de IRPJ e CSLL sobre a RAP de transmissoras de energia elétrica",
+        "timestamp": "00:22:07",
+        "seconds": 1327,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=1327s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Maria Thereza de Assis Moura",
+        "relatores": [
+          {
+            "name": "Min. Maria Thereza de Assis Moura",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Conhecido em parte e desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Maioria (5x4; vencidos a relatora, Min. Maria Thereza de Assis Moura, e os Ministros Herman Benjamin, Marco Aurélio Bellizze e Francisco Falcão; acompanharam o voto-vista divergente do Min. Paulo Sérgio Domingues os Ministros Sérgio Kukina, Regina Helena Costa, Teodoro Silva Santos e Afrânio Vilela)",
+        "isRelevant": true,
+        "hasHerman": true,
+        "isHermanRelator": false,
+        "hermanManifestation": "Leu ementa resumida de seu voto vogal (00:34:45–00:40:32) acompanhando a relatora, sustentando a natureza complexa e bifásica do contrato de concessão de transmissão de energia elétrica (art. 2º, III, da Lei 8.987/1995), a tributação autônoma da receita segregada de construção e infraestrutura pelo coeficiente de 32% (art. 36 da Lei 12.973/2014) e de 8%/12% (IRPJ/CSLL) para operação e manutenção, invocando capacidade contributiva, isonomia concorrencial e o art. 20 da LINDB.",
+        "tese": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): na apuração do IRPJ e da CSLL pelas concessionárias do serviço de transmissão de energia elétrica, são aplicáveis os coeficientes relativos às atividades de transmissão de energia elétrica, inclusive para a prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público, por serem acessórios à atividade de transmissão de energia elétrica (rejeitada a modulação de efeitos).",
+        "teseType": "final",
+        "resumoDiscussao": "Continuação da sessão de 11/11/2026 com a apresentação do voto-vista divergente do Min. Paulo Sérgio Domingues (00:23:01–00:28:58), segundo o qual o objeto licitado é unitário (transmissão de energia elétrica), sendo construção e manutenção atividades acessórias insuscetíveis de cisão tributária pelo fisco com base em normas contábeis (ICPC 01 R1 e art. 109 do CTN / Tema 1237/STJ). A relatora, Min. Maria Thereza de Assis Moura (00:29:02), reiterou a existência de duplo objeto contratual e a vinculação da alíquota à origem específica da receita (com adesão dos Ministros Herman Benjamin, Marco Aurélio Bellizze e Francisco Falcão), prevalecendo por maioria a tese divergente, que rejeitou a modulação e conheceu parcialmente dos recursos para negar-lhes provimento (00:47:18).",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 2,
+        "heading": "REsp 2.238.889/DF - Tema 1415 (Item 43 da pauta de 11/11/2026) — Coeficientes de IRPJ e CSLL sobre a RAP de transmissoras de energia elétrica",
+        "processNumber": "REsp 2.238.889/DF",
+        "theme": "Tema 1415 (Item 43 da pauta de 11/11/2026) — Coeficientes de IRPJ e CSLL sobre a RAP de transmissoras de energia elétrica",
+        "timestamp": "00:22:07",
+        "seconds": 1327,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=1327s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Maria Thereza de Assis Moura",
+        "relatores": [
+          {
+            "name": "Min. Maria Thereza de Assis Moura",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Conhecido em parte e desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Maioria (5x4; vencidos a relatora, Min. Maria Thereza de Assis Moura, e os Ministros Herman Benjamin, Marco Aurélio Bellizze e Francisco Falcão)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): na apuração do IRPJ e da CSLL pelas concessionárias do serviço de transmissão de energia elétrica, são aplicáveis os coeficientes relativos às atividades de transmissão de energia elétrica, inclusive para a prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público, por serem acessórios à atividade de transmissão de energia elétrica (rejeitada a modulação de efeitos).",
+        "teseType": "final",
+        "resumoDiscussao": "Segundo paradigma do Tema 1415 apregoado e julgado em conjunto com o REsp 2.238.885/SP (00:22:07–00:48:46), aplicando-se o mesmo resultado de conhecimento parcial e desprovimento por maioria (5x4), com lavratura do acórdão pelo Min. Paulo Sérgio Domingues. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 1.",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 3,
+        "heading": "REsp 2.225.369/RS - Tema 1370 (Item 45 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário",
+        "processNumber": "REsp 2.225.369/RS",
+        "theme": "Tema 1370 (Item 45 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário",
+        "timestamp": "00:48:52",
+        "seconds": 2932,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=2932s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 11,
+          "code": "11. Direito Previdenciário",
+          "short": "Direito Previdenciário"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze; acompanharam o relator os Ministros Teodoro Silva Santos, Afrânio Vilela, Francisco Falcão, Maria Thereza de Assis Moura, Herman Benjamin e Sérgio Kukina; presidência em exercício do Min. Paulo Sérgio Domingues)",
+        "isRelevant": true,
+        "hasHerman": true,
+        "isHermanRelator": false,
+        "hermanManifestation": "Declarou-se habilitado por tratar-se de controvérsia estritamente jurídica (01:34:21–01:37:33) e acompanhou o relator, ressaltando que, quando o legislador pretende atribuir a reclamação extrajudicial o efeito de obstar a decadência, fá-lo de modo expresso (como no art. 26, § 2º, I, do CDC, de sua autoria, no qual usou o verbo \"obstar\"), o que não ocorre no art. 103 da Lei 8.213/1991.",
+        "tese": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): (1) a redação vigente do art. 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; (2) o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe nem se renova pela formulação de pedido de revisão na via administrativa.",
+        "teseType": "final",
+        "resumoDiscussao": "A Min. Regina Helena Costa proferiu voto-vista divergente (00:49:20–01:17:05) sustentando a existência de dois prazos decadenciais autônomos no art. 103 da Lei 8.213/1991, sob o argumento de que o requerimento administrativo tempestivo exerceria o direito potestativo e o prazo judicial contra o indeferimento contaria apenas da ciência da decisão definitiva (invocando o Tema 313/STF, a ADI 6.096, o Tema 256/TNU, o IAC 11/TRF-4 e atos normativos históricos do INSS). Em ratificação de voto (01:17:16–01:28:33), o relator, Min. Gurgel de Faria, demonstrou que a extensão à decisão revisional só surgiu na Lei 13.846/2019 (declarada inconstitucional na ADI 6.096), que a parte final da redação de 2004 referia-se apenas à negativa de concessão inicial e que a tese divergente tornaria a concessão revisável por mais de 20 anos. A maioria acompanhou o relator (01:38:11).",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 4,
+        "heading": "REsp 2.205.049/RS - Tema 1370 (Item 44 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário",
+        "processNumber": "REsp 2.205.049/RS",
+        "theme": "Tema 1370 (Item 44 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário",
+        "timestamp": "00:48:52",
+        "seconds": 2932,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=2932s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 11,
+          "code": "11. Direito Previdenciário",
+          "short": "Direito Previdenciário"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): (1) a redação vigente do art. 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; (2) o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe nem se renova pela formulação de pedido de revisão na via administrativa.",
+        "teseType": "final",
+        "resumoDiscussao": "Segundo paradigma do Tema 1370 julgado em conjunto (00:48:52–01:39:18), provido nos termos do voto do relator, Min. Gurgel de Faria, por maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze). A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 3.",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 5,
+        "heading": "REsp 2.178.138/SC - Tema 1370 (Item 46 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário",
+        "processNumber": "REsp 2.178.138/SC",
+        "theme": "Tema 1370 (Item 46 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário",
+        "timestamp": "00:48:52",
+        "seconds": 2932,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=2932s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 11,
+          "code": "11. Direito Previdenciário",
+          "short": "Direito Previdenciário"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): (1) a redação vigente do art. 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; (2) o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe nem se renova pela formulação de pedido de revisão na via administrativa.",
+        "teseType": "final",
+        "resumoDiscussao": "Terceiro paradigma do Tema 1370 julgado em conjunto (00:48:52–01:39:18), provido nos termos do voto do relator, Min. Gurgel de Faria, por maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze). A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 3.",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 6,
+        "heading": "EREsp 1.793.915/RJ - Tema 1275 (Item 47 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "EREsp 1.793.915/RJ",
+        "theme": "Tema 1275 (Item 47 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "timestamp": "01:39:23",
+        "seconds": 5963,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Marco Aurélio Bellizze",
+        "relatores": [
+          {
+            "name": "Min. Marco Aurélio Bellizze",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (voto-vista parcialmente divergente do Min. Paulo Sérgio Domingues seguido pelo Min. Sérgio Kukina, com reserva de revisão; voto antecipado da Min. Maria Thereza de Assis Moura acompanhando o relator; vista antecipada do Min. Teodoro Silva Santos; não vota o presidente, Min. Gurgel de Faria)",
+        "isRelevant": true,
+        "hasHerman": true,
+        "isHermanRelator": false,
+        "hermanManifestation": "Interveio (02:03:27–02:04:36, 02:07:03–02:07:13 e 02:08:26–02:09:50) propondo destacar em separado a discussão sobre a assistência simples das entidades terceiras (por sua relevância permanente), recordando que o Min. Mauro Campbell Marques ficara vencido na proposta de modulação anterior, qualificando a proposta divergente sobre o adicional do SENAI como distinguishing autêntico com o qual não concordava e adiantando, em tese, adesão ao voto do relator, aguardando o voto-vista do Min. Teodoro Silva Santos.",
+        "tese": "Controvérsia em aberto (julgamento suspenso por vista): o relator, Min. Marco Aurélio Bellizze, reafirma a ilegitimidade ativa e passiva — e o descabimento da assistência simples — das entidades do Sistema S (inclusive quanto ao adicional ao SENAI), na esteira dos EREsp 1.571.933 e 1.619.954; a divergência parcial do Min. Paulo Sérgio Domingues propõe aplicar a ilegitimidade ao adicional do SENAI (art. 6º do Decreto-Lei 4.048/1942) apenas aos fatos geradores a partir de 01/05/2026 (cessação do regime mantido pelo art. 48 da Lei 11.457/2007) e admitir a intervenção como assistente simples em ações ordinárias.",
+        "teseType": "proposta",
+        "resumoDiscussao": "O Min. Paulo Sérgio Domingues apresentou voto-vista parcialmente divergente (01:40:00–01:55:35), acompanhando o relator quanto à contribuição geral, mas sustentando que o art. 48 da Lei 11.457/2007 manteve a arrecadação direta do adicional de 20% do SENAI até o comunicado da Receita Federal de abril/2026 (com apuração via eSocial/DARF a partir de maio/2026) e defendendo o interesse jurídico para assistência simples em causas ordinárias (dando provimento neste feito para reconhecer a legitimidade ativa do SENAI). O relator, Min. Marco Aurélio Bellizze (01:55:45–02:02:13), ratificou o voto mantendo a estabilidade dos precedentes da Primeira Seção (Súmula 666/STJ também citada nos debates às 02:07:25). Após adesão provisória do Min. Sérgio Kukina à divergência e voto antecipado da Min. Maria Thereza de Assis Moura com o relator, o Min. Teodoro Silva Santos pediu vista antecipada (02:06:44), suspendendo o julgamento em vista coletiva (02:11:15).",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 7,
+        "heading": "EREsp 1.997.816/RJ - Tema 1275 (Item 48 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "EREsp 1.997.816/RJ",
+        "theme": "Tema 1275 (Item 48 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "timestamp": "01:39:23",
+        "seconds": 5963,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Marco Aurélio Bellizze",
+        "relatores": [
+          {
+            "name": "Min. Marco Aurélio Bellizze",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (suspenso em vista coletiva após voto-vista parcialmente divergente e pedido de vista do Min. Teodoro Silva Santos)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.",
+        "teseType": "proposta",
+        "resumoDiscussao": "Segundo processo do Tema 1275 apreciado em conjunto (01:39:23–02:11:48), no qual a divergência do Min. Paulo Sérgio Domingues também apontava provimento no caso concreto, ficando o julgamento suspenso em vista coletiva após o pedido de vista do Min. Teodoro Silva Santos. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 6.",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 8,
+        "heading": "REsp 2.170.082/SP - Tema 1275 (Item 49 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "REsp 2.170.082/SP",
+        "theme": "Tema 1275 (Item 49 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "timestamp": "01:39:23",
+        "seconds": 5963,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Marco Aurélio Bellizze",
+        "relatores": [
+          {
+            "name": "Min. Marco Aurélio Bellizze",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (registrado impedimento do Min. Paulo Sérgio Domingues neste recurso por atuação anterior no TRF-3; suspenso em vista coletiva)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.",
+        "teseType": "proposta",
+        "resumoDiscussao": "Terceiro processo do Tema 1275 apreciado em conjunto (01:39:23–02:11:48), no qual o Min. Paulo Sérgio Domingues declarou-se expressamente impedido (01:54:50) por ter participado do julgamento no TRF-3. Julgamento suspenso em vista coletiva após o pedido de vista do Min. Teodoro Silva Santos. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 6.",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 9,
+        "heading": "REsp 2.170.092/SP - Tema 1275 (Item 50 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "REsp 2.170.092/SP",
+        "theme": "Tema 1275 (Item 50 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "timestamp": "01:39:23",
+        "seconds": 5963,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Marco Aurélio Bellizze",
+        "relatores": [
+          {
+            "name": "Min. Marco Aurélio Bellizze",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (suspenso em vista coletiva após voto-vista parcialmente divergente e pedido de vista do Min. Teodoro Silva Santos)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.",
+        "teseType": "proposta",
+        "resumoDiscussao": "Quarto processo do Tema 1275 apreciado em conjunto (01:39:23–02:11:48), no qual o voto-vista do Min. Paulo Sérgio Domingues acompanhou o relator quanto à ilegitimidade das entidades terceiras (01:54:58, negando provimento ao recurso especial e mantendo o acórdão regional), ficando todo o grupo suspenso em vista coletiva após o pedido de vista do Min. Teodoro Silva Santos. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 6.",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 10,
+        "heading": "REsp 2.034.824/RJ - Tema 1275 (Item 51 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "REsp 2.034.824/RJ",
+        "theme": "Tema 1275 (Item 51 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "timestamp": "01:39:23",
+        "seconds": 5963,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Marco Aurélio Bellizze",
+        "relatores": [
+          {
+            "name": "Min. Marco Aurélio Bellizze",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (suspenso em vista coletiva após voto-vista parcialmente divergente e pedido de vista do Min. Teodoro Silva Santos)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.",
+        "teseType": "proposta",
+        "resumoDiscussao": "Quinto processo do Tema 1275 apreciado em conjunto (01:39:23–02:11:48), no qual o voto-vista do Min. Paulo Sérgio Domingues propunha provimento parcial para reconhecer a legitimidade ativa do SENAI (01:55:20), ficando o julgamento suspenso em vista coletiva após o pedido de vista do Min. Teodoro Silva Santos. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 6.",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 11,
+        "heading": "REsp 2.148.056/SP - Tema 1397 (Item 52 da pauta de 11/11/2026) — Dolo e fim especial de agir na Lei de Improbidade Administrativa",
+        "processNumber": "REsp 2.148.056/SP",
+        "theme": "Tema 1397 (Item 52 da pauta de 11/11/2026) — Dolo e fim especial de agir na Lei de Improbidade Administrativa",
+        "timestamp": "02:12:10",
+        "seconds": 7930,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=7930s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 1,
+          "code": "1. Improbidade Administrativa",
+          "short": "Improbidade Administrativa"
+        },
+        "relator": "Min. Teodoro Silva Santos",
+        "relatores": [
+          {
+            "name": "Min. Teodoro Silva Santos",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista (Min. Herman Benjamin; julgamento suspenso em vista coletiva)",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (após voto ratificado do relator e voto-vista parcialmente divergente do Min. Sérgio Kukina, pediu vista antecipada o Min. Herman Benjamin; aguardam os demais em vista coletiva)",
+        "isRelevant": true,
+        "hasHerman": true,
+        "isHermanRelator": false,
+        "hermanManifestation": "Apresentou sugestões prévias incorporadas pelo relator na reformulação da tese (02:16:49, 02:18:24 e 02:28:01) e interveio às 02:53:38–03:03:37, elogiando o método colegiado do relator, apontando discrepância inédita entre o texto em português do Decreto 5.687/2006 e o original em inglês do art. 17 da Convenção de Mérida (omissão de \"for his or her benefit or for the benefit of another person or entity\"), e pedindo vista antecipada (02:57:30) para exame dessa questão, adiantando concordância com o voto do relator.",
+        "tese": "Proposta do relator (julgamento suspenso por vista): (1) a partir da Lei 14.230/2021, qualquer ato de improbidade administrativa exige, além do dolo (art. 1º, § 2º, da LIA), a demonstração do fim de obter proveito ou benefício indevido de natureza patrimonial ou não para si ou outrem (art. 11, §§ 1º e 2º, da LIA); (2) o dolo e o fim especial de agir podem ser inferidos de circunstâncias objetivas do caso concreto indicadas na decisão, dispensando prova direta do ânimo do agente; e (3) as alterações no elemento subjetivo aplicam-se a atos anteriores sem condenação transitada em julgado até a entrada em vigor da lei (ajuste acolhido mediante sugestão da Min. Maria Thereza de Assis Moura à luz do Tema 309/STF). O Min. Sérgio Kukina diverge parcialmente apenas no item 1, para limitar o fim especial de agir ao art. 11 e tipos extravagantes análogos.",
+        "teseType": "proposta",
+        "resumoDiscussao": "O relator, Min. Teodoro Silva Santos (02:13:26–02:32:36), apresentou versão reformulada de seu voto e tese (votando pelo parcial provimento deste REsp 2.148.056/SP), acolhendo ponderações do Min. Herman Benjamin para enunciar o dolo de forma unitária (art. 1º, § 2º, da LIA) e sustentando a exigência geral da finalidade ilícita especial nos arts. 9º, 10 e 11. O vistor, Min. Sérgio Kukina (02:32:43–02:53:24), acompanhou o relator quanto à aferição objetiva e à retroatividade, divergindo apenas quanto à extensão aos arts. 9º e 10 com base na Convenção de Mérida (art. 19 vs. arts. 17 e 20) e admitindo o uso da expressão \"dolo específico\". Após a intervenção e pedido de vista antecipada do Min. Herman Benjamin (02:57:30) e ponderação da Min. Maria Thereza de Assis Moura sobre o Tema 309/STF (03:03:43), o julgamento foi suspenso em vista coletiva (03:06:00).",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 12,
+        "heading": "REsp 2.186.838/MG - Tema 1397 (Item 53 da pauta de 11/11/2026) — Dolo e fim especial de agir na Lei de Improbidade Administrativa",
+        "processNumber": "REsp 2.186.838/MG",
+        "theme": "Tema 1397 (Item 53 da pauta de 11/11/2026) — Dolo e fim especial de agir na Lei de Improbidade Administrativa",
+        "timestamp": "02:12:10",
+        "seconds": 7930,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=7930s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 1,
+          "code": "1. Improbidade Administrativa",
+          "short": "Improbidade Administrativa"
+        },
+        "relator": "Min. Teodoro Silva Santos",
+        "relatores": [
+          {
+            "name": "Min. Teodoro Silva Santos",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Pedido de vista (Min. Herman Benjamin; julgamento suspenso em vista coletiva)",
+        "resultadoCategory": "vista",
+        "resultadoLabel": "Pedido de Vista",
+        "votacao": "Aguardando conclusão (suspenso em vista coletiva após pedido de vista antecipada do Min. Herman Benjamin)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Proposta do relator no Tema 1397 (ver processo 11); julgamento suspenso por vista coletiva.",
+        "teseType": "proposta",
+        "resumoDiscussao": "Segundo paradigma do Tema 1397 apreciado em conjunto (02:12:10–03:06:12), no qual o relator propunha negar provimento ao recurso especial do Ministério Público de Minas Gerais por ausência de elemento subjetivo e promoção pessoal em informativo municipal regular (02:30:47–02:32:36), com adesão expressa da Min. Regina Helena Costa quanto à aplicação aos casos concretos (03:05:25). Julgamento suspenso em vista coletiva após o pedido de vista do Min. Herman Benjamin. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 11.",
+        "pautaItems": [],
+        "assuntoOficial": "",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": []
+      },
+      {
+        "index": 13,
+        "heading": "MS 32.224/DF (Item 4 da pauta) — Revisão de PAD e arquivamento de inquérito penal por insuficiência probatória",
+        "processNumber": "MS 32.224/DF (Item 4 da pauta)",
+        "theme": "Revisão de PAD e arquivamento de inquérito penal por insuficiência probatória",
+        "timestamp": "03:08:08",
+        "seconds": 11288,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11288s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 4,
+          "code": "4. Servidor Público Civil e Militar",
+          "short": "Servidor Público Civil e Militar"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Denegada a segurança",
+        "resultadoCategory": "outros",
+        "resultadoLabel": "Denegada a segurança",
+        "votacao": "Unânime (julgado prejudicado o agravo interno de fls. 742/752)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Síntese da proclamação em sessão (aguardando acórdão): o pedido de revisão de processo administrativo disciplinar pressupõe fatos novos ou circunstâncias materialmente inéditas (art. 174 da Lei 8.112/1990), podendo ser indeferido em juízo prévio de admissibilidade (art. 177); parecer do MPF pela ausência de justa causa e subsequente arquivamento judicial de inquérito por insuficiência de provas não vinculam a Administração nem autorizam revisão disciplinar quando a penalidade se apoia em conjunto probatório autônomo não invalidado judicialmente.",
+        "teseType": "final",
+        "resumoDiscussao": "O Dr. Cleilton de Paiva Lima sustentou oralmente pelo impetrante Isaac Ramiro Bentes (03:12:15–03:17:27), impugnando decisão do Advogado-Geral da União que inadmitiu revisão de PAD (demissão de Procurador da Fazenda Nacional) apesar do superveniente arquivamento de inquérito penal no STF por ausência de prova de negócio jurídico simulado. O relator, Min. Sérgio Kukina (03:17:38–03:21:24), distinguiu o caso das hipóteses de reconhecimento de ilicitude de prova ou afastamento material de pressupostos da responsabilização, destacando a independência entre as instâncias penal e administrativa e votando pela denegação da segurança e prejudicialidade do agravo interno. Proclamado à unanimidade (03:21:25).",
+        "pautaItems": [
+          {
+            "item": 4,
+            "processo": "MS 32.224/DF",
+            "categoria": "Sustentações Orais",
+            "assunto": "Demissão ou Exoneração",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DENEGOU A SEGURANÇA",
+            "partes": [
+              {
+                "papel": "Impetrante",
+                "nome": "ISAAC RAMIRO BENTES"
+              },
+              {
+                "papel": "Impetrado",
+                "nome": "ADVOGADO GERAL DA UNIÃO"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Demissão ou Exoneração",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DENEGOU A SEGURANÇA",
+        "partes": [
+          {
+            "papel": "Impetrante",
+            "nome": "ISAAC RAMIRO BENTES"
+          },
+          {
+            "papel": "Impetrado",
+            "nome": "ADVOGADO GERAL DA UNIÃO"
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "heading": "EREsp 1.882.358/PE (Item 6 da pauta) — Irrepetibilidade de valores alimentares recebidos por decisão transitada em julgado rescindida",
+        "processNumber": "EREsp 1.882.358/PE (Item 6 da pauta)",
+        "theme": "Irrepetibilidade de valores alimentares recebidos por decisão transitada em julgado rescindida",
+        "timestamp": "03:21:43",
+        "seconds": 12103,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=12103s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 11,
+          "code": "11. Direito Previdenciário",
+          "short": "Direito Previdenciário"
+        },
+        "relator": "Min. Regina Helena Costa",
+        "relatores": [
+          {
+            "name": "Min. Regina Helena Costa",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime (providos os embargos de divergência para negar provimento ao recurso especial)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "É incabível a devolução de valores de caráter alimentar percebidos de boa-fé por servidor público ou segurado por força de decisão judicial transitada em julgado, posteriormente desconstituída em ação rescisória, quando pagos e levantados sob a presunção de definitividade do título executivo então válido (arts. 1.043 do CPC e 266 do RISTJ).",
+        "teseType": "final",
+        "resumoDiscussao": "A Procuradora Federal Dra. Rebeca Santa Cruz sustentou pelo INSS (03:22:46–03:32:16) pleiteando o não conhecimento dos embargos por falta de similitude fática ou sua rejeição à luz do art. 776 do CPC, alegando que o erro de cálculo em precatório de aposentadoria de ex-combatente fora impugnado antes do levantamento e que os valores integraram o espólio de José Augusto Ferreira da Silva. A relatora, Min. Regina Helena Costa (03:32:27–03:35:34), ratificou a admissibilidade e deu provimento aos embargos de divergência para negar provimento ao recurso especial, mantendo a jurisprudência da Primeira Seção sobre a boa-fé e a irrepetibilidade de prestações alimentares levantadas antes da desconstituição do título. O Dr. André Fonseca Roller dispensou sustentação oral e o resultado foi proclamado à unanimidade (03:35:35).",
+        "pautaItems": [
+          {
+            "item": 6,
+            "processo": "EREsp 1.882.358/PE",
+            "categoria": "Sustentações Orais",
+            "assunto": "Ex-combatentes",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "JOSÉ AUGUSTO FERREIRA DA SILVA - ESPÓLIO"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Ex-combatentes",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "JOSÉ AUGUSTO FERREIRA DA SILVA - ESPÓLIO"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "heading": "EREsp 1.988.295/SP (Item 7 da pauta) — Ação rescisória, isenção de COFINS (LC 70/1991) e Tema 71/STF",
+        "processNumber": "EREsp 1.988.295/SP (Item 7 da pauta)",
+        "theme": "Ação rescisória, isenção de COFINS (LC 70/1991) e Tema 71/STF",
+        "timestamp": "03:36:29",
+        "seconds": 12989,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=12989s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime (com ressalva de entendimento pessoal do relator quanto à solução pelos Temas 881 e 885/STF; presidência em exercício do Min. Paulo Sérgio Domingues; voto vogal do Min. Afrânio Vilela)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Na esteira das ARs 5.541 e 5.584/STJ, é cabível e procedente a ação rescisória para desconstituir acórdão em desconformidade com o entendimento do STF na ADC 1 e no Tema 71 da repercussão geral (legitimidade da revogação da isenção da COFINS da LC 70/1991 pelo art. 56 da Lei 9.430/1996 para sociedades civis), observadas as diretrizes da Súmula 343/STF e do Tema 136/STF.",
+        "teseType": "final",
+        "resumoDiscussao": "O Dr. Leandro Aguiar Piccino sustentou pela embargante Segurança e Vigilância Sudeste Ltda. (03:37:22–03:46:40) invocando o Tema 136/STF, a Súmula 343/STF e a Súmula 276/STJ (acórdão rescindendo de 2004, anterior ao Tema 71/STF de 2008), bem como, subsidiariamente, a perda de objeto pelos Temas 881 e 885/STF. O relator, Min. Gurgel de Faria (03:46:53–03:49:41), ressalvou seu entendimento pessoal vencido anteriormente quanto aos Temas 881 e 885/STF, mas aplicou a orientação recente da Primeira Seção nas ARs 5.541 e 5.584 para negar provimento aos embargos. Dispensada a sustentação do Dr. Leonardo Quintas Furtado (Fazenda Nacional) e registrado voto vogal do Min. Afrânio Vilela acompanhando o relator, proclamou-se o desprovimento à unanimidade (03:50:00).",
+        "pautaItems": [
+          {
+            "item": 7,
+            "processo": "EREsp 1.988.295/SP",
+            "categoria": "Sustentações Orais",
+            "assunto": "Cofins",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "SEGURANCA E VIGILANCIA SUDESTE LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "FAZENDA NACIONAL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Cofins",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "SEGURANCA E VIGILANCIA SUDESTE LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "FAZENDA NACIONAL"
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "heading": "EREsp 2.115.919/PR (Item 8 da pauta) — Ilegitimidade ativa do consumidor final de energia elétrica para excluir ICMS da base de PIS/COFINS",
+        "processNumber": "EREsp 2.115.919/PR (Item 8 da pauta)",
+        "theme": "Ilegitimidade ativa do consumidor final de energia elétrica para excluir ICMS da base de PIS/COFINS",
+        "timestamp": "03:50:14",
+        "seconds": 13814,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=13814s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Gurgel de Faria",
+        "relatores": [
+          {
+            "name": "Min. Gurgel de Faria",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Desprovido",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime (presidência em exercício do Min. Paulo Sérgio Domingues; voto vogal do Min. Afrânio Vilela)",
+        "isRelevant": true,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "Nos termos do art. 166 do CTN e do Tema 173/STJ, o consumidor final de energia elétrica (contribuinte de fato) não possui legitimidade ativa para discutir a exclusão do ICMS da base de cálculo do PIS e da COFINS incidentes nas faturas de energia elétrica, pois não integra a relação jurídico-tributária relativa a tais contribuições sociais.",
+        "teseType": "final",
+        "resumoDiscussao": "O Dr. Francisco Paludo sustentou pelas embargantes (Gazin Indústria e Comércio de Móveis e Eletrodomésticos S.A. e outras, 03:51:10–03:58:14) defendendo a aplicação do REsp 1.299.303/SC (Tema 537/STJ) para legitimar o consumidor final de serviço público concedido a pleitear a exclusão do ICMS da base de cálculo de PIS/COFINS nas faturas de energia. O relator, Min. Gurgel de Faria (03:58:29–03:59:50), aplicou o Tema 173/STJ e o art. 166 do CTN, assentando que a repercussão econômica do encargo não confere legitimidade ao adquirente contra a Fazenda Pública. Dispensada a sustentação do Dr. Thiago Kerensky de Morais Couto (Fazenda Nacional) e registrado voto vogal do Min. Afrânio Vilela acompanhando o relator, proclamou-se o desprovimento à unanimidade (04:00:06).",
+        "pautaItems": [
+          {
+            "item": 8,
+            "processo": "EREsp 2.115.919/PR",
+            "categoria": "Sustentações Orais",
+            "assunto": "PIS",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "GAZIN INDUSTRIA E COMERCIO DE MOVEIS E"
+              },
+              {
+                "papel": "Embargante",
+                "nome": "GAZIN INDUSTRIA DE COLCHOES LTDA."
+              },
+              {
+                "papel": "Embargante",
+                "nome": "GAZIN INDUSTRIA E COMERCIO DE MOLAS LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "FAZENDA NACIONAL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "PIS",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "GAZIN INDUSTRIA E COMERCIO DE MOVEIS E"
+          },
+          {
+            "papel": "Embargante",
+            "nome": "GAZIN INDUSTRIA DE COLCHOES LTDA."
+          },
+          {
+            "papel": "Embargante",
+            "nome": "GAZIN INDUSTRIA E COMERCIO DE MOLAS LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "FAZENDA NACIONAL"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "heading": "EAREsp 2.716.614/GO (Item 23 da pauta) — ICMS (julgamento em bloco)",
+        "processNumber": "EAREsp 2.716.614/GO (Item 23 da pauta)",
+        "theme": "ICMS (julgamento em bloco)",
+        "timestamp": "02:50:02",
+        "seconds": 10202,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Maria Thereza de Assis Moura",
+        "relatores": [
+          {
+            "name": "Min. Maria Thereza de Assis Moura",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido (julgamento em bloco)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime (aprovado em bloco antecipadamente às 02:50:02 e confirmado na abertura das 14h às 03:06:15)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, proclamado julgado antecipadamente às 02:50:02 (e confirmado às 03:06:15), provendo os embargos de divergência do Ministério Público Federal em face de Auto Posto Antena 104 Ltda. e outros, em consonância com a pauta oficial (DEU PROVIMENTO).",
+        "pautaItems": [
+          {
+            "item": 23,
+            "processo": "EAREsp 2.716.614/GO",
+            "categoria": "Bloco",
+            "assunto": "ICMS/ Imposto sobre Circulação de Mercadorias",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "AUTO POSTO ANTENA 104 LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "AUTO POSTO RIANAPOLIS LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "EFAM COMERCIO VAREJISTA DE COMBUSTIVEIS LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "AUTO POSTO GUAPO LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "AUTO POSTO K 59 LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "POSTO ALTO HORIZONTE LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "AUTO POSTO K 62 LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "TRANSPORTES SAO BENTO EIRELI"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "LIBERDADE COMBUSTIVEIS LTDA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "L M COMERCIO DE DERIVADOS DE PETROLEO LTDA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "ICMS/ Imposto sobre Circulação de Mercadorias",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "AUTO POSTO ANTENA 104 LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "AUTO POSTO RIANAPOLIS LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "EFAM COMERCIO VAREJISTA DE COMBUSTIVEIS LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "AUTO POSTO GUAPO LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "AUTO POSTO K 59 LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "POSTO ALTO HORIZONTE LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "AUTO POSTO K 62 LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "TRANSPORTES SAO BENTO EIRELI"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "LIBERDADE COMBUSTIVEIS LTDA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "L M COMERCIO DE DERIVADOS DE PETROLEO LTDA"
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "heading": "AR 7.672/MS (Item 24 da pauta) — Área de Preservação Permanente (julgamento em bloco)",
+        "processNumber": "AR 7.672/MS (Item 24 da pauta)",
+        "theme": "Área de Preservação Permanente (julgamento em bloco)",
+        "timestamp": "02:50:02",
+        "seconds": 10202,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 12,
+          "code": "12. Direito Ambiental Urbanístico",
+          "short": "Direito Ambiental Urbanístico"
+        },
+        "relator": "Min. Marco Aurélio Bellizze",
+        "relatores": [
+          {
+            "name": "Min. Marco Aurélio Bellizze",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Julgada improcedente",
+        "resultadoCategory": "outros",
+        "resultadoLabel": "Julgada improcedente",
+        "votacao": "Unânime (aprovado em bloco antecipadamente às 02:50:02 e confirmado na abertura das 14h às 03:06:15)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, julgando improcedente a ação rescisória movida por João Alberto de Oliveira e Edméa Aparecida Garcia de Oliveira em face do Ministério Público do Estado de Mato Grosso do Sul, em consonância com a pauta oficial (JULGOU IMPROCEDENTE).",
+        "pautaItems": [
+          {
+            "item": 24,
+            "processo": "AR 7.672/MS",
+            "categoria": "Bloco",
+            "assunto": "Área de Preservação Permanente",
+            "temaRepetitivo": "",
+            "resultadoOficial": "JULGOU IMPROCEDENTE",
+            "partes": [
+              {
+                "papel": "Autor",
+                "nome": "JOÃO ALBERTO DE OLIVEIRA"
+              },
+              {
+                "papel": "Autor",
+                "nome": "EDMÉA APARECIDA GARCIA DE OLIVEIRA"
+              },
+              {
+                "papel": "Réu",
+                "nome": "MINISTÉRIO PÚBLICO DO ESTADO DE MATO GROSSO DO SUL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Área de Preservação Permanente",
+        "temaRepetitivo": "",
+        "resultadoOficial": "JULGOU IMPROCEDENTE",
+        "partes": [
+          {
+            "papel": "Autor",
+            "nome": "JOÃO ALBERTO DE OLIVEIRA"
+          },
+          {
+            "papel": "Autor",
+            "nome": "EDMÉA APARECIDA GARCIA DE OLIVEIRA"
+          },
+          {
+            "papel": "Réu",
+            "nome": "MINISTÉRIO PÚBLICO DO ESTADO DE MATO GROSSO DO SUL"
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "heading": "EREsp 1.184.023/RS (Item 25 da pauta) — IRPF (julgamento em bloco)",
+        "processNumber": "EREsp 1.184.023/RS (Item 25 da pauta)",
+        "theme": "IRPF (julgamento em bloco)",
+        "timestamp": "02:50:02",
+        "seconds": 10202,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Marco Aurélio Bellizze",
+        "relatores": [
+          {
+            "name": "Min. Marco Aurélio Bellizze",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido (julgamento em bloco)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime (aprovado em bloco antecipadamente às 02:50:02 e confirmado na abertura das 14h às 03:06:15)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, provendo os embargos de divergência de Cairo Medeiros Rodrigues e outros em face da Fazenda Nacional, em consonância com a pauta oficial (DEU PROVIMENTO).",
+        "pautaItems": [
+          {
+            "item": 25,
+            "processo": "EREsp 1.184.023/RS",
+            "categoria": "Bloco",
+            "assunto": "IRPF/Imposto de Renda de Pessoa Física",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "CAIRO MEDEIROS RODRIGUES"
+              },
+              {
+                "papel": "Embargante",
+                "nome": "GELSON CARDOSO AZAMBUJA"
+              },
+              {
+                "papel": "Embargante",
+                "nome": "DALVENIR PEREIRA DE OLIVEIRA"
+              },
+              {
+                "papel": "Embargante",
+                "nome": "CLEBER RODRIGUES TELES"
+              },
+              {
+                "papel": "Embargante",
+                "nome": "GILBERTO MENDES ANTUNES"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "FAZENDA NACIONAL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "IRPF/Imposto de Renda de Pessoa Física",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "CAIRO MEDEIROS RODRIGUES"
+          },
+          {
+            "papel": "Embargante",
+            "nome": "GELSON CARDOSO AZAMBUJA"
+          },
+          {
+            "papel": "Embargante",
+            "nome": "DALVENIR PEREIRA DE OLIVEIRA"
+          },
+          {
+            "papel": "Embargante",
+            "nome": "CLEBER RODRIGUES TELES"
+          },
+          {
+            "papel": "Embargante",
+            "nome": "GILBERTO MENDES ANTUNES"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "FAZENDA NACIONAL"
+          }
+        ]
+      },
+      {
+        "index": 20,
+        "heading": "EDcl na Rcl 49.675/DF (Item 26 da pauta) — Política de Preço Mínimo / Setor Sucroalcooleiro (julgamento em bloco)",
+        "processNumber": "EDcl na Rcl 49.675/DF (Item 26 da pauta)",
+        "theme": "Política de Preço Mínimo / Setor Sucroalcooleiro (julgamento em bloco)",
+        "timestamp": "02:50:02",
+        "seconds": 10202,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 7,
+          "code": "7. Responsabilidade Civil da Administração",
+          "short": "Responsabilidade Civil da Administração"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido (embargos de declaração acolhidos com efeitos modificativos em bloco)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime (aprovado em bloco antecipadamente às 02:50:02 e confirmado na abertura das 14h às 03:06:15)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, acolhendo os embargos de declaração da União com efeitos modificativos (em face de Usina Caeté S.A., Delta Sucroenergia S.A. e fundos credores), em consonância com a pauta oficial (ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS).",
+        "pautaItems": [
+          {
+            "item": 26,
+            "processo": "EDcl na Rcl 49.675/DF",
+            "categoria": "Bloco",
+            "assunto": "Política de Preço Mínimo",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "UNIÃO"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "USINA CAETE S A"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "DELTA SUCROENERGIA S.A - ASSISTENTE"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "SG 4870 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "SG 4870 II FUNDO DE INVESTIMENTO EM DIREITOS"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "QG DISTRESSED FUNDO DE INVESTIMENTO EM DIREITOS"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "QG PRIM FUNDO DE INVESTIMENTO EM DIREITOS"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "QG DISTRESSED II FUNDO DE INVESTIMENTO EM DIREITOS"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Política de Preço Mínimo",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "UNIÃO"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "USINA CAETE S A"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "DELTA SUCROENERGIA S.A - ASSISTENTE"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "SG 4870 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "SG 4870 II FUNDO DE INVESTIMENTO EM DIREITOS"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "QG DISTRESSED FUNDO DE INVESTIMENTO EM DIREITOS"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "QG PRIM FUNDO DE INVESTIMENTO EM DIREITOS"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "QG DISTRESSED II FUNDO DE INVESTIMENTO EM DIREITOS"
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "heading": "EDcl na Rcl 49.376/DF (Item 27 da pauta) — Responsabilidade da Administração / Setor Sucroalcooleiro (julgamento em bloco)",
+        "processNumber": "EDcl na Rcl 49.376/DF (Item 27 da pauta)",
+        "theme": "Responsabilidade da Administração / Setor Sucroalcooleiro (julgamento em bloco)",
+        "timestamp": "02:50:02",
+        "seconds": 10202,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 7,
+          "code": "7. Responsabilidade Civil da Administração",
+          "short": "Responsabilidade Civil da Administração"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido (embargos de declaração acolhidos com efeitos modificativos em bloco)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime (aprovado em bloco antecipadamente às 02:50:02 e confirmado na abertura das 14h às 03:06:15)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, acolhendo os embargos de declaração da União com efeitos modificativos (em face de Usinas Reunidas Seresta S/A e fundos credores), em consonância com a pauta oficial (ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS).",
+        "pautaItems": [
+          {
+            "item": 27,
+            "processo": "EDcl na Rcl 49.376/DF",
+            "categoria": "Bloco",
+            "assunto": "Responsabilidade da Administração",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "UNIÃO"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "USINAS REUNIDAS SERESTA S/A - EM RECUPERACAO JUDICIAL"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "QG DISTRESSED FUNDO DE INVESTIMENTO EM DIREITOS"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "QG PRIM FUNDO DE INVESTIMENTO EM DIREITOS"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "QG DISTRESSED II FUNDO DE INVESTIMENTO EM DIREITOS"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Responsabilidade da Administração",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "UNIÃO"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "USINAS REUNIDAS SERESTA S/A - EM RECUPERACAO JUDICIAL"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "QG DISTRESSED FUNDO DE INVESTIMENTO EM DIREITOS"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "QG PRIM FUNDO DE INVESTIMENTO EM DIREITOS"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "QG DISTRESSED II FUNDO DE INVESTIMENTO EM DIREITOS"
+          }
+        ]
+      },
+      {
+        "index": 22,
+        "heading": "EDcl na Rcl 49.305/DF (Item 28 da pauta) — Responsabilidade da Administração / Setor Sucroalcooleiro (julgamento em bloco)",
+        "processNumber": "EDcl na Rcl 49.305/DF (Item 28 da pauta)",
+        "theme": "Responsabilidade da Administração / Setor Sucroalcooleiro (julgamento em bloco)",
+        "timestamp": "02:50:02",
+        "seconds": 10202,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 7,
+          "code": "7. Responsabilidade Civil da Administração",
+          "short": "Responsabilidade Civil da Administração"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Provido (embargos de declaração acolhidos com efeitos modificativos em bloco)",
+        "resultadoCategory": "provido",
+        "resultadoLabel": "Provido",
+        "votacao": "Unânime (aprovado em bloco antecipadamente às 02:50:02 e confirmado na abertura das 14h às 03:06:15)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, acolhendo os embargos de declaração da União com efeitos modificativos (em face de Usina Cansanção de Sinimbu S.A. e Banco Máxima S/A), em consonância com a pauta oficial (ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS).",
+        "pautaItems": [
+          {
+            "item": 28,
+            "processo": "EDcl na Rcl 49.305/DF",
+            "categoria": "Bloco",
+            "assunto": "Responsabilidade da Administração",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "UNIÃO"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "USINA CANSANCAO DE SINIMBU SA - EM RECUPERACAO"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "BANCO MÁXIMA S/A"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Responsabilidade da Administração",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "UNIÃO"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "USINA CANSANCAO DE SINIMBU SA - EM RECUPERACAO"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "BANCO MÁXIMA S/A"
+          }
+        ]
+      },
+      {
+        "index": 23,
+        "heading": "CC 206.921/DF (Item 29 da pauta) — Improbidade Administrativa (julgamento em bloco)",
+        "processNumber": "CC 206.921/DF (Item 29 da pauta)",
+        "theme": "Improbidade Administrativa (julgamento em bloco)",
+        "timestamp": "02:50:02",
+        "seconds": 10202,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 1,
+          "code": "1. Improbidade Administrativa",
+          "short": "Improbidade Administrativa"
+        },
+        "relator": "Min. Afrânio Vilela",
+        "relatores": [
+          {
+            "name": "Min. Afrânio Vilela",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Desprovido (negado provimento ao agravo interno em bloco)",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime (aprovado em bloco antecipadamente às 02:50:02 e confirmado na abertura das 14h às 03:06:15)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Primeiro incidente listado na pauta sob o registro 2024/0274310-2, integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, negando provimento ao agravo interno nos termos da pauta oficial (NEGOU PROVIMENTO AO AGRAVO INTERNO). Preservada a individualização dos itens 29 e 30 por corresponderem a múltiplos incidentes cadastrados no mesmo registro.",
+        "pautaItems": [
+          {
+            "item": 29,
+            "processo": "CC 206.921/DF",
+            "categoria": "Bloco",
+            "assunto": "Improbidade Administrativa",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          },
+          {
+            "item": 30,
+            "processo": "CC 206.921/DF",
+            "categoria": "Bloco",
+            "assunto": "Improbidade Administrativa",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Improbidade Administrativa",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": []
+      },
+      {
+        "index": 24,
+        "heading": "CC 206.921/DF (Item 30 da pauta) — Improbidade Administrativa (julgamento em bloco)",
+        "processNumber": "CC 206.921/DF (Item 30 da pauta)",
+        "theme": "Improbidade Administrativa (julgamento em bloco)",
+        "timestamp": "02:50:02",
+        "seconds": 10202,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=10202s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 1,
+          "code": "1. Improbidade Administrativa",
+          "short": "Improbidade Administrativa"
+        },
+        "relator": "Min. Afrânio Vilela",
+        "relatores": [
+          {
+            "name": "Min. Afrânio Vilela",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Desprovido (negado provimento ao agravo interno em bloco)",
+        "resultadoCategory": "desprovido",
+        "resultadoLabel": "Desprovido",
+        "votacao": "Unânime (aprovado em bloco antecipadamente às 02:50:02 e confirmado na abertura das 14h às 03:06:15)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Segundo incidente listado na pauta sob o registro 2024/0274310-2, integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, negando provimento ao agravo interno nos termos da pauta oficial (NEGOU PROVIMENTO AO AGRAVO INTERNO).",
+        "pautaItems": [
+          {
+            "item": 29,
+            "processo": "CC 206.921/DF",
+            "categoria": "Bloco",
+            "assunto": "Improbidade Administrativa",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          },
+          {
+            "item": 30,
+            "processo": "CC 206.921/DF",
+            "categoria": "Bloco",
+            "assunto": "Improbidade Administrativa",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Improbidade Administrativa",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+        "partes": []
+      },
+      {
+        "index": 25,
+        "heading": "MS 32.229/DF (Item 1 da pauta) — Repasse de Verbas Públicas (adiado na abertura)",
+        "processNumber": "MS 32.229/DF (Item 1 da pauta)",
+        "theme": "Repasse de Verbas Públicas (adiado na abertura)",
+        "timestamp": "03:06:50",
+        "seconds": 11210,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11210s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 5,
+          "code": "5. Atos Administrativos",
+          "short": "Atos Administrativos"
+        },
+        "relator": "Min. Herman Benjamin",
+        "relatores": [
+          {
+            "name": "Min. Herman Benjamin",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": true
+          }
+        ],
+        "resultado": "Adiado",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão (adiado na abertura)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": true,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Adiamento de julgamento anunciado pela Secretaria na abertura da sessão das 14h (03:06:50), em consonância com a pauta oficial (ADIAMENTO DE JULGAMENTO; partes Otto Roberto Mendonça de Alencar Filho vs. Ministro das Relações Institucionais da Presidência). Não houve debate de mérito nem manifestação oral do relator nesta sessão.",
+        "pautaItems": [
+          {
+            "item": 1,
+            "processo": "MS 32.229/DF",
+            "categoria": "Destaque da Presidência",
+            "assunto": "Repasse de Verbas Públicas",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+            "partes": [
+              {
+                "papel": "Impetrante",
+                "nome": "OTTO ROBERTO MENDONCA DE ALENCAR FILHO"
+              },
+              {
+                "papel": "Impetrado",
+                "nome": "MINISTRO DAS RELAÇÕES INSTITUCIONAIS DA PRESIDÊNCIA"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Repasse de Verbas Públicas",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+        "partes": [
+          {
+            "papel": "Impetrante",
+            "nome": "OTTO ROBERTO MENDONCA DE ALENCAR FILHO"
+          },
+          {
+            "papel": "Impetrado",
+            "nome": "MINISTRO DAS RELAÇÕES INSTITUCIONAIS DA PRESIDÊNCIA"
+          }
+        ]
+      },
+      {
+        "index": 26,
+        "heading": "Embargos Infringentes em AR 2.702/MG (Item 2 da pauta) — ICMS (retirado de pauta)",
+        "processNumber": "Embargos Infringentes em AR 2.702/MG (Item 2 da pauta)",
+        "theme": "ICMS (retirado de pauta)",
+        "timestamp": "03:07:10",
+        "seconds": 11230,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11230s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Teodoro Silva Santos",
+        "relatores": [
+          {
+            "name": "Min. Teodoro Silva Santos",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Retirado de pauta",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão (retirado de pauta pelo relator na abertura)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Na abertura da sessão das 14h (03:07:10), o relator, Min. Teodoro Silva Santos, retirou o feito de pauta (ArcelorMittal Inox Brasil S/A vs. Estado de Minas Gerais) após diálogo com a Min. Maria Thereza de Assis Moura, invocando os princípios da instrumentalidade das formas e da celeridade, em conformidade com a pauta oficial (RETIRADA DE PAUTA).",
+        "pautaItems": [
+          {
+            "item": 2,
+            "processo": "EMBARGOS INFRINGENTES EM AR 2.702/MG",
+            "categoria": "Sustentações Orais",
+            "assunto": "ICMS/ Imposto sobre Circulação de Mercadorias",
+            "temaRepetitivo": "",
+            "resultadoOficial": "RETIRADA DE PAUTA",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "ARCELORMITTAL INOX BRASIL S/A"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "ESTADO DE MINAS GERAIS"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "ICMS/ Imposto sobre Circulação de Mercadorias",
+        "temaRepetitivo": "",
+        "resultadoOficial": "RETIRADA DE PAUTA",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "ARCELORMITTAL INOX BRASIL S/A"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "ESTADO DE MINAS GERAIS"
+          }
+        ]
+      },
+      {
+        "index": 27,
+        "heading": "AgInt nos EREsp 1.428.953/BA (Item 3 da pauta) — Dívida Ativa / Execução Fiscal (retirado de pauta)",
+        "processNumber": "AgInt nos EREsp 1.428.953/BA (Item 3 da pauta)",
+        "theme": "Dívida Ativa / Execução Fiscal (retirado de pauta)",
+        "timestamp": "03:07:42",
+        "seconds": 11262,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11262s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Paulo Sérgio Domingues",
+        "relatores": [
+          {
+            "name": "Min. Paulo Sérgio Domingues",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Retirado de pauta",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão (retirado de pauta na abertura)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Retirada de pauta anunciada pela Secretaria às 03:07:42, tendo o relator, Min. Paulo Sérgio Domingues, registrado às 03:08:24 que recebeu as partes e estas manifestaram interesse na realização de acordo (Kia Motors Corporation vs. Fazenda Nacional; em consonância com RETIRADA DE PAUTA na pauta oficial). Nota cadastral: o endpoint de sustentações orais vincula o Dr. Leonardo Quintas Furtado a ALB VEICULOS ESPECIAIS LTDA, parte não listada nos metadados do item.",
+        "pautaItems": [
+          {
+            "item": 3,
+            "processo": "AgInt nos EREsp 1.428.953/BA",
+            "categoria": "Sustentações Orais",
+            "assunto": "Dívida Ativa (Execução Fiscal)",
+            "temaRepetitivo": "",
+            "resultadoOficial": "RETIRADA DE PAUTA",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "KIA MOTORS CORPORATION"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "FAZENDA NACIONAL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Dívida Ativa (Execução Fiscal)",
+        "temaRepetitivo": "",
+        "resultadoOficial": "RETIRADA DE PAUTA",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "KIA MOTORS CORPORATION"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "FAZENDA NACIONAL"
+          }
+        ]
+      },
+      {
+        "index": 28,
+        "heading": "AR 7.793/BA (Item 5 da pauta) — Direito Administrativo e Outras Matérias de Direito Público (retirada de pauta)",
+        "processNumber": "AR 7.793/BA (Item 5 da pauta)",
+        "theme": "Direito Administrativo e Outras Matérias de Direito Público (retirada de pauta)",
+        "timestamp": "03:07:06",
+        "seconds": 11226,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11226s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 5,
+          "code": "5. Atos Administrativos",
+          "short": "Atos Administrativos"
+        },
+        "relator": "Min. Francisco Falcão",
+        "relatores": [
+          {
+            "name": "Min. Francisco Falcão",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Retirado de pauta",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão (retirado de pauta na abertura)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Retirada de pauta anunciada pela Secretaria na abertura da sessão das 14h (03:07:06), que informou tratar-se da Ação Rescisória 7.793 da Bahia (confirmando a UF /BA, ausente no JSON da pauta oficial; partes indicadas nas inscrições de sustentação oral: Estado da Bahia e José Roberto da Silva Lemos).",
+        "pautaItems": [
+          {
+            "item": 5,
+            "processo": "AR 7.793",
+            "categoria": "Sustentações Orais",
+            "assunto": "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO",
+            "temaRepetitivo": "",
+            "resultadoOficial": "RETIRADA DE PAUTA",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO",
+        "temaRepetitivo": "",
+        "resultadoOficial": "RETIRADA DE PAUTA",
+        "partes": []
+      },
+      {
+        "index": 29,
+        "heading": "EREsp 2.152.055/SP (Item 10 da pauta) — PIS (adiado na abertura)",
+        "processNumber": "EREsp 2.152.055/SP (Item 10 da pauta)",
+        "theme": "PIS (adiado na abertura)",
+        "timestamp": "03:06:34",
+        "seconds": 11194,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11194s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Paulo Sérgio Domingues",
+        "relatores": [
+          {
+            "name": "Min. Paulo Sérgio Domingues",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão (adiado na abertura)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Adiamento anunciado pela Secretaria na abertura da sessão das 14h (03:06:34), envolvendo Di Marino Comércio de Bolsas e Acessórios - Leste Ltda. vs. Fazenda Nacional, em consonância com a pauta oficial (ADIAMENTO DE JULGAMENTO).",
+        "pautaItems": [
+          {
+            "item": 10,
+            "processo": "EREsp 2.152.055/SP",
+            "categoria": "Sustentações Orais",
+            "assunto": "PIS",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "DI MARINO COMERCIO DE BOLSAS E ACESSORIOS - LESTE"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "FAZENDA NACIONAL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "PIS",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "DI MARINO COMERCIO DE BOLSAS E ACESSORIOS - LESTE"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "FAZENDA NACIONAL"
+          }
+        ]
+      },
+      {
+        "index": 30,
+        "heading": "REsp 2.228.998 (Item 11 da pauta) — COFINS (retirado de pauta)",
+        "processNumber": "REsp 2.228.998 (Item 11 da pauta)",
+        "theme": "COFINS (retirado de pauta)",
+        "timestamp": "03:07:00",
+        "seconds": 11220,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11220s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Francisco Falcão",
+        "relatores": [
+          {
+            "name": "Min. Francisco Falcão",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Retirado de pauta",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão (retirado de pauta na abertura)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Retirada de pauta anunciada pela Secretaria na abertura da sessão das 14h (03:07:00), em conformidade com a pauta oficial (RETIRADA DE PAUTA; partes indicadas nas inscrições de sustentação oral: Tim Celular S.A. e Fazenda Nacional).",
+        "pautaItems": [
+          {
+            "item": 11,
+            "processo": "REsp 2.228.998",
+            "categoria": "Sustentações Orais",
+            "assunto": "Cofins",
+            "temaRepetitivo": "",
+            "resultadoOficial": "RETIRADA DE PAUTA",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Cofins",
+        "temaRepetitivo": "",
+        "resultadoOficial": "RETIRADA DE PAUTA",
+        "partes": []
+      },
+      {
+        "index": 31,
+        "heading": "AR 7.416/DF (Item 14 da pauta) — COFINS (adiada na abertura)",
+        "processNumber": "AR 7.416/DF (Item 14 da pauta)",
+        "theme": "COFINS (adiada na abertura)",
+        "timestamp": "03:06:44",
+        "seconds": 11204,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11204s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Marco Aurélio Bellizze",
+        "relatores": [
+          {
+            "name": "Min. Marco Aurélio Bellizze",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão (adiado na abertura)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Adiamento de voto-vista anunciado pela Secretaria na abertura da sessão das 14h (03:06:44), que informou tratar-se da Ação Rescisória 7.416/DF (confirmando a UF /DF, ausente no JSON da pauta oficial), em conformidade com o resultado cadastral (ADIAMENTO DE JULGAMENTO).",
+        "pautaItems": [
+          {
+            "item": 14,
+            "processo": "AR 7.416",
+            "categoria": "Votos-Vista",
+            "assunto": "Cofins",
+            "temaRepetitivo": "",
+            "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Cofins",
+        "temaRepetitivo": "",
+        "resultadoOficial": "ADIAMENTO DE JULGAMENTO",
+        "partes": []
+      },
+      {
+        "index": 32,
+        "heading": "AR 6.368 (Item 20 da pauta) — COFINS (retirada de pauta)",
+        "processNumber": "AR 6.368 (Item 20 da pauta)",
+        "theme": "COFINS (retirada de pauta)",
+        "timestamp": "03:07:03",
+        "seconds": 11223,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11223s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Francisco Falcão",
+        "relatores": [
+          {
+            "name": "Min. Francisco Falcão",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Retirado de pauta",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão (retirado de pauta na abertura)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Retirada de pauta anunciada pela Secretaria na abertura da sessão das 14h (03:07:03), referida oralmente como agravo interno na Ação Rescisória 6.368, em conformidade com o cadastro da pauta oficial (RETIRADA DE PAUTA).",
+        "pautaItems": [
+          {
+            "item": 20,
+            "processo": "AR 6.368",
+            "categoria": "Destaques",
+            "assunto": "Cofins",
+            "temaRepetitivo": "",
+            "resultadoOficial": "RETIRADA DE PAUTA",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Cofins",
+        "temaRepetitivo": "",
+        "resultadoOficial": "RETIRADA DE PAUTA",
+        "partes": []
+      },
+      {
+        "index": 33,
+        "heading": "AgInt nos EDcl nos EREsp 1.882.561/AL (Item 9 da pauta) — Dívida Ativa / Execução Fiscal (adiado em plenário para 09/12/2026)",
+        "processNumber": "AgInt nos EDcl nos EREsp 1.882.561/AL (Item 9 da pauta)",
+        "theme": "Dívida Ativa / Execução Fiscal (adiado em plenário para 09/12/2026)",
+        "timestamp": "03:11:10",
+        "seconds": 11470,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11470s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Teodoro Silva Santos",
+        "relatores": [
+          {
+            "name": "Min. Teodoro Silva Santos",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Após intervenção do Min. Herman Benjamin sobre a impossibilidade de alcançar todos os processos dentro do horário regimental, a Secretaria anunciou às 03:11:10 o adiamento deste feito (Convenção Batista Alagoana vs. Fazenda Nacional) para a sessão em continuidade de 09/12/2026 às 13h59. Ressalva cadastral: o JSON oficial da pauta (compartilhado pela sessão continuada) consigna NEGOU PROVIMENTO, resultado não proferido na transmissão de 03/12/2026; ademais, o endpoint de sustentações orais vincula o Dr. Pedro Luca de Barros Melo a nome não constante das partes autuadas.",
+        "pautaItems": [
+          {
+            "item": 9,
+            "processo": "AgInt nos EDcl nos EREsp 1.882.561/AL",
+            "categoria": "Sustentações Orais",
+            "assunto": "Dívida Ativa (Execução Fiscal)",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "CONVENCAO BATISTA ALAGOANA"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "FAZENDA NACIONAL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Dívida Ativa (Execução Fiscal)",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "CONVENCAO BATISTA ALAGOANA"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "FAZENDA NACIONAL"
+          }
+        ]
+      },
+      {
+        "index": 34,
+        "heading": "AR 7.525/DF (Item 12 da pauta) — Anistia Política (adiada em plenário para 09/12/2026)",
+        "processNumber": "AR 7.525/DF (Item 12 da pauta)",
+        "theme": "Anistia Política (adiada em plenário para 09/12/2026)",
+        "timestamp": "03:11:15",
+        "seconds": 11475,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11475s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 5,
+          "code": "5. Atos Administrativos",
+          "short": "Atos Administrativos"
+        },
+        "relator": "Min. Regina Helena Costa",
+        "relatores": [
+          {
+            "name": "Min. Regina Helena Costa",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Adiamento anunciado pela Secretaria às 03:11:15 (União vs. Werner Kannenberg) para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta (compartilhado pela sessão continuada) registra JULGOU PROCEDENTE, deliberação que não ocorreu na gravação de 03/12/2026.",
+        "pautaItems": [
+          {
+            "item": 12,
+            "processo": "AR 7.525/DF",
+            "categoria": "Sustentações Orais",
+            "assunto": "Anistia Política",
+            "temaRepetitivo": "",
+            "resultadoOficial": "JULGOU PROCEDENTE",
+            "partes": [
+              {
+                "papel": "Autor",
+                "nome": "UNIÃO"
+              },
+              {
+                "papel": "Réu",
+                "nome": "WERNER KANNENBERG"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Anistia Política",
+        "temaRepetitivo": "",
+        "resultadoOficial": "JULGOU PROCEDENTE",
+        "partes": [
+          {
+            "papel": "Autor",
+            "nome": "UNIÃO"
+          },
+          {
+            "papel": "Réu",
+            "nome": "WERNER KANNENBERG"
+          }
+        ]
+      },
+      {
+        "index": 35,
+        "heading": "EREsp 2.134.586/RS (Item 13 da pauta) — PIS (adiado em plenário para 09/12/2026)",
+        "processNumber": "EREsp 2.134.586/RS (Item 13 da pauta)",
+        "theme": "PIS (adiado em plenário para 09/12/2026)",
+        "timestamp": "03:11:22",
+        "seconds": 11482,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11482s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Paulo Sérgio Domingues",
+        "relatores": [
+          {
+            "name": "Min. Paulo Sérgio Domingues",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Adiamento anunciado pela Secretaria às 03:11:22 (Fazenda Nacional vs. Copesul - Cia. Petroquímica do Sul) para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra DEU PROVIMENTO, resultado não deliberado na sessão de 03/12/2026.",
+        "pautaItems": [
+          {
+            "item": 13,
+            "processo": "EREsp 2.134.586/RS",
+            "categoria": "Sustentações Orais",
+            "assunto": "PIS",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "FAZENDA NACIONAL"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "COPESUL-CIA PETROQUIMICA DO SUL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "PIS",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "FAZENDA NACIONAL"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "COPESUL-CIA PETROQUIMICA DO SUL"
+          }
+        ]
+      },
+      {
+        "index": 36,
+        "heading": "PUIL 5.696/MS (Item 15 da pauta) — Processo sob segredo de justiça (adiado em plenário para 09/12/2026)",
+        "processNumber": "PUIL 5.696/MS (Item 15 da pauta)",
+        "theme": "Processo sob segredo de justiça (adiado em plenário para 09/12/2026)",
+        "timestamp": "03:11:31",
+        "seconds": 11491,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11491s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 4,
+          "code": "4. Servidor Público Civil e Militar",
+          "short": "Servidor Público Civil e Militar"
+        },
+        "relator": "Min. Teodoro Silva Santos",
+        "relatores": [
+          {
+            "name": "Min. Teodoro Silva Santos",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Adiamento do voto-vista anunciado pela Secretaria às 03:11:31 para a sessão em continuidade de 09/12/2026. Nota de privacidade: o feito tramita sob segredo de justiça no cadastro oficial (segredojustica: true; assunto cadastral: Contrato Temporário de Mão de Obra — Lei 8.745/1993), não tendo havido qualquer exposição de partes, advogados ou mérito na transmissão oral nem neste relato.",
+        "pautaItems": [
+          {
+            "item": 15,
+            "processo": "PEDIDO DE UNIFORMIZAÇÃO DE INTERPRETAÇÃO DE LEI 5.696/MS",
+            "categoria": "Votos-Vista",
+            "assunto": "Contrato Temporário de Mão de Obra L 8.745/1993",
+            "temaRepetitivo": "",
+            "resultadoOficial": "",
+            "partes": [
+              {
+                "papel": "Requerente",
+                "nome": "ESTADO DE MATO GROSSO DO SUL"
+              },
+              {
+                "papel": "Requerido",
+                "nome": "J L F"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Contrato Temporário de Mão de Obra L 8.745/1993",
+        "temaRepetitivo": "",
+        "resultadoOficial": "",
+        "partes": [
+          {
+            "papel": "Requerente",
+            "nome": "ESTADO DE MATO GROSSO DO SUL"
+          },
+          {
+            "papel": "Requerido",
+            "nome": "J L F"
+          }
+        ]
+      },
+      {
+        "index": 37,
+        "heading": "EREsp 1.896.035/BA (Item 16 da pauta) — Desapropriação (adiado em plenário para 09/12/2026)",
+        "processNumber": "EREsp 1.896.035/BA (Item 16 da pauta)",
+        "theme": "Desapropriação (adiado em plenário para 09/12/2026)",
+        "timestamp": "03:11:33",
+        "seconds": 11493,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11493s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 2,
+          "code": "2. Desapropriação / Intervenção do Estado",
+          "short": "Desapropriação / Intervenção do Estado"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Primeiro incidente cadastrado sob o registro 2020/0243307-3 (referido oralmente pela Secretaria às 03:11:33 como agravos internos nos EREsp 1.896.035/BA), cujo julgamento em voto-vista foi adiado para 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra DEU PROVIMENTO, resultado não deliberado na sessão de 03/12/2026.",
+        "pautaItems": [
+          {
+            "item": 16,
+            "processo": "EREsp 1.896.035/BA",
+            "categoria": "Votos-Vista",
+            "assunto": "Desapropriação",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO",
+            "partes": []
+          },
+          {
+            "item": 17,
+            "processo": "EREsp 1.896.035/BA",
+            "categoria": "Votos-Vista",
+            "assunto": "Desapropriação",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Desapropriação",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO",
+        "partes": []
+      },
+      {
+        "index": 38,
+        "heading": "EREsp 1.896.035/BA (Item 17 da pauta) — Desapropriação (adiado em plenário para 09/12/2026)",
+        "processNumber": "EREsp 1.896.035/BA (Item 17 da pauta)",
+        "theme": "Desapropriação (adiado em plenário para 09/12/2026)",
+        "timestamp": "03:11:33",
+        "seconds": 11493,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11493s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 2,
+          "code": "2. Desapropriação / Intervenção do Estado",
+          "short": "Desapropriação / Intervenção do Estado"
+        },
+        "relator": "Min. Sérgio Kukina",
+        "relatores": [
+          {
+            "name": "Min. Sérgio Kukina",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Segundo incidente cadastrado sob o registro 2020/0243307-3, igualmente adiado às 03:11:33 para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra DEU PROVIMENTO, resultado não deliberado na sessão de 03/12/2026.",
+        "pautaItems": [
+          {
+            "item": 16,
+            "processo": "EREsp 1.896.035/BA",
+            "categoria": "Votos-Vista",
+            "assunto": "Desapropriação",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO",
+            "partes": []
+          },
+          {
+            "item": 17,
+            "processo": "EREsp 1.896.035/BA",
+            "categoria": "Votos-Vista",
+            "assunto": "Desapropriação",
+            "temaRepetitivo": "",
+            "resultadoOficial": "DEU PROVIMENTO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "Desapropriação",
+        "temaRepetitivo": "",
+        "resultadoOficial": "DEU PROVIMENTO",
+        "partes": []
+      },
+      {
+        "index": 39,
+        "heading": "EREsp 2.182.950 (Item 18 da pauta) — PIS (adiado em plenário para 09/12/2026)",
+        "processNumber": "EREsp 2.182.950 (Item 18 da pauta)",
+        "theme": "PIS (adiado em plenário para 09/12/2026)",
+        "timestamp": "03:11:41",
+        "seconds": 11501,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11501s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Regina Helena Costa",
+        "relatores": [
+          {
+            "name": "Min. Regina Helena Costa",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Voto-vista adiado pela Secretaria às 03:11:41 para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO, resultado não proferido na transmissão de 03/12/2026.",
+        "pautaItems": [
+          {
+            "item": 18,
+            "processo": "EREsp 2.182.950",
+            "categoria": "Votos-Vista",
+            "assunto": "PIS",
+            "temaRepetitivo": "",
+            "resultadoOficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "PIS",
+        "temaRepetitivo": "",
+        "resultadoOficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+        "partes": []
+      },
+      {
+        "index": 40,
+        "heading": "EREsp 2.215.482 (Item 19 da pauta) — PIS (adiado em plenário para 09/12/2026)",
+        "processNumber": "EREsp 2.215.482 (Item 19 da pauta)",
+        "theme": "PIS (adiado em plenário para 09/12/2026)",
+        "timestamp": "03:11:44",
+        "seconds": 11504,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11504s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Regina Helena Costa",
+        "relatores": [
+          {
+            "name": "Min. Regina Helena Costa",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Voto-vista adiado pela Secretaria às 03:11:44 para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO, resultado não proferido na transmissão de 03/12/2026.",
+        "pautaItems": [
+          {
+            "item": 19,
+            "processo": "EREsp 2.215.482",
+            "categoria": "Votos-Vista",
+            "assunto": "PIS",
+            "temaRepetitivo": "",
+            "resultadoOficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+            "partes": []
+          }
+        ],
+        "assuntoOficial": "PIS",
+        "temaRepetitivo": "",
+        "resultadoOficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+        "partes": []
+      },
+      {
+        "index": 41,
+        "heading": "AgInt no CC 209.462/MG (Item 21 da pauta) — Registro Sindical (adiado em plenário para 09/12/2026)",
+        "processNumber": "AgInt no CC 209.462/MG (Item 21 da pauta)",
+        "theme": "Registro Sindical (adiado em plenário para 09/12/2026)",
+        "timestamp": "03:11:51",
+        "seconds": 11511,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11511s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 5,
+          "code": "5. Atos Administrativos",
+          "short": "Atos Administrativos"
+        },
+        "relator": "Min. Herman Benjamin",
+        "relatores": [
+          {
+            "name": "Min. Herman Benjamin",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": true
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": true,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Destaque adiado pela Secretaria às 03:11:51 para a sessão em continuidade de 09/12/2026 (MPF vs. Sindicato dos Servidores Administrativos da Polícia Civil; Juízo da 2ª Vara do Trabalho de Belo Horizonte vs. Juízo da 14ª Vara Cível de Belo Horizonte). Ressalva cadastral: o JSON oficial da pauta registra NEGOU PROVIMENTO, resultado não deliberado na sessão de 03/12/2026. Não houve manifestação oral do relator sobre o mérito deste feito na sessão.",
+        "pautaItems": [
+          {
+            "item": 21,
+            "processo": "AgInt no CC 209.462/MG",
+            "categoria": "Destaques",
+            "assunto": "Registro Sindical",
+            "temaRepetitivo": "",
+            "resultadoOficial": "NEGOU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Agravante",
+                "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+              },
+              {
+                "papel": "Agravado",
+                "nome": "SINDICATO DOS SERVIDORES ADMINISTRATIVOS DA POLICIA"
+              },
+              {
+                "papel": "Suscitante",
+                "nome": "JUÍZO DA 2A VARA DO TRABALHO DE BELO HORIZONTE - MG"
+              },
+              {
+                "papel": "Suscitado",
+                "nome": "JUÍZO DE DIREITO DA 14A VARA CÍVEL DE BELO HORIZONTE -"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Registro Sindical",
+        "temaRepetitivo": "",
+        "resultadoOficial": "NEGOU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Agravante",
+            "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+          },
+          {
+            "papel": "Agravado",
+            "nome": "SINDICATO DOS SERVIDORES ADMINISTRATIVOS DA POLICIA"
+          },
+          {
+            "papel": "Suscitante",
+            "nome": "JUÍZO DA 2A VARA DO TRABALHO DE BELO HORIZONTE - MG"
+          },
+          {
+            "papel": "Suscitado",
+            "nome": "JUÍZO DE DIREITO DA 14A VARA CÍVEL DE BELO HORIZONTE -"
+          }
+        ]
+      },
+      {
+        "index": 42,
+        "heading": "EREsp 1.708.660/SC (Item 22 da pauta) — Dívida Ativa / Execução Fiscal (adiado em plenário para 09/12/2026)",
+        "processNumber": "EREsp 1.708.660/SC (Item 22 da pauta)",
+        "theme": "Dívida Ativa / Execução Fiscal (adiado em plenário para 09/12/2026)",
+        "timestamp": "03:11:56",
+        "seconds": 11516,
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11516s",
+        "baseVideoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+        "partLabel": "",
+        "materia": {
+          "id": 8,
+          "code": "8. Direito Tributário",
+          "short": "Direito Tributário"
+        },
+        "relator": "Min. Afrânio Vilela",
+        "relatores": [
+          {
+            "name": "Min. Afrânio Vilela",
+            "role": "titular",
+            "category_label": "Ministros Titulares",
+            "is_herman": false
+          }
+        ],
+        "resultado": "Adiado (sessão suspensa para 09/12/2026)",
+        "resultadoCategory": "adiado",
+        "resultadoLabel": "Adiado / Suspenso",
+        "votacao": "Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)",
+        "isRelevant": false,
+        "hasHerman": false,
+        "isHermanRelator": false,
+        "hermanManifestation": "",
+        "tese": "",
+        "teseType": "",
+        "resumoDiscussao": "Destaque adiado pela Secretaria às 03:11:56 (Kariolana Carvalho de Sousa vs. Fazenda Nacional) para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra CONHECEU DO RECURSO E LHE DEU PROVIMENTO, resultado não deliberado na sessão de 03/12/2026. --",
+        "pautaItems": [
+          {
+            "item": 22,
+            "processo": "EREsp 1.708.660/SC",
+            "categoria": "Destaques",
+            "assunto": "Dívida Ativa (Execução Fiscal)",
+            "temaRepetitivo": "",
+            "resultadoOficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+            "partes": [
+              {
+                "papel": "Embargante",
+                "nome": "KARIOLANA CARVALHO DE SOUSA"
+              },
+              {
+                "papel": "Embargado",
+                "nome": "FAZENDA NACIONAL"
+              }
+            ]
+          }
+        ],
+        "assuntoOficial": "Dívida Ativa (Execução Fiscal)",
+        "temaRepetitivo": "",
+        "resultadoOficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+        "partes": [
+          {
+            "papel": "Embargante",
+            "nome": "KARIOLANA CARVALHO DE SOUSA"
+          },
+          {
+            "papel": "Embargado",
+            "nome": "FAZENDA NACIONAL"
+          }
+        ]
+      }
+    ],
+    "theses": [
+      {
+        "text": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): na apuração do IRPJ e da CSLL pelas concessionárias do serviço de transmissão de energia elétrica, são aplicáveis os coeficientes relativos às atividades de transmissão de energia elétrica, inclusive para a prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público, por serem acessórios à atividade de transmissão de energia elétrica (rejeitada a modulação de efeitos).",
+        "type": "final",
+        "processTitle": "REsp 2.238.885/SP - Tema 1415 (Item 42 da pauta de 11/11/2026) — Coeficientes de IRPJ e CSLL sobre a RAP de transmissoras de energia elétrica",
+        "processNumber": "REsp 2.238.885/SP",
+        "processIndex": 1,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Maria Thereza de Assis Moura",
+        "timestamp": "00:22:07",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=1327s"
+      },
+      {
+        "text": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): na apuração do IRPJ e da CSLL pelas concessionárias do serviço de transmissão de energia elétrica, são aplicáveis os coeficientes relativos às atividades de transmissão de energia elétrica, inclusive para a prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público, por serem acessórios à atividade de transmissão de energia elétrica (rejeitada a modulação de efeitos).",
+        "type": "final",
+        "processTitle": "REsp 2.238.889/DF - Tema 1415 (Item 43 da pauta de 11/11/2026) — Coeficientes de IRPJ e CSLL sobre a RAP de transmissoras de energia elétrica",
+        "processNumber": "REsp 2.238.889/DF",
+        "processIndex": 2,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Maria Thereza de Assis Moura",
+        "timestamp": "00:22:07",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=1327s"
+      },
+      {
+        "text": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): (1) a redação vigente do art. 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; (2) o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe nem se renova pela formulação de pedido de revisão na via administrativa.",
+        "type": "final",
+        "processTitle": "REsp 2.225.369/RS - Tema 1370 (Item 45 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário",
+        "processNumber": "REsp 2.225.369/RS",
+        "processIndex": 3,
+        "materiaId": 11,
+        "materiaCode": "11. Direito Previdenciário",
+        "materiaShort": "Direito Previdenciário",
+        "relator": "Min. Gurgel de Faria",
+        "timestamp": "00:48:52",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=2932s"
+      },
+      {
+        "text": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): (1) a redação vigente do art. 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; (2) o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe nem se renova pela formulação de pedido de revisão na via administrativa.",
+        "type": "final",
+        "processTitle": "REsp 2.205.049/RS - Tema 1370 (Item 44 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário",
+        "processNumber": "REsp 2.205.049/RS",
+        "processIndex": 4,
+        "materiaId": 11,
+        "materiaCode": "11. Direito Previdenciário",
+        "materiaShort": "Direito Previdenciário",
+        "relator": "Min. Gurgel de Faria",
+        "timestamp": "00:48:52",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=2932s"
+      },
+      {
+        "text": "Síntese da proclamação em sessão (aguardando redação oficial no acórdão): (1) a redação vigente do art. 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; (2) o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe nem se renova pela formulação de pedido de revisão na via administrativa.",
+        "type": "final",
+        "processTitle": "REsp 2.178.138/SC - Tema 1370 (Item 46 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário",
+        "processNumber": "REsp 2.178.138/SC",
+        "processIndex": 5,
+        "materiaId": 11,
+        "materiaCode": "11. Direito Previdenciário",
+        "materiaShort": "Direito Previdenciário",
+        "relator": "Min. Gurgel de Faria",
+        "timestamp": "00:48:52",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=2932s"
+      },
+      {
+        "text": "Controvérsia em aberto (julgamento suspenso por vista): o relator, Min. Marco Aurélio Bellizze, reafirma a ilegitimidade ativa e passiva — e o descabimento da assistência simples — das entidades do Sistema S (inclusive quanto ao adicional ao SENAI), na esteira dos EREsp 1.571.933 e 1.619.954; a divergência parcial do Min. Paulo Sérgio Domingues propõe aplicar a ilegitimidade ao adicional do SENAI (art. 6º do Decreto-Lei 4.048/1942) apenas aos fatos geradores a partir de 01/05/2026 (cessação do regime mantido pelo art. 48 da Lei 11.457/2007) e admitir a intervenção como assistente simples em ações ordinárias.",
+        "type": "proposta",
+        "processTitle": "EREsp 1.793.915/RJ - Tema 1275 (Item 47 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "EREsp 1.793.915/RJ",
+        "processIndex": 6,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Marco Aurélio Bellizze",
+        "timestamp": "01:39:23",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s"
+      },
+      {
+        "text": "Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.",
+        "type": "proposta",
+        "processTitle": "EREsp 1.997.816/RJ - Tema 1275 (Item 48 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "EREsp 1.997.816/RJ",
+        "processIndex": 7,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Marco Aurélio Bellizze",
+        "timestamp": "01:39:23",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s"
+      },
+      {
+        "text": "Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.",
+        "type": "proposta",
+        "processTitle": "REsp 2.170.082/SP - Tema 1275 (Item 49 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "REsp 2.170.082/SP",
+        "processIndex": 8,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Marco Aurélio Bellizze",
+        "timestamp": "01:39:23",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s"
+      },
+      {
+        "text": "Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.",
+        "type": "proposta",
+        "processTitle": "REsp 2.170.092/SP - Tema 1275 (Item 50 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "REsp 2.170.092/SP",
+        "processIndex": 9,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Marco Aurélio Bellizze",
+        "timestamp": "01:39:23",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s"
+      },
+      {
+        "text": "Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.",
+        "type": "proposta",
+        "processTitle": "REsp 2.034.824/RJ - Tema 1275 (Item 51 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S",
+        "processNumber": "REsp 2.034.824/RJ",
+        "processIndex": 10,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Marco Aurélio Bellizze",
+        "timestamp": "01:39:23",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=5963s"
+      },
+      {
+        "text": "Proposta do relator (julgamento suspenso por vista): (1) a partir da Lei 14.230/2021, qualquer ato de improbidade administrativa exige, além do dolo (art. 1º, § 2º, da LIA), a demonstração do fim de obter proveito ou benefício indevido de natureza patrimonial ou não para si ou outrem (art. 11, §§ 1º e 2º, da LIA); (2) o dolo e o fim especial de agir podem ser inferidos de circunstâncias objetivas do caso concreto indicadas na decisão, dispensando prova direta do ânimo do agente; e (3) as alterações no elemento subjetivo aplicam-se a atos anteriores sem condenação transitada em julgado até a entrada em vigor da lei (ajuste acolhido mediante sugestão da Min. Maria Thereza de Assis Moura à luz do Tema 309/STF). O Min. Sérgio Kukina diverge parcialmente apenas no item 1, para limitar o fim especial de agir ao art. 11 e tipos extravagantes análogos.",
+        "type": "proposta",
+        "processTitle": "REsp 2.148.056/SP - Tema 1397 (Item 52 da pauta de 11/11/2026) — Dolo e fim especial de agir na Lei de Improbidade Administrativa",
+        "processNumber": "REsp 2.148.056/SP",
+        "processIndex": 11,
+        "materiaId": 1,
+        "materiaCode": "1. Improbidade Administrativa",
+        "materiaShort": "Improbidade Administrativa",
+        "relator": "Min. Teodoro Silva Santos",
+        "timestamp": "02:12:10",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=7930s"
+      },
+      {
+        "text": "Proposta do relator no Tema 1397 (ver processo 11); julgamento suspenso por vista coletiva.",
+        "type": "proposta",
+        "processTitle": "REsp 2.186.838/MG - Tema 1397 (Item 53 da pauta de 11/11/2026) — Dolo e fim especial de agir na Lei de Improbidade Administrativa",
+        "processNumber": "REsp 2.186.838/MG",
+        "processIndex": 12,
+        "materiaId": 1,
+        "materiaCode": "1. Improbidade Administrativa",
+        "materiaShort": "Improbidade Administrativa",
+        "relator": "Min. Teodoro Silva Santos",
+        "timestamp": "02:12:10",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=7930s"
+      },
+      {
+        "text": "Síntese da proclamação em sessão (aguardando acórdão): o pedido de revisão de processo administrativo disciplinar pressupõe fatos novos ou circunstâncias materialmente inéditas (art. 174 da Lei 8.112/1990), podendo ser indeferido em juízo prévio de admissibilidade (art. 177); parecer do MPF pela ausência de justa causa e subsequente arquivamento judicial de inquérito por insuficiência de provas não vinculam a Administração nem autorizam revisão disciplinar quando a penalidade se apoia em conjunto probatório autônomo não invalidado judicialmente.",
+        "type": "final",
+        "processTitle": "MS 32.224/DF (Item 4 da pauta) — Revisão de PAD e arquivamento de inquérito penal por insuficiência probatória",
+        "processNumber": "MS 32.224/DF (Item 4 da pauta)",
+        "processIndex": 13,
+        "materiaId": 4,
+        "materiaCode": "4. Servidor Público Civil e Militar",
+        "materiaShort": "Servidor Público Civil e Militar",
+        "relator": "Min. Sérgio Kukina",
+        "timestamp": "03:08:08",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=11288s"
+      },
+      {
+        "text": "É incabível a devolução de valores de caráter alimentar percebidos de boa-fé por servidor público ou segurado por força de decisão judicial transitada em julgado, posteriormente desconstituída em ação rescisória, quando pagos e levantados sob a presunção de definitividade do título executivo então válido (arts. 1.043 do CPC e 266 do RISTJ).",
+        "type": "final",
+        "processTitle": "EREsp 1.882.358/PE (Item 6 da pauta) — Irrepetibilidade de valores alimentares recebidos por decisão transitada em julgado rescindida",
+        "processNumber": "EREsp 1.882.358/PE (Item 6 da pauta)",
+        "processIndex": 14,
+        "materiaId": 11,
+        "materiaCode": "11. Direito Previdenciário",
+        "materiaShort": "Direito Previdenciário",
+        "relator": "Min. Regina Helena Costa",
+        "timestamp": "03:21:43",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=12103s"
+      },
+      {
+        "text": "Na esteira das ARs 5.541 e 5.584/STJ, é cabível e procedente a ação rescisória para desconstituir acórdão em desconformidade com o entendimento do STF na ADC 1 e no Tema 71 da repercussão geral (legitimidade da revogação da isenção da COFINS da LC 70/1991 pelo art. 56 da Lei 9.430/1996 para sociedades civis), observadas as diretrizes da Súmula 343/STF e do Tema 136/STF.",
+        "type": "final",
+        "processTitle": "EREsp 1.988.295/SP (Item 7 da pauta) — Ação rescisória, isenção de COFINS (LC 70/1991) e Tema 71/STF",
+        "processNumber": "EREsp 1.988.295/SP (Item 7 da pauta)",
+        "processIndex": 15,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Gurgel de Faria",
+        "timestamp": "03:36:29",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=12989s"
+      },
+      {
+        "text": "Nos termos do art. 166 do CTN e do Tema 173/STJ, o consumidor final de energia elétrica (contribuinte de fato) não possui legitimidade ativa para discutir a exclusão do ICMS da base de cálculo do PIS e da COFINS incidentes nas faturas de energia elétrica, pois não integra a relação jurídico-tributária relativa a tais contribuições sociais.",
+        "type": "final",
+        "processTitle": "EREsp 2.115.919/PR (Item 8 da pauta) — Ilegitimidade ativa do consumidor final de energia elétrica para excluir ICMS da base de PIS/COFINS",
+        "processNumber": "EREsp 2.115.919/PR (Item 8 da pauta)",
+        "processIndex": 16,
+        "materiaId": 8,
+        "materiaCode": "8. Direito Tributário",
+        "materiaShort": "Direito Tributário",
+        "relator": "Min. Gurgel de Faria",
+        "timestamp": "03:50:14",
+        "videoUrl": "https://www.youtube.com/watch?v=T2Xfi-rYF_I&t=13814s"
+      }
+    ],
+    "relatores": [
+      {
+        "name": "Min. Maria Thereza de Assis Moura",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Gurgel de Faria",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Marco Aurélio Bellizze",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Teodoro Silva Santos",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Sérgio Kukina",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Regina Helena Costa",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Afrânio Vilela",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Herman Benjamin",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": true
+      },
+      {
+        "name": "Min. Paulo Sérgio Domingues",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      },
+      {
+        "name": "Min. Francisco Falcão",
+        "role": "titular",
+        "category_label": "Ministros Titulares",
+        "is_herman": false
+      }
+    ],
+    "materias": [
+      {
+        "id": 1,
+        "code": "1. Improbidade Administrativa",
+        "short": "Improbidade Administrativa",
+        "count": 4
+      },
+      {
+        "id": 2,
+        "code": "2. Desapropriação / Intervenção do Estado",
+        "short": "Desapropriação / Intervenção do Estado",
+        "count": 2
+      },
+      {
+        "id": 4,
+        "code": "4. Servidor Público Civil e Militar",
+        "short": "Servidor Público Civil e Militar",
+        "count": 2
+      },
+      {
+        "id": 5,
+        "code": "5. Atos Administrativos",
+        "short": "Atos Administrativos",
+        "count": 4
+      },
+      {
+        "id": 7,
+        "code": "7. Responsabilidade Civil da Administração",
+        "short": "Responsabilidade Civil da Administração",
+        "count": 3
+      },
+      {
+        "id": 8,
+        "code": "8. Direito Tributário",
+        "short": "Direito Tributário",
+        "count": 22
+      },
+      {
+        "id": 11,
+        "code": "11. Direito Previdenciário",
+        "short": "Direito Previdenciário",
+        "count": 4
+      },
+      {
+        "id": 12,
+        "code": "12. Direito Ambiental Urbanístico",
+        "short": "Direito Ambiental Urbanístico",
+        "count": 1
+      }
+    ],
+    "content": "# Resumo — Primeira Seção — 03/12/2026\n\n- **Vídeo:** [Primeira Seção - STJ - 03/12/2026](https://www.youtube.com/watch?v=T2Xfi-rYF_I)\n- **Data:** 03/12/2026\n- **Duração:** 4h 01min\n- **Órgão:** Primeira Seção\n\n---\n\n## Atuação e Manifestações do Min. Herman Benjamin\n- **Tema 1415 — IRPJ e CSLL sobre a Receita Anual Permitida (RAP) de Transmissoras de Energia Elétrica (`REsp 2.238.885/SP` e `REsp 2.238.889/DF`) (Início: 00:34:45):** Proferiu voto vogal lendo ementa resumida para acompanhar a relatora, Min. Maria Thereza de Assis Moura, pelo provimento dos recursos especiais da Fazenda Nacional. Defendeu que o contrato de concessão de transmissão precedido de obra pública (art. 2º, III, da Lei 8.987/1995) ostenta natureza bifásica, impondo a tributação autônoma das receitas segregadas de construção/infraestrutura pelo coeficiente de 32% (art. 36 da Lei 12.973/2014) e de 8% (IRPJ) e 12% (CSLL) sobre operação e manutenção, em observância à capacidade contributiva, à isonomia concorrencial e ao art. 20 da LINDB. Ficou vencido na maioria (5x4) formada em torno do voto-vista divergente do Min. Paulo Sérgio Domingues.\n- **Tema 1370 — Prazo Decadencial Único para Revisão de Benefício Previdenciário (`REsp 2.225.369/RS`, `REsp 2.205.049/RS` e `REsp 2.178.138/SC`) (Início: 01:34:21):** Declarou-se habilitado por tratar-se de questão estritamente jurídica e acompanhou integralmente o relator, Min. Gurgel de Faria, pelo provimento dos recursos do INSS. Pontuou que, no ordenamento brasileiro, quando o legislador pretende atribuir a reclamação ou pedido extrajudicial o efeito de obstar a decadência, fá-lo de modo expresso (citando o art. 26, § 2º, I, do Código de Defesa do Consumidor, de sua própria proposta legislativa, em que empregou o verbo \"obstar\" para evitar falar em suspensão ou interrupção), inexistindo previsão equivalente no art. 103 da Lei 8.213/1991.\n- **Tema 1275 — Contribuição Adicional ao SENAI e Assistência Simples das Entidades do Sistema S (`EREsp 1.793.915/RJ`, `EREsp 1.997.816/RJ`, `REsp 2.170.082/SP`, `REsp 2.170.092/SP` e `REsp 2.034.824/RJ`) (Início: 02:03:27):** Interveio às `02:03:27`–`02:04:36`, `02:07:03`–`02:07:13` e `02:08:26`–`02:09:50`, propondo destacar em separado a discussão sobre a admissibilidade da assistência simples das entidades terceiras (por sua relevância mesmo após a unificação da arrecadação), recordando que o Min. Mauro Campbell Marques ficara vencido quanto à modulação no repetitivo anterior, apontando que o voto-vista do Min. Paulo Sérgio Domingues operava um *distinguishing* autêntico com o qual não concordava, e adiantando, em tese, adesão ao relator, Min. Marco Aurélio Bellizze, sem prejuízo de aguardar o voto-vista antecipado do Min. Teodoro Silva Santos.\n- **Tema 1397 — Dolo e Fim Especial de Agir na Lei de Improbidade Administrativa (`REsp 2.148.056/SP` e `REsp 2.186.838/MG`) (Início: 02:53:38):** Além de apresentar sugestões redacionais prévias incorporadas pelo relator, Min. Teodoro Silva Santos, na reformulação da tese (`02:16:49`, `02:18:24` e `02:28:01`), interveio nos debates elogiando o método colegiado e apontando divergência textual inédita entre a tradução oficial em português (Decreto 5.687/2006) e o texto original em inglês do art. 17 da Convenção de Mérida (omissão da cláusula *\"for his or her benefit or for the benefit of another person or entity\"*). Pediu vista antecipada às `02:57:30` para esclarecer qual texto prevalece, antecipando concordância com o voto do relator e suspendendo o julgamento em vista coletiva.\n- **Organização da Pauta das 14h e Anúncio Antecipado de Adiamentos (Início: 03:09:01):** Após a abertura da sessão ordinária das 14h e antes da primeira sustentação oral no `MS 32.224/DF`, alertou a Presidência sobre a inviabilidade de julgar os sete processos com sustentação oral e os votos-vista dentro do horário regimental (até 18h), sugerindo avisar desde logo aos advogados quais feitos não seriam alcançados. A Presidência acolheu a ponderação e determinou o anúncio imediato dos adiamentos dos Itens 9, 12, 13, 15, 16, 17, 18, 19, 21 e 22 para 09/12/2026.\n\n> Nota de auditoria: não foram contabilizadas como manifestação na sessão as referências feitas por outros julgadores a precedentes ou falas anteriores do Ministro (`01:57:58` no Tema 1275), nem a simples inclusão na pauta como relator dos Itens 1 (`MS 32.229/DF`) e 21 (`AgInt no CC 209.462/MG`), ambos adiados sem debate oral nesta sessão.\n\n## Destaques da Sessão\n- **Tema 1415 — Tributação de IRPJ e CSLL sobre a RAP de Transmissoras de Energia Elétrica (Início: 00:22:07):** Por maioria (5x4), a Primeira Seção acompanhou o voto-vista divergente do Min. Paulo Sérgio Domingues (designado redator para o acórdão), vencidos a relatora, Min. Maria Thereza de Assis Moura, e os Ministros Herman Benjamin, Marco Aurélio Bellizze e Francisco Falcão. A tese aprovada aplica os coeficientes da atividade de transmissão (8% IRPJ e 12% CSLL) também às atividades acessórias de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculadas ao contrato de concessão, rejeitada a modulação de efeitos e desprovidos os recursos especiais da Fazenda Nacional.\n- **Tema 1370 — Prazo Decadencial Único para Revisão de Benefício Previdenciário (Início: 00:48:52):** Por maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze), a Seção acompanhou o relator, Min. Gurgel de Faria, dando provimento aos recursos do INSS e fixando duas teses: a redação vigente do art. 103 da Lei 8.213/1991 é a da Lei 10.839/2004, e o prazo decadencial para revisão do ato concessório é único (10 anos a partir do primeiro dia do mês seguinte ao recebimento da primeira prestação), não se suspendendo, interrompendo nem renovando pelo requerimento administrativo de revisão.\n- **Tema 1275 — Contribuição Adicional ao SENAI e Assistência Simples das Entidades do Sistema S (Início: 01:39:23):** O Min. Paulo Sérgio Domingues abriu divergência parcial ao relator, Min. Marco Aurélio Bellizze, sustentando a subsistência da arrecadação direta do adicional de 20% do SENAI até 30/04/2026 com base no art. 48 da Lei 11.457/2007 e o cabimento da assistência simples em ações ordinárias. O Min. Sérgio Kukina acompanhou a divergência (com reserva de revisão) e a Min. Maria Thereza de Assis Moura antecipou voto acompanhando o relator; o julgamento foi suspenso por pedido de vista antecipada do Min. Teodoro Silva Santos (vista coletiva).\n- **Tema 1397 — Dolo e Fim Especial de Agir na Lei de Improbidade Administrativa (Início: 02:12:10):** Após ratificação do relator, Min. Teodoro Silva Santos, incorporando sugestões do Min. Herman Benjamin na formulação unitária do dolo e mantendo a exigência geral do fim especial de agir (art. 11, §§ 1º e 2º, da LIA) para todos os tipos de improbidade, o Min. Sérgio Kukina proferiu voto-vista parcialmente divergente para confinar tal requisito ao art. 11 e tipos extravagantes correlatos à luz da Convenção de Mérida. O Min. Herman Benjamin pediu vista antecipada para confrontar a omissão na tradução oficial do art. 17 da Convenção de Mérida frente ao original em inglês.\n- **MS 32.224/DF — Arquivamento de Inquérito no STF e Revisão de PAD (Início: 03:08:08):** À unanimidade, a Seção acompanhou o relator, Min. Sérgio Kukina, para denegar a segurança a ex-Procurador da Fazenda Nacional demitido e julgar prejudicado o agravo interno, assentando que parecer do MPF pela ausência de justa causa e arquivamento de inquérito penal por insuficiência probatória não configuram fato novo materialmente inédito apto a autorizar revisão disciplinar (arts. 174 e 177 da Lei 8.112/1990).\n- **EREsp 1.882.358/PE — Irrepetibilidade de Valores Alimentares Recebidos por Título Transitado em Julgado Posteriormente Rescindido (Início: 03:21:43):** À unanimidade, a Seção acompanhou a relatora, Min. Regina Helena Costa, provendo os embargos de divergência para negar provimento ao recurso especial do INSS, reafirmando que valores de caráter alimentar recebidos de boa-fé por força de decisão definitiva antes de sua desconstituição em ação rescisória não são restituíveis.\n- **EREsp 1.988.295/SP e EREsp 2.115.919/PR — COFINS/LC 70/1991 e Ilegitimidade do Contribuinte de Fato (Início: 03:36:29):** Em dois julgamentos unânimes sob relatoria do Min. Gurgel de Faria, a Seção negou provimento aos embargos de divergência: no primeiro, alinhou-se às ARs 5.541 e 5.584 sobre o cabimento da rescisória fundada na ADC 1 e no Tema 71/STF (revogação da isenção da COFINS pela Lei 9.430/1996); no segundo, reafirmou (Tema 173/STJ e art. 166 do CTN) que o consumidor final de energia elétrica não tem legitimidade ativa para pleitear exclusão do ICMS da base de cálculo de PIS/COFINS.\n- **Julgamento em Bloco e Suspensão da Sessão para 09/12/2026 (Início: 02:50:02 e 04:00:22):** A Seção aprovou antecipadamente os 8 processos em bloco (Itens 23 a 30 da pauta), homologou 8 adiamentos/retiradas na abertura das 14h e suspendeu a sessão às `04:00:22` para continuidade em 09/12/2026 às 13h59, com prioridade para os 10 feitos adiados em plenário (Itens 9, 12, 13, 15, 16, 17, 18, 19, 21 e 22).\n\n## Processos Julgados\n\n### 1. REsp 2.238.885/SP - Tema 1415 (Item 42 da pauta de 11/11/2026) — Coeficientes de IRPJ e CSLL sobre a RAP de transmissoras de energia elétrica (Início: 00:22:07)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Maria Thereza de Assis Moura (Redator para o acórdão: Min. Paulo Sérgio Domingues)\n- **Resultado:** Conhecido em parte e desprovido\n- **Votação:** Maioria (5x4; vencidos a relatora, Min. Maria Thereza de Assis Moura, e os Ministros Herman Benjamin, Marco Aurélio Bellizze e Francisco Falcão; acompanharam o voto-vista divergente do Min. Paulo Sérgio Domingues os Ministros Sérgio Kukina, Regina Helena Costa, Teodoro Silva Santos e Afrânio Vilela)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Manifestação do Min. Herman Benjamin:** Leu ementa resumida de seu voto vogal (`00:34:45`–`00:40:32`) acompanhando a relatora, sustentando a natureza complexa e bifásica do contrato de concessão de transmissão de energia elétrica (art. 2º, III, da Lei 8.987/1995), a tributação autônoma da receita segregada de construção e infraestrutura pelo coeficiente de 32% (art. 36 da Lei 12.973/2014) e de 8%/12% (IRPJ/CSLL) para operação e manutenção, invocando capacidade contributiva, isonomia concorrencial e o art. 20 da LINDB.\n- **Tese fixada:** Síntese da proclamação em sessão (aguardando redação oficial no acórdão): na apuração do IRPJ e da CSLL pelas concessionárias do serviço de transmissão de energia elétrica, são aplicáveis os coeficientes relativos às atividades de transmissão de energia elétrica, inclusive para a prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público, por serem acessórios à atividade de transmissão de energia elétrica (rejeitada a modulação de efeitos).\n- **Resumo da discussão:** Continuação da sessão de 11/11/2026 com a apresentação do voto-vista divergente do Min. Paulo Sérgio Domingues (`00:23:01`–`00:28:58`), segundo o qual o objeto licitado é unitário (transmissão de energia elétrica), sendo construção e manutenção atividades acessórias insuscetíveis de cisão tributária pelo fisco com base em normas contábeis (ICPC 01 R1 e art. 109 do CTN / Tema 1237/STJ). A relatora, Min. Maria Thereza de Assis Moura (`00:29:02`), reiterou a existência de duplo objeto contratual e a vinculação da alíquota à origem específica da receita (com adesão dos Ministros Herman Benjamin, Marco Aurélio Bellizze e Francisco Falcão), prevalecendo por maioria a tese divergente, que rejeitou a modulação e conheceu parcialmente dos recursos para negar-lhes provimento (`00:47:18`).\n\n### 2. REsp 2.238.889/DF - Tema 1415 (Item 43 da pauta de 11/11/2026) — Coeficientes de IRPJ e CSLL sobre a RAP de transmissoras de energia elétrica (Início: 00:22:07)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Maria Thereza de Assis Moura (Redator para o acórdão: Min. Paulo Sérgio Domingues)\n- **Resultado:** Conhecido em parte e desprovido\n- **Votação:** Maioria (5x4; vencidos a relatora, Min. Maria Thereza de Assis Moura, e os Ministros Herman Benjamin, Marco Aurélio Bellizze e Francisco Falcão)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Tese fixada:** Síntese da proclamação em sessão (aguardando redação oficial no acórdão): na apuração do IRPJ e da CSLL pelas concessionárias do serviço de transmissão de energia elétrica, são aplicáveis os coeficientes relativos às atividades de transmissão de energia elétrica, inclusive para a prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público, por serem acessórios à atividade de transmissão de energia elétrica (rejeitada a modulação de efeitos).\n- **Resumo da discussão:** Segundo paradigma do Tema 1415 apregoado e julgado em conjunto com o `REsp 2.238.885/SP` (`00:22:07`–`00:48:46`), aplicando-se o mesmo resultado de conhecimento parcial e desprovimento por maioria (5x4), com lavratura do acórdão pelo Min. Paulo Sérgio Domingues. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 1.\n\n### 3. REsp 2.225.369/RS - Tema 1370 (Item 45 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário (Início: 00:48:52)\n- **Matéria:** 11. Direito Previdenciário\n- **Relator:** Min. Gurgel de Faria (Voto-vista divergente: Min. Regina Helena Costa)\n- **Resultado:** Provido\n- **Votação:** Maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze; acompanharam o relator os Ministros Teodoro Silva Santos, Afrânio Vilela, Francisco Falcão, Maria Thereza de Assis Moura, Herman Benjamin e Sérgio Kukina; presidência em exercício do Min. Paulo Sérgio Domingues)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Manifestação do Min. Herman Benjamin:** Declarou-se habilitado por tratar-se de controvérsia estritamente jurídica (`01:34:21`–`01:37:33`) e acompanhou o relator, ressaltando que, quando o legislador pretende atribuir a reclamação extrajudicial o efeito de obstar a decadência, fá-lo de modo expresso (como no art. 26, § 2º, I, do CDC, de sua autoria, no qual usou o verbo \"obstar\"), o que não ocorre no art. 103 da Lei 8.213/1991.\n- **Tese fixada:** Síntese da proclamação em sessão (aguardando redação oficial no acórdão): (1) a redação vigente do art. 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; (2) o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe nem se renova pela formulação de pedido de revisão na via administrativa.\n- **Resumo da discussão:** A Min. Regina Helena Costa proferiu voto-vista divergente (`00:49:20`–`01:17:05`) sustentando a existência de dois prazos decadenciais autônomos no art. 103 da Lei 8.213/1991, sob o argumento de que o requerimento administrativo tempestivo exerceria o direito potestativo e o prazo judicial contra o indeferimento contaria apenas da ciência da decisão definitiva (invocando o Tema 313/STF, a ADI 6.096, o Tema 256/TNU, o IAC 11/TRF-4 e atos normativos históricos do INSS). Em ratificação de voto (`01:17:16`–`01:28:33`), o relator, Min. Gurgel de Faria, demonstrou que a extensão à decisão revisional só surgiu na Lei 13.846/2019 (declarada inconstitucional na ADI 6.096), que a parte final da redação de 2004 referia-se apenas à negativa de concessão inicial e que a tese divergente tornaria a concessão revisável por mais de 20 anos. A maioria acompanhou o relator (`01:38:11`).\n\n### 4. REsp 2.205.049/RS - Tema 1370 (Item 44 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário (Início: 00:48:52)\n- **Matéria:** 11. Direito Previdenciário\n- **Relator:** Min. Gurgel de Faria (Voto-vista divergente: Min. Regina Helena Costa)\n- **Resultado:** Provido\n- **Votação:** Maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Tese fixada:** Síntese da proclamação em sessão (aguardando redação oficial no acórdão): (1) a redação vigente do art. 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; (2) o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe nem se renova pela formulação de pedido de revisão na via administrativa.\n- **Resumo da discussão:** Segundo paradigma do Tema 1370 julgado em conjunto (`00:48:52`–`01:39:18`), provido nos termos do voto do relator, Min. Gurgel de Faria, por maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze). A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 3.\n\n### 5. REsp 2.178.138/SC - Tema 1370 (Item 46 da pauta de 11/11/2026) — Prazo decadencial único para revisão de benefício previdenciário (Início: 00:48:52)\n- **Matéria:** 11. Direito Previdenciário\n- **Relator:** Min. Gurgel de Faria (Voto-vista divergente: Min. Regina Helena Costa)\n- **Resultado:** Provido\n- **Votação:** Maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Tese fixada:** Síntese da proclamação em sessão (aguardando redação oficial no acórdão): (1) a redação vigente do art. 103 da Lei 8.213/1991 é a conferida pela Lei 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; (2) o prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe nem se renova pela formulação de pedido de revisão na via administrativa.\n- **Resumo da discussão:** Terceiro paradigma do Tema 1370 julgado em conjunto (`00:48:52`–`01:39:18`), provido nos termos do voto do relator, Min. Gurgel de Faria, por maioria (vencidos a Min. Regina Helena Costa e o Min. Marco Aurélio Bellizze). A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 3.\n\n### 6. EREsp 1.793.915/RJ - Tema 1275 (Item 47 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S (Início: 01:39:23)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Marco Aurélio Bellizze (Voto-vista parcialmente divergente: Min. Paulo Sérgio Domingues)\n- **Resultado:** Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)\n- **Votação:** Aguardando conclusão (voto-vista parcialmente divergente do Min. Paulo Sérgio Domingues seguido pelo Min. Sérgio Kukina, com reserva de revisão; voto antecipado da Min. Maria Thereza de Assis Moura acompanhando o relator; vista antecipada do Min. Teodoro Silva Santos; não vota o presidente, Min. Gurgel de Faria)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Manifestação do Min. Herman Benjamin:** Interveio (`02:03:27`–`02:04:36`, `02:07:03`–`02:07:13` e `02:08:26`–`02:09:50`) propondo destacar em separado a discussão sobre a assistência simples das entidades terceiras (por sua relevância permanente), recordando que o Min. Mauro Campbell Marques ficara vencido na proposta de modulação anterior, qualificando a proposta divergente sobre o adicional do SENAI como *distinguishing* autêntico com o qual não concordava e adiantando, em tese, adesão ao voto do relator, aguardando o voto-vista do Min. Teodoro Silva Santos.\n- **Tese fixada:** [PROPOSTA] Controvérsia em aberto (julgamento suspenso por vista): o relator, Min. Marco Aurélio Bellizze, reafirma a ilegitimidade ativa e passiva — e o descabimento da assistência simples — das entidades do Sistema S (inclusive quanto ao adicional ao SENAI), na esteira dos EREsp 1.571.933 e 1.619.954; a divergência parcial do Min. Paulo Sérgio Domingues propõe aplicar a ilegitimidade ao adicional do SENAI (art. 6º do Decreto-Lei 4.048/1942) apenas aos fatos geradores a partir de 01/05/2026 (cessação do regime mantido pelo art. 48 da Lei 11.457/2007) e admitir a intervenção como assistente simples em ações ordinárias.\n- **Resumo da discussão:** O Min. Paulo Sérgio Domingues apresentou voto-vista parcialmente divergente (`01:40:00`–`01:55:35`), acompanhando o relator quanto à contribuição geral, mas sustentando que o art. 48 da Lei 11.457/2007 manteve a arrecadação direta do adicional de 20% do SENAI até o comunicado da Receita Federal de abril/2026 (com apuração via eSocial/DARF a partir de maio/2026) e defendendo o interesse jurídico para assistência simples em causas ordinárias (dando provimento neste feito para reconhecer a legitimidade ativa do SENAI). O relator, Min. Marco Aurélio Bellizze (`01:55:45`–`02:02:13`), ratificou o voto mantendo a estabilidade dos precedentes da Primeira Seção (Súmula 666/STJ também citada nos debates às `02:07:25`). Após adesão provisória do Min. Sérgio Kukina à divergência e voto antecipado da Min. Maria Thereza de Assis Moura com o relator, o Min. Teodoro Silva Santos pediu vista antecipada (`02:06:44`), suspendendo o julgamento em vista coletiva (`02:11:15`).\n\n### 7. EREsp 1.997.816/RJ - Tema 1275 (Item 48 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S (Início: 01:39:23)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Marco Aurélio Bellizze (Voto-vista parcialmente divergente: Min. Paulo Sérgio Domingues)\n- **Resultado:** Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)\n- **Votação:** Aguardando conclusão (suspenso em vista coletiva após voto-vista parcialmente divergente e pedido de vista do Min. Teodoro Silva Santos)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Tese fixada:** [PROPOSTA] Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.\n- **Resumo da discussão:** Segundo processo do Tema 1275 apreciado em conjunto (`01:39:23`–`02:11:48`), no qual a divergência do Min. Paulo Sérgio Domingues também apontava provimento no caso concreto, ficando o julgamento suspenso em vista coletiva após o pedido de vista do Min. Teodoro Silva Santos. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 6.\n\n### 8. REsp 2.170.082/SP - Tema 1275 (Item 49 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S (Início: 01:39:23)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Marco Aurélio Bellizze (Voto-vista parcialmente divergente: Min. Paulo Sérgio Domingues)\n- **Resultado:** Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)\n- **Votação:** Aguardando conclusão (registrado impedimento do Min. Paulo Sérgio Domingues neste recurso por atuação anterior no TRF-3; suspenso em vista coletiva)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Tese fixada:** [PROPOSTA] Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.\n- **Resumo da discussão:** Terceiro processo do Tema 1275 apreciado em conjunto (`01:39:23`–`02:11:48`), no qual o Min. Paulo Sérgio Domingues declarou-se expressamente impedido (`01:54:50`) por ter participado do julgamento no TRF-3. Julgamento suspenso em vista coletiva após o pedido de vista do Min. Teodoro Silva Santos. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 6.\n\n### 9. REsp 2.170.092/SP - Tema 1275 (Item 50 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S (Início: 01:39:23)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Marco Aurélio Bellizze (Voto-vista parcialmente divergente: Min. Paulo Sérgio Domingues)\n- **Resultado:** Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)\n- **Votação:** Aguardando conclusão (suspenso em vista coletiva após voto-vista parcialmente divergente e pedido de vista do Min. Teodoro Silva Santos)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Tese fixada:** [PROPOSTA] Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.\n- **Resumo da discussão:** Quarto processo do Tema 1275 apreciado em conjunto (`01:39:23`–`02:11:48`), no qual o voto-vista do Min. Paulo Sérgio Domingues acompanhou o relator quanto à ilegitimidade das entidades terceiras (`01:54:58`, negando provimento ao recurso especial e mantendo o acórdão regional), ficando todo o grupo suspenso em vista coletiva após o pedido de vista do Min. Teodoro Silva Santos. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 6.\n\n### 10. REsp 2.034.824/RJ - Tema 1275 (Item 51 da pauta de 11/11/2026) — Legitimidade, contribuição adicional ao SENAI e assistência simples do Sistema S (Início: 01:39:23)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Marco Aurélio Bellizze (Voto-vista parcialmente divergente: Min. Paulo Sérgio Domingues)\n- **Resultado:** Pedido de vista (Min. Teodoro Silva Santos; julgamento suspenso em vista coletiva)\n- **Votação:** Aguardando conclusão (suspenso em vista coletiva após voto-vista parcialmente divergente e pedido de vista do Min. Teodoro Silva Santos)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Tese fixada:** [PROPOSTA] Proposta em disputa no Tema 1275 (ver processo 6); julgamento suspenso por vista coletiva.\n- **Resumo da discussão:** Quinto processo do Tema 1275 apreciado em conjunto (`01:39:23`–`02:11:48`), no qual o voto-vista do Min. Paulo Sérgio Domingues propunha provimento parcial para reconhecer a legitimidade ativa do SENAI (`01:55:20`), ficando o julgamento suspenso em vista coletiva após o pedido de vista do Min. Teodoro Silva Santos. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 6.\n\n### 11. REsp 2.148.056/SP - Tema 1397 (Item 52 da pauta de 11/11/2026) — Dolo e fim especial de agir na Lei de Improbidade Administrativa (Início: 02:12:10)\n- **Matéria:** 1. Improbidade Administrativa\n- **Relator:** Min. Teodoro Silva Santos (Voto-vista parcialmente divergente: Min. Sérgio Kukina)\n- **Resultado:** Pedido de vista (Min. Herman Benjamin; julgamento suspenso em vista coletiva)\n- **Votação:** Aguardando conclusão (após voto ratificado do relator e voto-vista parcialmente divergente do Min. Sérgio Kukina, pediu vista antecipada o Min. Herman Benjamin; aguardam os demais em vista coletiva)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Manifestação do Min. Herman Benjamin:** Apresentou sugestões prévias incorporadas pelo relator na reformulação da tese (`02:16:49`, `02:18:24` e `02:28:01`) e interveio às `02:53:38`–`03:03:37`, elogiando o método colegiado do relator, apontando discrepância inédita entre o texto em português do Decreto 5.687/2006 e o original em inglês do art. 17 da Convenção de Mérida (omissão de *\"for his or her benefit or for the benefit of another person or entity\"*), e pedindo vista antecipada (`02:57:30`) para exame dessa questão, adiantando concordância com o voto do relator.\n- **Tese fixada:** [PROPOSTA] Proposta do relator (julgamento suspenso por vista): (1) a partir da Lei 14.230/2021, qualquer ato de improbidade administrativa exige, além do dolo (art. 1º, § 2º, da LIA), a demonstração do fim de obter proveito ou benefício indevido de natureza patrimonial ou não para si ou outrem (art. 11, §§ 1º e 2º, da LIA); (2) o dolo e o fim especial de agir podem ser inferidos de circunstâncias objetivas do caso concreto indicadas na decisão, dispensando prova direta do ânimo do agente; e (3) as alterações no elemento subjetivo aplicam-se a atos anteriores sem condenação transitada em julgado até a entrada em vigor da lei (ajuste acolhido mediante sugestão da Min. Maria Thereza de Assis Moura à luz do Tema 309/STF). O Min. Sérgio Kukina diverge parcialmente apenas no item 1, para limitar o fim especial de agir ao art. 11 e tipos extravagantes análogos.\n- **Resumo da discussão:** O relator, Min. Teodoro Silva Santos (`02:13:26`–`02:32:36`), apresentou versão reformulada de seu voto e tese (votando pelo parcial provimento deste `REsp 2.148.056/SP`), acolhendo ponderações do Min. Herman Benjamin para enunciar o dolo de forma unitária (art. 1º, § 2º, da LIA) e sustentando a exigência geral da finalidade ilícita especial nos arts. 9º, 10 e 11. O vistor, Min. Sérgio Kukina (`02:32:43`–`02:53:24`), acompanhou o relator quanto à aferição objetiva e à retroatividade, divergindo apenas quanto à extensão aos arts. 9º e 10 com base na Convenção de Mérida (art. 19 vs. arts. 17 e 20) e admitindo o uso da expressão \"dolo específico\". Após a intervenção e pedido de vista antecipada do Min. Herman Benjamin (`02:57:30`) e ponderação da Min. Maria Thereza de Assis Moura sobre o Tema 309/STF (`03:03:43`), o julgamento foi suspenso em vista coletiva (`03:06:00`).\n\n### 12. REsp 2.186.838/MG - Tema 1397 (Item 53 da pauta de 11/11/2026) — Dolo e fim especial de agir na Lei de Improbidade Administrativa (Início: 02:12:10)\n- **Matéria:** 1. Improbidade Administrativa\n- **Relator:** Min. Teodoro Silva Santos (Voto-vista parcialmente divergente: Min. Sérgio Kukina)\n- **Resultado:** Pedido de vista (Min. Herman Benjamin; julgamento suspenso em vista coletiva)\n- **Votação:** Aguardando conclusão (suspenso em vista coletiva após pedido de vista antecipada do Min. Herman Benjamin)\n- **Relevância:** Alta — Recurso Repetitivo\n- **Tese fixada:** [PROPOSTA] Proposta do relator no Tema 1397 (ver processo 11); julgamento suspenso por vista coletiva.\n- **Resumo da discussão:** Segundo paradigma do Tema 1397 apreciado em conjunto (`02:12:10`–`03:06:12`), no qual o relator propunha negar provimento ao recurso especial do Ministério Público de Minas Gerais por ausência de elemento subjetivo e promoção pessoal em informativo municipal regular (`02:30:47`–`02:32:36`), com adesão expressa da Min. Regina Helena Costa quanto à aplicação aos casos concretos (`03:05:25`). Julgamento suspenso em vista coletiva após o pedido de vista do Min. Herman Benjamin. A manifestação do Min. Herman Benjamin no julgamento conjunto está registrada no processo 11.\n\n### 13. MS 32.224/DF (Item 4 da pauta) — Revisão de PAD e arquivamento de inquérito penal por insuficiência probatória (Início: 03:08:08)\n- **Matéria:** 4. Servidor Público Civil e Militar\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Denegada a segurança\n- **Votação:** Unânime (julgado prejudicado o agravo interno de fls. 742/752)\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** Síntese da proclamação em sessão (aguardando acórdão): o pedido de revisão de processo administrativo disciplinar pressupõe fatos novos ou circunstâncias materialmente inéditas (art. 174 da Lei 8.112/1990), podendo ser indeferido em juízo prévio de admissibilidade (art. 177); parecer do MPF pela ausência de justa causa e subsequente arquivamento judicial de inquérito por insuficiência de provas não vinculam a Administração nem autorizam revisão disciplinar quando a penalidade se apoia em conjunto probatório autônomo não invalidado judicialmente.\n- **Resumo da discussão:** O Dr. Cleilton de Paiva Lima sustentou oralmente pelo impetrante Isaac Ramiro Bentes (`03:12:15`–`03:17:27`), impugnando decisão do Advogado-Geral da União que inadmitiu revisão de PAD (demissão de Procurador da Fazenda Nacional) apesar do superveniente arquivamento de inquérito penal no STF por ausência de prova de negócio jurídico simulado. O relator, Min. Sérgio Kukina (`03:17:38`–`03:21:24`), distinguiu o caso das hipóteses de reconhecimento de ilicitude de prova ou afastamento material de pressupostos da responsabilização, destacando a independência entre as instâncias penal e administrativa e votando pela denegação da segurança e prejudicialidade do agravo interno. Proclamado à unanimidade (`03:21:25`).\n\n### 14. EREsp 1.882.358/PE (Item 6 da pauta) — Irrepetibilidade de valores alimentares recebidos por decisão transitada em julgado rescindida (Início: 03:21:43)\n- **Matéria:** 11. Direito Previdenciário\n- **Relator:** Min. Regina Helena Costa\n- **Resultado:** Provido\n- **Votação:** Unânime (providos os embargos de divergência para negar provimento ao recurso especial)\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** É incabível a devolução de valores de caráter alimentar percebidos de boa-fé por servidor público ou segurado por força de decisão judicial transitada em julgado, posteriormente desconstituída em ação rescisória, quando pagos e levantados sob a presunção de definitividade do título executivo então válido (arts. 1.043 do CPC e 266 do RISTJ).\n- **Resumo da discussão:** A Procuradora Federal Dra. Rebeca Santa Cruz sustentou pelo INSS (`03:22:46`–`03:32:16`) pleiteando o não conhecimento dos embargos por falta de similitude fática ou sua rejeição à luz do art. 776 do CPC, alegando que o erro de cálculo em precatório de aposentadoria de ex-combatente fora impugnado antes do levantamento e que os valores integraram o espólio de José Augusto Ferreira da Silva. A relatora, Min. Regina Helena Costa (`03:32:27`–`03:35:34`), ratificou a admissibilidade e deu provimento aos embargos de divergência para negar provimento ao recurso especial, mantendo a jurisprudência da Primeira Seção sobre a boa-fé e a irrepetibilidade de prestações alimentares levantadas antes da desconstituição do título. O Dr. André Fonseca Roller dispensou sustentação oral e o resultado foi proclamado à unanimidade (`03:35:35`).\n\n### 15. EREsp 1.988.295/SP (Item 7 da pauta) — Ação rescisória, isenção de COFINS (LC 70/1991) e Tema 71/STF (Início: 03:36:29)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Gurgel de Faria\n- **Resultado:** Desprovido\n- **Votação:** Unânime (com ressalva de entendimento pessoal do relator quanto à solução pelos Temas 881 e 885/STF; presidência em exercício do Min. Paulo Sérgio Domingues; voto vogal do Min. Afrânio Vilela)\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** Na esteira das ARs 5.541 e 5.584/STJ, é cabível e procedente a ação rescisória para desconstituir acórdão em desconformidade com o entendimento do STF na ADC 1 e no Tema 71 da repercussão geral (legitimidade da revogação da isenção da COFINS da LC 70/1991 pelo art. 56 da Lei 9.430/1996 para sociedades civis), observadas as diretrizes da Súmula 343/STF e do Tema 136/STF.\n- **Resumo da discussão:** O Dr. Leandro Aguiar Piccino sustentou pela embargante Segurança e Vigilância Sudeste Ltda. (`03:37:22`–`03:46:40`) invocando o Tema 136/STF, a Súmula 343/STF e a Súmula 276/STJ (acórdão rescindendo de 2004, anterior ao Tema 71/STF de 2008), bem como, subsidiariamente, a perda de objeto pelos Temas 881 e 885/STF. O relator, Min. Gurgel de Faria (`03:46:53`–`03:49:41`), ressalvou seu entendimento pessoal vencido anteriormente quanto aos Temas 881 e 885/STF, mas aplicou a orientação recente da Primeira Seção nas ARs 5.541 e 5.584 para negar provimento aos embargos. Dispensada a sustentação do Dr. Leonardo Quintas Furtado (Fazenda Nacional) e registrado voto vogal do Min. Afrânio Vilela acompanhando o relator, proclamou-se o desprovimento à unanimidade (`03:50:00`).\n\n### 16. EREsp 2.115.919/PR (Item 8 da pauta) — Ilegitimidade ativa do consumidor final de energia elétrica para excluir ICMS da base de PIS/COFINS (Início: 03:50:14)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Gurgel de Faria\n- **Resultado:** Desprovido\n- **Votação:** Unânime (presidência em exercício do Min. Paulo Sérgio Domingues; voto vogal do Min. Afrânio Vilela)\n- **Relevância:** Alta — Caso de Destaque\n- **Tese fixada:** Nos termos do art. 166 do CTN e do Tema 173/STJ, o consumidor final de energia elétrica (contribuinte de fato) não possui legitimidade ativa para discutir a exclusão do ICMS da base de cálculo do PIS e da COFINS incidentes nas faturas de energia elétrica, pois não integra a relação jurídico-tributária relativa a tais contribuições sociais.\n- **Resumo da discussão:** O Dr. Francisco Paludo sustentou pelas embargantes (Gazin Indústria e Comércio de Móveis e Eletrodomésticos S.A. e outras, `03:51:10`–`03:58:14`) defendendo a aplicação do `REsp 1.299.303/SC` (Tema 537/STJ) para legitimar o consumidor final de serviço público concedido a pleitear a exclusão do ICMS da base de cálculo de PIS/COFINS nas faturas de energia. O relator, Min. Gurgel de Faria (`03:58:29`–`03:59:50`), aplicou o Tema 173/STJ e o art. 166 do CTN, assentando que a repercussão econômica do encargo não confere legitimidade ao adquirente contra a Fazenda Pública. Dispensada a sustentação do Dr. Thiago Kerensky de Morais Couto (Fazenda Nacional) e registrado voto vogal do Min. Afrânio Vilela acompanhando o relator, proclamou-se o desprovimento à unanimidade (`04:00:06`).\n\n### 17. EAREsp 2.716.614/GO (Item 23 da pauta) — ICMS (julgamento em bloco) (Início: 02:50:02)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Maria Thereza de Assis Moura\n- **Resultado:** Provido (julgamento em bloco)\n- **Votação:** Unânime (aprovado em bloco antecipadamente às `02:50:02` e confirmado na abertura das 14h às `03:06:15`)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, proclamado julgado antecipadamente às `02:50:02` (e confirmado às `03:06:15`), provendo os embargos de divergência do Ministério Público Federal em face de Auto Posto Antena 104 Ltda. e outros, em consonância com a pauta oficial (`DEU PROVIMENTO`).\n\n### 18. AR 7.672/MS (Item 24 da pauta) — Área de Preservação Permanente (julgamento em bloco) (Início: 02:50:02)\n- **Matéria:** 12. Direito Ambiental Urbanístico\n- **Relator:** Min. Marco Aurélio Bellizze\n- **Resultado:** Julgada improcedente\n- **Votação:** Unânime (aprovado em bloco antecipadamente às `02:50:02` e confirmado na abertura das 14h às `03:06:15`)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, julgando improcedente a ação rescisória movida por João Alberto de Oliveira e Edméa Aparecida Garcia de Oliveira em face do Ministério Público do Estado de Mato Grosso do Sul, em consonância com a pauta oficial (`JULGOU IMPROCEDENTE`).\n\n### 19. EREsp 1.184.023/RS (Item 25 da pauta) — IRPF (julgamento em bloco) (Início: 02:50:02)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Marco Aurélio Bellizze\n- **Resultado:** Provido (julgamento em bloco)\n- **Votação:** Unânime (aprovado em bloco antecipadamente às `02:50:02` e confirmado na abertura das 14h às `03:06:15`)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, provendo os embargos de divergência de Cairo Medeiros Rodrigues e outros em face da Fazenda Nacional, em consonância com a pauta oficial (`DEU PROVIMENTO`).\n\n### 20. EDcl na Rcl 49.675/DF (Item 26 da pauta) — Política de Preço Mínimo / Setor Sucroalcooleiro (julgamento em bloco) (Início: 02:50:02)\n- **Matéria:** 7. Responsabilidade Civil da Administração\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Provido (embargos de declaração acolhidos com efeitos modificativos em bloco)\n- **Votação:** Unânime (aprovado em bloco antecipadamente às `02:50:02` e confirmado na abertura das 14h às `03:06:15`)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, acolhendo os embargos de declaração da União com efeitos modificativos (em face de Usina Caeté S.A., Delta Sucroenergia S.A. e fundos credores), em consonância com a pauta oficial (`ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS`).\n\n### 21. EDcl na Rcl 49.376/DF (Item 27 da pauta) — Responsabilidade da Administração / Setor Sucroalcooleiro (julgamento em bloco) (Início: 02:50:02)\n- **Matéria:** 7. Responsabilidade Civil da Administração\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Provido (embargos de declaração acolhidos com efeitos modificativos em bloco)\n- **Votação:** Unânime (aprovado em bloco antecipadamente às `02:50:02` e confirmado na abertura das 14h às `03:06:15`)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, acolhendo os embargos de declaração da União com efeitos modificativos (em face de Usinas Reunidas Seresta S/A e fundos credores), em consonância com a pauta oficial (`ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS`).\n\n### 22. EDcl na Rcl 49.305/DF (Item 28 da pauta) — Responsabilidade da Administração / Setor Sucroalcooleiro (julgamento em bloco) (Início: 02:50:02)\n- **Matéria:** 7. Responsabilidade Civil da Administração\n- **Relator:** Min. Sérgio Kukina\n- **Resultado:** Provido (embargos de declaração acolhidos com efeitos modificativos em bloco)\n- **Votação:** Unânime (aprovado em bloco antecipadamente às `02:50:02` e confirmado na abertura das 14h às `03:06:15`)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Processo integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, acolhendo os embargos de declaração da União com efeitos modificativos (em face de Usina Cansanção de Sinimbu S.A. e Banco Máxima S/A), em consonância com a pauta oficial (`ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS`).\n\n### 23. CC 206.921/DF (Item 29 da pauta) — Improbidade Administrativa (julgamento em bloco) (Início: 02:50:02)\n- **Matéria:** 1. Improbidade Administrativa\n- **Relator:** Min. Afrânio Vilela\n- **Resultado:** Desprovido (negado provimento ao agravo interno em bloco)\n- **Votação:** Unânime (aprovado em bloco antecipadamente às `02:50:02` e confirmado na abertura das 14h às `03:06:15`)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Primeiro incidente listado na pauta sob o registro `2024/0274310-2`, integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, negando provimento ao agravo interno nos termos da pauta oficial (`NEGOU PROVIMENTO AO AGRAVO INTERNO`). Preservada a individualização dos itens 29 e 30 por corresponderem a múltiplos incidentes cadastrados no mesmo registro.\n\n### 24. CC 206.921/DF (Item 30 da pauta) — Improbidade Administrativa (julgamento em bloco) (Início: 02:50:02)\n- **Matéria:** 1. Improbidade Administrativa\n- **Relator:** Min. Afrânio Vilela\n- **Resultado:** Desprovido (negado provimento ao agravo interno em bloco)\n- **Votação:** Unânime (aprovado em bloco antecipadamente às `02:50:02` e confirmado na abertura das 14h às `03:06:15`)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Segundo incidente listado na pauta sob o registro `2024/0274310-2`, integrante do bloco eletrônico da sessão ordinária das 14h, sem destaques nem debate oral individualizado, negando provimento ao agravo interno nos termos da pauta oficial (`NEGOU PROVIMENTO AO AGRAVO INTERNO`).\n\n### 25. MS 32.229/DF (Item 1 da pauta) — Repasse de Verbas Públicas (adiado na abertura) (Início: 03:06:50)\n- **Matéria:** 5. Atos Administrativos\n- **Relator:** Min. Herman Benjamin\n- **Resultado:** Adiado\n- **Votação:** Não deliberado na sessão (adiado na abertura)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Adiamento de julgamento anunciado pela Secretaria na abertura da sessão das 14h (`03:06:50`), em consonância com a pauta oficial (`ADIAMENTO DE JULGAMENTO`; partes Otto Roberto Mendonça de Alencar Filho vs. Ministro das Relações Institucionais da Presidência). Não houve debate de mérito nem manifestação oral do relator nesta sessão.\n\n### 26. Embargos Infringentes em AR 2.702/MG (Item 2 da pauta) — ICMS (retirado de pauta) (Início: 03:07:10)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Teodoro Silva Santos\n- **Resultado:** Retirado de pauta\n- **Votação:** Não deliberado na sessão (retirado de pauta pelo relator na abertura)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Na abertura da sessão das 14h (`03:07:10`), o relator, Min. Teodoro Silva Santos, retirou o feito de pauta (ArcelorMittal Inox Brasil S/A vs. Estado de Minas Gerais) após diálogo com a Min. Maria Thereza de Assis Moura, invocando os princípios da instrumentalidade das formas e da celeridade, em conformidade com a pauta oficial (`RETIRADA DE PAUTA`).\n\n### 27. AgInt nos EREsp 1.428.953/BA (Item 3 da pauta) — Dívida Ativa / Execução Fiscal (retirado de pauta) (Início: 03:07:42)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Paulo Sérgio Domingues\n- **Resultado:** Retirado de pauta\n- **Votação:** Não deliberado na sessão (retirado de pauta na abertura)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Retirada de pauta anunciada pela Secretaria às `03:07:42`, tendo o relator, Min. Paulo Sérgio Domingues, registrado às `03:08:24` que recebeu as partes e estas manifestaram interesse na realização de acordo (Kia Motors Corporation vs. Fazenda Nacional; em consonância com `RETIRADA DE PAUTA` na pauta oficial). Nota cadastral: o endpoint de sustentações orais vincula o Dr. Leonardo Quintas Furtado a `ALB VEICULOS ESPECIAIS LTDA`, parte não listada nos metadados do item.\n\n### 28. AR 7.793/BA (Item 5 da pauta) — Direito Administrativo e Outras Matérias de Direito Público (retirada de pauta) (Início: 03:07:06)\n- **Matéria:** 5. Atos Administrativos\n- **Relator:** Min. Francisco Falcão\n- **Resultado:** Retirado de pauta\n- **Votação:** Não deliberado na sessão (retirado de pauta na abertura)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Retirada de pauta anunciada pela Secretaria na abertura da sessão das 14h (`03:07:06`), que informou tratar-se da Ação Rescisória 7.793 da Bahia (confirmando a UF `/BA`, ausente no JSON da pauta oficial; partes indicadas nas inscrições de sustentação oral: Estado da Bahia e José Roberto da Silva Lemos).\n\n### 29. EREsp 2.152.055/SP (Item 10 da pauta) — PIS (adiado na abertura) (Início: 03:06:34)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Paulo Sérgio Domingues\n- **Resultado:** Adiado\n- **Votação:** Não deliberado na sessão (adiado na abertura)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Adiamento anunciado pela Secretaria na abertura da sessão das 14h (`03:06:34`), envolvendo Di Marino Comércio de Bolsas e Acessórios - Leste Ltda. vs. Fazenda Nacional, em consonância com a pauta oficial (`ADIAMENTO DE JULGAMENTO`).\n\n### 30. REsp 2.228.998 (Item 11 da pauta) — COFINS (retirado de pauta) (Início: 03:07:00)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Francisco Falcão\n- **Resultado:** Retirado de pauta\n- **Votação:** Não deliberado na sessão (retirado de pauta na abertura)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Retirada de pauta anunciada pela Secretaria na abertura da sessão das 14h (`03:07:00`), em conformidade com a pauta oficial (`RETIRADA DE PAUTA`; partes indicadas nas inscrições de sustentação oral: Tim Celular S.A. e Fazenda Nacional).\n\n### 31. AR 7.416/DF (Item 14 da pauta) — COFINS (adiada na abertura) (Início: 03:06:44)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Marco Aurélio Bellizze\n- **Resultado:** Adiado\n- **Votação:** Não deliberado na sessão (adiado na abertura)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Adiamento de voto-vista anunciado pela Secretaria na abertura da sessão das 14h (`03:06:44`), que informou tratar-se da Ação Rescisória 7.416/DF (confirmando a UF `/DF`, ausente no JSON da pauta oficial), em conformidade com o resultado cadastral (`ADIAMENTO DE JULGAMENTO`).\n\n### 32. AR 6.368 (Item 20 da pauta) — COFINS (retirada de pauta) (Início: 03:07:03)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Francisco Falcão\n- **Resultado:** Retirado de pauta\n- **Votação:** Não deliberado na sessão (retirado de pauta na abertura)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Retirada de pauta anunciada pela Secretaria na abertura da sessão das 14h (`03:07:03`), referida oralmente como agravo interno na Ação Rescisória 6.368, em conformidade com o cadastro da pauta oficial (`RETIRADA DE PAUTA`).\n\n### 33. AgInt nos EDcl nos EREsp 1.882.561/AL (Item 9 da pauta) — Dívida Ativa / Execução Fiscal (adiado em plenário para 09/12/2026) (Início: 03:11:10)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Teodoro Silva Santos\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Após intervenção do Min. Herman Benjamin sobre a impossibilidade de alcançar todos os processos dentro do horário regimental, a Secretaria anunciou às `03:11:10` o adiamento deste feito (Convenção Batista Alagoana vs. Fazenda Nacional) para a sessão em continuidade de 09/12/2026 às 13h59. Ressalva cadastral: o JSON oficial da pauta (compartilhado pela sessão continuada) consigna `NEGOU PROVIMENTO`, resultado não proferido na transmissão de 03/12/2026; ademais, o endpoint de sustentações orais vincula o Dr. Pedro Luca de Barros Melo a nome não constante das partes autuadas.\n\n### 34. AR 7.525/DF (Item 12 da pauta) — Anistia Política (adiada em plenário para 09/12/2026) (Início: 03:11:15)\n- **Matéria:** 5. Atos Administrativos\n- **Relator:** Min. Regina Helena Costa\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Adiamento anunciado pela Secretaria às `03:11:15` (União vs. Werner Kannenberg) para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta (compartilhado pela sessão continuada) registra `JULGOU PROCEDENTE`, deliberação que não ocorreu na gravação de 03/12/2026.\n\n### 35. EREsp 2.134.586/RS (Item 13 da pauta) — PIS (adiado em plenário para 09/12/2026) (Início: 03:11:22)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Paulo Sérgio Domingues\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Adiamento anunciado pela Secretaria às `03:11:22` (Fazenda Nacional vs. Copesul - Cia. Petroquímica do Sul) para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra `DEU PROVIMENTO`, resultado não deliberado na sessão de 03/12/2026.\n\n### 36. PUIL 5.696/MS (Item 15 da pauta) — Processo sob segredo de justiça (adiado em plenário para 09/12/2026) (Início: 03:11:31)\n- **Matéria:** 4. Servidor Público Civil e Militar\n- **Relator:** Min. Teodoro Silva Santos (Vista: Min. Sérgio Kukina)\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Adiamento do voto-vista anunciado pela Secretaria às `03:11:31` para a sessão em continuidade de 09/12/2026. Nota de privacidade: o feito tramita sob segredo de justiça no cadastro oficial (`segredo_justica: true`; assunto cadastral: Contrato Temporário de Mão de Obra — Lei 8.745/1993), não tendo havido qualquer exposição de partes, advogados ou mérito na transmissão oral nem neste relato.\n\n### 37. EREsp 1.896.035/BA (Item 16 da pauta) — Desapropriação (adiado em plenário para 09/12/2026) (Início: 03:11:33)\n- **Matéria:** 2. Desapropriação / Intervenção do Estado\n- **Relator:** Min. Sérgio Kukina (Vista: Min. Afrânio Vilela)\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Primeiro incidente cadastrado sob o registro `2020/0243307-3` (referido oralmente pela Secretaria às `03:11:33` como agravos internos nos EREsp 1.896.035/BA), cujo julgamento em voto-vista foi adiado para 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra `DEU PROVIMENTO`, resultado não deliberado na sessão de 03/12/2026.\n\n### 38. EREsp 1.896.035/BA (Item 17 da pauta) — Desapropriação (adiado em plenário para 09/12/2026) (Início: 03:11:33)\n- **Matéria:** 2. Desapropriação / Intervenção do Estado\n- **Relator:** Min. Sérgio Kukina (Vista: Min. Afrânio Vilela)\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Segundo incidente cadastrado sob o registro `2020/0243307-3`, igualmente adiado às `03:11:33` para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra `DEU PROVIMENTO`, resultado não deliberado na sessão de 03/12/2026.\n\n### 39. EREsp 2.182.950 (Item 18 da pauta) — PIS (adiado em plenário para 09/12/2026) (Início: 03:11:41)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Regina Helena Costa\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Voto-vista adiado pela Secretaria às `03:11:41` para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra `CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO`, resultado não proferido na transmissão de 03/12/2026.\n\n### 40. EREsp 2.215.482 (Item 19 da pauta) — PIS (adiado em plenário para 09/12/2026) (Início: 03:11:44)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Regina Helena Costa\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Voto-vista adiado pela Secretaria às `03:11:44` para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra `CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO`, resultado não proferido na transmissão de 03/12/2026.\n\n### 41. AgInt no CC 209.462/MG (Item 21 da pauta) — Registro Sindical (adiado em plenário para 09/12/2026) (Início: 03:11:51)\n- **Matéria:** 5. Atos Administrativos\n- **Relator:** Min. Herman Benjamin\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Destaque adiado pela Secretaria às `03:11:51` para a sessão em continuidade de 09/12/2026 (MPF vs. Sindicato dos Servidores Administrativos da Polícia Civil; Juízo da 2ª Vara do Trabalho de Belo Horizonte vs. Juízo da 14ª Vara Cível de Belo Horizonte). Ressalva cadastral: o JSON oficial da pauta registra `NEGOU PROVIMENTO`, resultado não deliberado na sessão de 03/12/2026. Não houve manifestação oral do relator sobre o mérito deste feito na sessão.\n\n### 42. EREsp 1.708.660/SC (Item 22 da pauta) — Dívida Ativa / Execução Fiscal (adiado em plenário para 09/12/2026) (Início: 03:11:56)\n- **Matéria:** 8. Direito Tributário\n- **Relator:** Min. Afrânio Vilela\n- **Resultado:** Adiado (sessão suspensa para 09/12/2026)\n- **Votação:** Não deliberado na sessão de 03/12/2026 (adiado por exiguidade de tempo)\n- **Relevância:** Ordinária\n- **Resumo da discussão:** Destaque adiado pela Secretaria às `03:11:56` (Kariolana Carvalho de Sousa vs. Fazenda Nacional) para a sessão em continuidade de 09/12/2026. Ressalva cadastral: o JSON oficial da pauta registra `CONHECEU DO RECURSO E LHE DEU PROVIMENTO`, resultado não deliberado na sessão de 03/12/2026.\n\n---\n\n## Estatísticas\n- Total de processos/incidentes discriminados: 42 (12 recursos da continuação de 11/11/2026 nos Temas 1415, 1370, 1275 e 1397 + 30 itens da pauta ordinária das 14h de 03/12/2026)\n- Providos (incluindo acolhimento de EDcl com efeitos modificativos em bloco): 9 | Julgados procedentes/improcedentes (AR em bloco — Item 24): 1 | Denegada a segurança (`MS 32.224/DF` — Item 4): 1 | Desprovidos (incluindo Temas 1415, `EREsp 1.988.295/SP`, `EREsp 2.115.919/PR` e `CC 206.921/DF` em bloco): 6 | Pedidos de vista (Temas 1275 e 1397): 7 | Adiados ou retirados de pauta (8 na abertura das 14h + 10 adiados em plenário para 09/12/2026): 18\n- Processos/grupos com manifestação efetiva do Min. Herman Benjamin na sessão: 4 grupos temáticos (Temas 1415, 1370, 1275 e 1397 — processos 1, 3, 6 e 11, abrangendo 12 recursos da continuação de 11/11/2026), além da intervenção sobre a organização da pauta das 14h e anúncio antecipado de adiamentos (`03:09:01`)\n- Ressalvas cadastrais e de sigilo: (a) os 12 recursos da primeira parte da transmissão (`00:22:07`–`03:06:12`) integraram a pauta de 11/11/2026 (itens 42 a 53), não constando no JSON da pauta das 14h de 03/12/2026; (b) embora o JSON da pauta de 03/12/2026 (compartilhado pelo `seq_sessao` da sessão em continuidade) já registre resultados finais para os Itens 9, 12, 13, 16, 17, 18, 19, 21 e 22, todos esses feitos — além do Item 15 (`PUIL 5.696/MS`) — foram expressamente adiados na sessão de 03/12/2026 (`03:11:10`–`03:12:01`) para prosseguimento em 09/12/2026 às 13h59; (c) o Item 15 (`PUIL 5.696/MS`) tramita sob segredo de justiça (`segredo_justica: true`), sem exposição de partes, advogados ou mérito na transmissão nem no resumo."
+  },
+  {
     "id": "2026-12-01_primeira_turma",
     "title": "Primeira Turma — 01/12/2026",
     "date": "01/12/2026",
