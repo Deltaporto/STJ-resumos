@@ -1,0 +1,1230 @@
+{
+  "seq_sessao": 2050235997,
+  "orgao_slug": "primeira_secao",
+  "cod_orgao_stj": "S1",
+  "nome_orgao": "Primeira Seção",
+  "data_iso": "2026-12-03",
+  "data_br": "03/12/2026",
+  "tipo_sessao": "Ordinária",
+  "hora_inicio": "",
+  "url_pauta_pdf": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411351217/pdf",
+  "seq_doc_pauta": 411351217,
+  "tem_pdf_original": true,
+  "url_ata_pdf": "",
+  "documentos": [
+    {
+      "seq_documento": 411351217,
+      "cod_tipo": 40,
+      "tipo": "PAUTA DE JULGAMENTOS",
+      "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/411351217/pdf"
+    },
+    {
+      "seq_documento": null,
+      "cod_tipo": 0,
+      "tipo": "SUST. ORAL",
+      "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/2050235997/sustentacoes-orais"
+    }
+  ],
+  "total_itens": 30,
+  "total_sustentacoes": 23,
+  "itens": [
+    {
+      "item": 1,
+      "num_registro": "202601845674",
+      "registro_formatado": "2026/0184567-4",
+      "sg_classe": "MS",
+      "classe_completa": "MS",
+      "num_proc_classe": "32229",
+      "numero_formatado": "32229",
+      "uf": "DF",
+      "processo": "MS 32.229/DF",
+      "cabecalho_pdf": "MANDADO DE SEGURANÇA Nº 32229 - DF (2026/0184567-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Destaque da Presidência",
+      "ind_categoria": "DP",
+      "assunto": "Repasse de Verbas Públicas",
+      "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Impetrante",
+          "nome": "OTTO ROBERTO MENDONCA DE ALENCAR FILHO"
+        },
+        {
+          "papel": "Impetrado",
+          "nome": "MINISTRO DAS RELAÇÕES INSTITUCIONAIS DA PRESIDÊNCIA"
+        }
+      ],
+      "advogados": [
+        "TIAGO ASSIS SILVA - BA027027"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "PAULO ALVES DOS SANTOS",
+          "partes": "UNIÃO"
+        },
+        {
+          "advogado": "TIAGO ASSIS SILVA",
+          "partes": "OTTO ROBERTO MENDONCA DE ALENCAR FILHO"
+        }
+      ]
+    },
+    {
+      "item": 2,
+      "num_registro": "201201165981",
+      "registro_formatado": "2012/0116598-1",
+      "sg_classe": "EAR",
+      "classe_completa": "EMBARGOS INFRINGENTES EM AR",
+      "num_proc_classe": "2702",
+      "numero_formatado": "2702",
+      "uf": "MG",
+      "processo": "EMBARGOS INFRINGENTES EM AR 2.702/MG",
+      "cabecalho_pdf": "EMBARGOS INFRINGENTES EM AR Nº 2702 - MG (2012/0116598-1)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "",
+      "ministro_sessao": "Min. Teodoro Silva Santos",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "ICMS/ Imposto sobre Circulação de Mercadorias",
+      "resultado_oficial": "RETIRADA DE PAUTA",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "ARCELORMITTAL INOX BRASIL S/A"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "ESTADO DE MINAS GERAIS"
+        }
+      ],
+      "advogados": [
+        "CARLOS MARIO DA SILVA VELLOSO FILHO E OUTRO(S) -",
+        "CARLOS VICTOR MUZZI FILHO E OUTRO(S) - MG059966"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "GABRIELA DOURADO MATTOS",
+          "partes": "ARCELORMITTAL INOX BRASIL S/A"
+        }
+      ]
+    },
+    {
+      "item": 3,
+      "num_registro": "201400039511",
+      "registro_formatado": "2014/0003951-1",
+      "sg_classe": "EREsp",
+      "classe_completa": "AgInt nos EREsp",
+      "num_proc_classe": "1428953",
+      "numero_formatado": "1428953",
+      "uf": "BA",
+      "processo": "AgInt nos EREsp 1.428.953/BA",
+      "cabecalho_pdf": "AgInt nos EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1428953 - BA (2014/0003951-1)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Paulo Sérgio Domingues",
+      "vistor": "",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Dívida Ativa (Execução Fiscal)",
+      "resultado_oficial": "RETIRADA DE PAUTA",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "KIA MOTORS CORPORATION"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "SERGIO BERMUDES E OUTRO(S) - RJ017587"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "LEONARDO QUINTAS FURTADO",
+          "partes": "ALB VEICULOS ESPECIAIS LTDA"
+        }
+      ]
+    },
+    {
+      "item": 4,
+      "num_registro": "202601794575",
+      "registro_formatado": "2026/0179457-5",
+      "sg_classe": "MS",
+      "classe_completa": "MS",
+      "num_proc_classe": "32224",
+      "numero_formatado": "32224",
+      "uf": "DF",
+      "processo": "MS 32.224/DF",
+      "cabecalho_pdf": "MANDADO DE SEGURANÇA Nº 32224 - DF (2026/0179457-5)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Demissão ou Exoneração",
+      "resultado_oficial": "DENEGOU A SEGURANÇA",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Impetrante",
+          "nome": "ISAAC RAMIRO BENTES"
+        },
+        {
+          "papel": "Impetrado",
+          "nome": "ADVOGADO GERAL DA UNIÃO"
+        }
+      ],
+      "advogados": [
+        "RICARDO INNOCENTI - SP036381"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "VICENTE CANDIDO DA SILVA",
+          "partes": "ISAAC RAMIRO BENTES"
+        },
+        {
+          "advogado": "CLEILTON DE PAIVA LIMA",
+          "partes": "ISAAC RAMIRO BENTES"
+        }
+      ]
+    },
+    {
+      "item": 5,
+      "num_registro": "202403922513",
+      "registro_formatado": "2024/0392251-3",
+      "sg_classe": "AR",
+      "classe_completa": "AR",
+      "num_proc_classe": "7793",
+      "numero_formatado": "7.793",
+      "uf": "",
+      "processo": "AR 7.793",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Francisco Falcão",
+      "vistor": "",
+      "ministro_sessao": "Min. Francisco Falcão",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO",
+      "resultado_oficial": "RETIRADA DE PAUTA",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": [
+        {
+          "advogado": "BRUNO ESPINEIRA LEMOS",
+          "partes": "ESTADO DA BAHIA"
+        },
+        {
+          "advogado": "ADRIANO JOSÉ BORGES SILVA",
+          "partes": "JOSE ROBERTO DA SILVA LEMOS"
+        }
+      ]
+    },
+    {
+      "item": 6,
+      "num_registro": "202001628656",
+      "registro_formatado": "2020/0162865-6",
+      "sg_classe": "REsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "1882358",
+      "numero_formatado": "1882358",
+      "uf": "PE",
+      "processo": "EREsp 1.882.358/PE",
+      "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1882358 - PE (2020/0162865-6)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Regina Helena Costa",
+      "vistor": "",
+      "ministro_sessao": "Min. Regina Helena Costa",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Ex-combatentes",
+      "resultado_oficial": "DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "JOSÉ AUGUSTO FERREIRA DA SILVA - ESPÓLIO"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+        }
+      ],
+      "advogados": [
+        "LITIO TADEU COSTA RODRIGUES DOS SANTOS - PE018075"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "ANDRE FONSECA ROLLER",
+          "partes": "JOSÉ AUGUSTO FERREIRA DA SILVA"
+        },
+        {
+          "advogado": "Rebeca Santa Cruz",
+          "partes": "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+        }
+      ]
+    },
+    {
+      "item": 7,
+      "num_registro": "202200572344",
+      "registro_formatado": "2022/0057234-4",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "1988295",
+      "numero_formatado": "1988295",
+      "uf": "SP",
+      "processo": "EREsp 1.988.295/SP",
+      "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1988295 - SP (2022/0057234-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Gurgel de Faria",
+      "vistor": "",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Cofins",
+      "resultado_oficial": "NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "SEGURANCA E VIGILANCIA SUDESTE LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "LEANDRO AGUIAR PICCINO - SP162464"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "LEANDRO AGUIAR PICCINO",
+          "partes": "SEGURANCA E VIGILANCIA SUDESTE LTDA"
+        },
+        {
+          "advogado": "LEONARDO QUINTAS FURTADO",
+          "partes": "FAZENDA NACIONAL"
+        }
+      ]
+    },
+    {
+      "item": 8,
+      "num_registro": "202304282627",
+      "registro_formatado": "2023/0428262-7",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "2115919",
+      "numero_formatado": "2115919",
+      "uf": "PR",
+      "processo": "EREsp 2.115.919/PR",
+      "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 2115919 - PR (2023/0428262-7)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Gurgel de Faria",
+      "vistor": "",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "PIS",
+      "resultado_oficial": "NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "GAZIN INDUSTRIA E COMERCIO DE MOVEIS E"
+        },
+        {
+          "papel": "Embargante",
+          "nome": "GAZIN INDUSTRIA DE COLCHOES LTDA."
+        },
+        {
+          "papel": "Embargante",
+          "nome": "GAZIN INDUSTRIA E COMERCIO DE MOLAS LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "ARLI PINTO DA SILVA - PR020260"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "FRANCISCO PALUDO",
+          "partes": "GAZIN INDUSTRIA DE COLCHOES LTDA.; GAZIN INDUSTRIA E COMERCIO DE MOLAS LTDA; GAZIN INDUSTRIA E COMERCIO DE MOVEIS E ELETRODOMESTICOS S.A"
+        },
+        {
+          "advogado": "THIAGO KERENSKY DE MORAIS COUTO",
+          "partes": "FAZENDA NACIONAL"
+        }
+      ]
+    },
+    {
+      "item": 9,
+      "num_registro": "202001641729",
+      "registro_formatado": "2020/0164172-9",
+      "sg_classe": "AgInt nos EDcl nos EREsp",
+      "classe_completa": "AgInt nos EDcl nos EREsp",
+      "num_proc_classe": "1882561",
+      "numero_formatado": "1882561",
+      "uf": "AL",
+      "processo": "AgInt nos EDcl nos EREsp 1.882.561/AL",
+      "cabecalho_pdf": "AgInt nos EDcl nos EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1882561 - AL (2020/0164172-9)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "",
+      "ministro_sessao": "Min. Teodoro Silva Santos",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Dívida Ativa (Execução Fiscal)",
+      "resultado_oficial": "NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "CONVENCAO BATISTA ALAGOANA"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "CELSO PEREIRA DE ARAÚJO - AL011028",
+        "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "PEDRO LUCA DE BARROS MELO",
+          "partes": "GLAUDSON SANTANA MORAIS DE SOUZA"
+        }
+      ]
+    },
+    {
+      "item": 10,
+      "num_registro": "202402238128",
+      "registro_formatado": "2024/0223812-8",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "2152055",
+      "numero_formatado": "2152055",
+      "uf": "SP",
+      "processo": "EREsp 2.152.055/SP",
+      "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 2152055 - SP (2024/0223812-8)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Paulo Sérgio Domingues",
+      "vistor": "",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "PIS",
+      "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "DI MARINO COMERCIO DE BOLSAS E ACESSORIOS - LESTE"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "BRUNO ROMERO PEDROSA MONTEIRO - SP161899"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "RODRIGO NUNES CUNHA DOS SANTOS",
+          "partes": "DI MARINO COMERCIO DE BOLSAS E ACESSORIOS - LESTE LTDA."
+        }
+      ]
+    },
+    {
+      "item": 11,
+      "num_registro": "201901431677",
+      "registro_formatado": "2019/0143167-7",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2228998",
+      "numero_formatado": "2.228.998",
+      "uf": "",
+      "processo": "REsp 2.228.998",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Francisco Falcão",
+      "vistor": "",
+      "ministro_sessao": "Min. Francisco Falcão",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Cofins",
+      "resultado_oficial": "RETIRADA DE PAUTA",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": [
+        {
+          "advogado": "JOÃO RAFAEL LAVANDEIRA GÂNDARA DE CARVALHO",
+          "partes": "TIM CELULAR S.A"
+        },
+        {
+          "advogado": "THIAGO KERENSKY DE MORAIS COUTO",
+          "partes": "FAZENDA NACIONAL"
+        },
+        {
+          "advogado": "ANDRE TORRES DOS SANTOS",
+          "partes": "TIM CELULAR S.A"
+        }
+      ]
+    },
+    {
+      "item": 12,
+      "num_registro": "202302041598",
+      "registro_formatado": "2023/0204159-8",
+      "sg_classe": "AR",
+      "classe_completa": "AR",
+      "num_proc_classe": "7525",
+      "numero_formatado": "7525",
+      "uf": "DF",
+      "processo": "AR 7.525/DF",
+      "cabecalho_pdf": "AÇÃO RESCISÓRIA Nº 7525 - DF (2023/0204159-8)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Regina Helena Costa",
+      "vistor": "",
+      "ministro_sessao": "Min. Regina Helena Costa",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "Anistia Política",
+      "resultado_oficial": "JULGOU PROCEDENTE",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Autor",
+          "nome": "UNIÃO"
+        },
+        {
+          "papel": "Réu",
+          "nome": "WERNER KANNENBERG"
+        }
+      ],
+      "advogados": [
+        "FLÁVIO RENÊ CLAUDY GOMES - RS080573"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "FLÁVIO RENÊ CLAUDY GOMES",
+          "partes": "WERNER KANNENBERG"
+        },
+        {
+          "advogado": "MARCELO ELIAS DE ANDRADE",
+          "partes": "UNIÃO"
+        }
+      ]
+    },
+    {
+      "item": 13,
+      "num_registro": "202401117705",
+      "registro_formatado": "2024/0111770-5",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "2134586",
+      "numero_formatado": "2134586",
+      "uf": "RS",
+      "processo": "EREsp 2.134.586/RS",
+      "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 2134586 - RS (2024/0111770-5)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Paulo Sérgio Domingues",
+      "vistor": "",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Sustentações Orais",
+      "ind_categoria": "SO",
+      "assunto": "PIS",
+      "resultado_oficial": "DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "FAZENDA NACIONAL"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "COPESUL-CIA PETROQUIMICA DO SUL"
+        }
+      ],
+      "advogados": [
+        "MARCIA MALLMANN LIPPERT - RS035570"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "FABIO LUIS DE LUCA",
+          "partes": "COPESUL-CIA PETROQUIMICA DO SUL"
+        },
+        {
+          "advogado": "RENATO CESAR GUEDES GRILO",
+          "partes": "FAZENDA NACIONAL"
+        }
+      ]
+    },
+    {
+      "item": 14,
+      "num_registro": "202203942951",
+      "registro_formatado": "2022/0394295-1",
+      "sg_classe": "AR",
+      "classe_completa": "AR",
+      "num_proc_classe": "7416",
+      "numero_formatado": "7.416",
+      "uf": "",
+      "processo": "AR 7.416",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Marco Aurélio Bellizze",
+      "vistor": "",
+      "ministro_sessao": "Min. Marco Aurélio Bellizze",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Cofins",
+      "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 15,
+      "num_registro": "202504905751",
+      "registro_formatado": "2025/0490575-1",
+      "sg_classe": "PUIL",
+      "classe_completa": "PEDIDO DE UNIFORMIZAÇÃO DE INTERPRETAÇÃO DE LEI",
+      "num_proc_classe": "5696",
+      "numero_formatado": "5696",
+      "uf": "MS",
+      "processo": "PEDIDO DE UNIFORMIZAÇÃO DE INTERPRETAÇÃO DE LEI 5.696/MS",
+      "cabecalho_pdf": "PEDIDO DE UNIFORMIZAÇÃO DE INTERPRETAÇÃO DE LEI Nº 5696 - MS (2025/0490575-1)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "Min. Sérgio Kukina",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Contrato Temporário de Mão de Obra L 8.745/1993",
+      "resultado_oficial": "",
+      "segredo_justica": true,
+      "partes": [
+        {
+          "papel": "Requerente",
+          "nome": "ESTADO DE MATO GROSSO DO SUL"
+        },
+        {
+          "papel": "Requerido",
+          "nome": "J L F"
+        }
+      ],
+      "advogados": [
+        "FELIPE DE QUADRO DOS SANTOS RAMOS - MS027794",
+        "DANILO FERRO CAMARGO - MS015105"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 16,
+      "num_registro": "202002433073",
+      "registro_formatado": "2020/0243307-3",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "1896035",
+      "numero_formatado": "1896035",
+      "uf": "BA",
+      "processo": "EREsp 1.896.035/BA",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": true,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "Min. Afrânio Vilela",
+      "ministro_sessao": "Min. Afrânio Vilela",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Desapropriação",
+      "resultado_oficial": "DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 17,
+      "num_registro": "202002433073",
+      "registro_formatado": "2020/0243307-3",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "1896035",
+      "numero_formatado": "1896035",
+      "uf": "BA",
+      "processo": "EREsp 1.896.035/BA",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": true,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "Min. Afrânio Vilela",
+      "ministro_sessao": "Min. Afrânio Vilela",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Desapropriação",
+      "resultado_oficial": "DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 18,
+      "num_registro": "202404315947",
+      "registro_formatado": "2024/0431594-7",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "2182950",
+      "numero_formatado": "2.182.950",
+      "uf": "",
+      "processo": "EREsp 2.182.950",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Regina Helena Costa",
+      "vistor": "",
+      "ministro_sessao": "Min. Regina Helena Costa",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "PIS",
+      "resultado_oficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 19,
+      "num_registro": "202501174923",
+      "registro_formatado": "2025/0117492-3",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "2215482",
+      "numero_formatado": "2.215.482",
+      "uf": "",
+      "processo": "EREsp 2.215.482",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Regina Helena Costa",
+      "vistor": "",
+      "ministro_sessao": "Min. Regina Helena Costa",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "PIS",
+      "resultado_oficial": "CONHECEU DO RECURSO MAS LHE NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 20,
+      "num_registro": "201803187621",
+      "registro_formatado": "2018/0318762-1",
+      "sg_classe": "AR",
+      "classe_completa": "AR",
+      "num_proc_classe": "6368",
+      "numero_formatado": "6.368",
+      "uf": "",
+      "processo": "AR 6.368",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Francisco Falcão",
+      "vistor": "",
+      "ministro_sessao": "Min. Francisco Falcão",
+      "categoria": "Destaques",
+      "ind_categoria": "DM",
+      "assunto": "Cofins",
+      "resultado_oficial": "RETIRADA DE PAUTA",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 21,
+      "num_registro": "202404201814",
+      "registro_formatado": "2024/0420181-4",
+      "sg_classe": "CC",
+      "classe_completa": "AgInt no CC",
+      "num_proc_classe": "209462",
+      "numero_formatado": "209462",
+      "uf": "MG",
+      "processo": "AgInt no CC 209.462/MG",
+      "cabecalho_pdf": "AgInt no CONFLITO DE COMPETÊNCIA Nº 209462 - MG (2024/0420181-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Herman Benjamin",
+      "vistor": "",
+      "ministro_sessao": "Min. Herman Benjamin",
+      "categoria": "Destaques",
+      "ind_categoria": "DM",
+      "assunto": "Registro Sindical",
+      "resultado_oficial": "NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Agravante",
+          "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+        },
+        {
+          "papel": "Agravado",
+          "nome": "SINDICATO DOS SERVIDORES ADMINISTRATIVOS DA POLICIA"
+        },
+        {
+          "papel": "Suscitante",
+          "nome": "JUÍZO DA 2A VARA DO TRABALHO DE BELO HORIZONTE - MG"
+        },
+        {
+          "papel": "Suscitado",
+          "nome": "JUÍZO DE DIREITO DA 14A VARA CÍVEL DE BELO HORIZONTE -"
+        }
+      ],
+      "advogados": [
+        "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M",
+        "JOSE ADOLFO MELO - MG056347"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 22,
+      "num_registro": "201702466415",
+      "registro_formatado": "2017/0246641-5",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "1708660",
+      "numero_formatado": "1708660",
+      "uf": "SC",
+      "processo": "EREsp 1.708.660/SC",
+      "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1708660 - SC (2017/0246641-5)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Afrânio Vilela",
+      "vistor": "",
+      "ministro_sessao": "Min. Afrânio Vilela",
+      "categoria": "Destaques",
+      "ind_categoria": "DM",
+      "assunto": "Dívida Ativa (Execução Fiscal)",
+      "resultado_oficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "KARIOLANA CARVALHO DE SOUSA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "PAULO RICARDO ROTT BRAZEIRO E OUTRO(S) - PA008225A",
+        "SEM REPRESENTAÇÃO NOS AUTOS - SE000000M"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 23,
+      "num_registro": "202402964300",
+      "registro_formatado": "2024/0296430-0",
+      "sg_classe": "EAREsp",
+      "classe_completa": "EAREsp",
+      "num_proc_classe": "2716614",
+      "numero_formatado": "2716614",
+      "uf": "GO",
+      "processo": "EAREsp 2.716.614/GO",
+      "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM AGRAVO EM RECURSO ESPECIAL Nº 2716614 - GO (2024/0296430-0)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Maria Thereza de Assis Moura",
+      "vistor": "",
+      "ministro_sessao": "Min. Maria Thereza de Assis Moura",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "ICMS/ Imposto sobre Circulação de Mercadorias",
+      "resultado_oficial": "DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "AUTO POSTO ANTENA 104 LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "AUTO POSTO RIANAPOLIS LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "EFAM COMERCIO VAREJISTA DE COMBUSTIVEIS LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "AUTO POSTO GUAPO LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "AUTO POSTO K 59 LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "POSTO ALTO HORIZONTE LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "AUTO POSTO K 62 LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "TRANSPORTES SAO BENTO EIRELI"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "LIBERDADE COMBUSTIVEIS LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "L M COMERCIO DE DERIVADOS DE PETROLEO LTDA"
+        }
+      ],
+      "advogados": [
+        "DANIEL PUGA - GO021324",
+        "FLAVIO DOURADO GABALDO - GO064974"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 24,
+      "num_registro": "202400458504",
+      "registro_formatado": "2024/0045850-4",
+      "sg_classe": "AR",
+      "classe_completa": "AR",
+      "num_proc_classe": "7672",
+      "numero_formatado": "7672",
+      "uf": "MS",
+      "processo": "AR 7.672/MS",
+      "cabecalho_pdf": "AÇÃO RESCISÓRIA Nº 7672 - MS (2024/0045850-4)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Marco Aurélio Bellizze",
+      "vistor": "",
+      "ministro_sessao": "Min. Marco Aurélio Bellizze",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Área de Preservação Permanente",
+      "resultado_oficial": "JULGOU IMPROCEDENTE",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Autor",
+          "nome": "JOÃO ALBERTO DE OLIVEIRA"
+        },
+        {
+          "papel": "Autor",
+          "nome": "EDMÉA APARECIDA GARCIA DE OLIVEIRA"
+        },
+        {
+          "papel": "Réu",
+          "nome": "MINISTÉRIO PÚBLICO DO ESTADO DE MATO GROSSO DO SUL"
+        }
+      ],
+      "advogados": [
+        "GIOVANA CAMPOS VERONESI - MS010399"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 25,
+      "num_registro": "201000425686",
+      "registro_formatado": "2010/0042568-6",
+      "sg_classe": "EREsp",
+      "classe_completa": "EREsp",
+      "num_proc_classe": "1184023",
+      "numero_formatado": "1184023",
+      "uf": "RS",
+      "processo": "EREsp 1.184.023/RS",
+      "cabecalho_pdf": "EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1184023 - RS (2010/0042568-6)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Marco Aurélio Bellizze",
+      "vistor": "",
+      "ministro_sessao": "Min. Marco Aurélio Bellizze",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "IRPF/Imposto de Renda de Pessoa Física",
+      "resultado_oficial": "DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "CAIRO MEDEIROS RODRIGUES"
+        },
+        {
+          "papel": "Embargante",
+          "nome": "GELSON CARDOSO AZAMBUJA"
+        },
+        {
+          "papel": "Embargante",
+          "nome": "DALVENIR PEREIRA DE OLIVEIRA"
+        },
+        {
+          "papel": "Embargante",
+          "nome": "CLEBER RODRIGUES TELES"
+        },
+        {
+          "papel": "Embargante",
+          "nome": "GILBERTO MENDES ANTUNES"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "ANDREA BUENO MAGNANI MARIN DOS SANTOS E OUTRO(S) -"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 26,
+      "num_registro": "202502985039",
+      "registro_formatado": "2025/0298503-9",
+      "sg_classe": "Rcl",
+      "classe_completa": "EDcl na Rcl",
+      "num_proc_classe": "49675",
+      "numero_formatado": "49675",
+      "uf": "DF",
+      "processo": "EDcl na Rcl 49.675/DF",
+      "cabecalho_pdf": "EDcl na RECLAMAÇÃO Nº 49675 - DF (2025/0298503-9)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Política de Preço Mínimo",
+      "resultado_oficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "UNIÃO"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "USINA CAETE S A"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "DELTA SUCROENERGIA S.A - ASSISTENTE"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "SG 4870 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "SG 4870 II FUNDO DE INVESTIMENTO EM DIREITOS"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "QG DISTRESSED FUNDO DE INVESTIMENTO EM DIREITOS"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "QG PRIM FUNDO DE INVESTIMENTO EM DIREITOS"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "QG DISTRESSED II FUNDO DE INVESTIMENTO EM DIREITOS"
+        }
+      ],
+      "advogados": [
+        "DANIEL CORREA SZELBRACIKOWSKI - DF028468",
+        "EDUARDO ANTÔNIO DE CAMPOS LOPES - DF075772",
+        "GUILHERME SILVEIRA COELHO - DF033133",
+        "DANIEL CORREA SZELBRACIKOWSKI - DF028468"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 27,
+      "num_registro": "202502248243",
+      "registro_formatado": "2025/0224824-3",
+      "sg_classe": "Rcl",
+      "classe_completa": "EDcl na Rcl",
+      "num_proc_classe": "49376",
+      "numero_formatado": "49376",
+      "uf": "DF",
+      "processo": "EDcl na Rcl 49.376/DF",
+      "cabecalho_pdf": "EDcl na RECLAMAÇÃO Nº 49376 - DF (2025/0224824-3)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Responsabilidade da Administração",
+      "resultado_oficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "UNIÃO"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "USINAS REUNIDAS SERESTA S/A - EM RECUPERACAO JUDICIAL"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "QG DISTRESSED FUNDO DE INVESTIMENTO EM DIREITOS"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "QG PRIM FUNDO DE INVESTIMENTO EM DIREITOS"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "QG DISTRESSED II FUNDO DE INVESTIMENTO EM DIREITOS"
+        }
+      ],
+      "advogados": [
+        "DANIEL CORREA SZELBRACIKOWSKI - DF028468",
+        "DANIEL CORREA SZELBRACIKOWSKI - DF028468"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 28,
+      "num_registro": "202502069016",
+      "registro_formatado": "2025/0206901-6",
+      "sg_classe": "Rcl",
+      "classe_completa": "EDcl na Rcl",
+      "num_proc_classe": "49305",
+      "numero_formatado": "49305",
+      "uf": "DF",
+      "processo": "EDcl na Rcl 49.305/DF",
+      "cabecalho_pdf": "EDcl na RECLAMAÇÃO Nº 49305 - DF (2025/0206901-6)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Responsabilidade da Administração",
+      "resultado_oficial": "ACOLHEU OS EMBARGOS DE DECLARAÇÃO COM EFEITOS MODIFICATIVOS",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "UNIÃO"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "USINA CANSANCAO DE SINIMBU SA - EM RECUPERACAO"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "BANCO MÁXIMA S/A"
+        }
+      ],
+      "advogados": [
+        "RAFAEL NARITA DE BARROS NUNES - DF015182",
+        "GABRIEL JOSÉ DE ORLEANS E BRAGANÇA - SP282419"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 29,
+      "num_registro": "202402743102",
+      "registro_formatado": "2024/0274310-2",
+      "sg_classe": "CC",
+      "classe_completa": "CC",
+      "num_proc_classe": "206921",
+      "numero_formatado": "206921",
+      "uf": "DF",
+      "processo": "CC 206.921/DF",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": true,
+      "tema_repetitivo": "",
+      "relator": "Min. Afrânio Vilela",
+      "vistor": "",
+      "ministro_sessao": "Min. Afrânio Vilela",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Improbidade Administrativa",
+      "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 30,
+      "num_registro": "202402743102",
+      "registro_formatado": "2024/0274310-2",
+      "sg_classe": "CC",
+      "classe_completa": "CC",
+      "num_proc_classe": "206921",
+      "numero_formatado": "206921",
+      "uf": "DF",
+      "processo": "CC 206.921/DF",
+      "cabecalho_pdf": "",
+      "incidentes_pdf_multiplos": true,
+      "tema_repetitivo": "",
+      "relator": "Min. Afrânio Vilela",
+      "vistor": "",
+      "ministro_sessao": "Min. Afrânio Vilela",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Improbidade Administrativa",
+      "resultado_oficial": "NEGOU PROVIMENTO AO AGRAVO INTERNO",
+      "segredo_justica": false,
+      "partes": [],
+      "advogados": [],
+      "sustentacoes_orais": []
+    }
+  ]
+}

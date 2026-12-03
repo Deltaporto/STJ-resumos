@@ -1,0 +1,21 @@
+{
+  "video_id": "T2Xfi-rYF_I",
+  "upload_date": "2026-12-03",
+  "orgao": "primeira_secao",
+  "validated_at": "2026-12-03T20:38:43.442239",
+  "required_sections_ok": true,
+  "missing_sections": [],
+  "sections": [
+    "Atuação e Manifestações do Min. Herman Benjamin",
+    "Destaques da Sessão",
+    "Processos Julgados",
+    "Estatísticas"
+  ],
+  "process_count": 42,
+  "materia_count": 42,
+  "herman_process_manifestations": 4,
+  "timestamp_coverage": {
+    "with_timestamp": 42,
+    "without_timestamp": 0
+  }
+}

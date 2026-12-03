@@ -1,6 +1,28 @@
 {
   "videos": [
     {
+      "video_id": "T2Xfi-rYF_I",
+      "title": "Primeira Seção - STJ - 03/12/2026",
+      "upload_date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=T2Xfi-rYF_I",
+      "duration": 14511,
+      "orgao": "primeira_secao",
+      "manifestacoes_explicitas": true,
+      "processado_em": "2026-12-03T20:32:10.000000",
+      "arquivos": {
+        "pauta_json": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_pauta.json",
+        "pauta_md": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_pauta.md",
+        "pauta_pdf": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_pauta.pdf",
+        "transcricao_bruta": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_transcricao_bruta.md",
+        "transcricao_revisada": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_transcricao_revisada.md",
+        "transcricao_revisada_docx": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_transcricao_revisada.docx",
+        "resumo_bruto": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_resumo_bruto.md",
+        "resumo": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_resumo.md",
+        "resumo_meta": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_resumo_meta.json",
+        "classificacao_flash": "primeira_secao/2026-12-03_primeira_secao_T2Xfi-rYF_I_classificacao_flash.json"
+      }
+    },
+    {
       "video_id": "zSKG0pgDctQ",
       "title": "Primeira Turma - STJ - 01/12/2026",
       "upload_date": "2026-12-01",
@@ -190,6 +212,6 @@
       }
     }
   ],
-  "ultima_atualizacao": "2026-12-02T06:36:55.675208",
-  "total_videos": 9
+  "ultima_atualizacao": "2026-12-03T20:32:10.000000",
+  "total_videos": 10
 }
