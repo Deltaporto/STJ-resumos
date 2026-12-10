@@ -1,0 +1,21 @@
+{
+  "video_id": "hJCa4LM0O-8",
+  "upload_date": "2026-12-09",
+  "orgao": "primeira_secao",
+  "validated_at": "2026-12-10T10:28:13.732487",
+  "required_sections_ok": true,
+  "missing_sections": [],
+  "sections": [
+    "Atuação e Manifestações do Min. Herman Benjamin",
+    "Destaques da Sessão",
+    "Processos Julgados",
+    "Estatísticas"
+  ],
+  "process_count": 27,
+  "materia_count": 27,
+  "herman_process_manifestations": 8,
+  "timestamp_coverage": {
+    "with_timestamp": 27,
+    "without_timestamp": 0
+  }
+}

@@ -1,0 +1,782 @@
+{
+  "seq_sessao": 2050236009,
+  "orgao_slug": "primeira_secao",
+  "cod_orgao_stj": "S1",
+  "nome_orgao": "Primeira Seção",
+  "data_iso": "2026-12-09",
+  "data_br": "09/12/2026",
+  "tipo_sessao": "Ordinária",
+  "hora_inicio": "",
+  "url_pauta_pdf": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/412524579/pdf",
+  "seq_doc_pauta": 412524579,
+  "tem_pdf_original": true,
+  "url_ata_pdf": "",
+  "documentos": [
+    {
+      "seq_documento": 412524579,
+      "cod_tipo": 40,
+      "tipo": "PAUTA DE JULGAMENTOS",
+      "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/documentos/412524579/pdf"
+    },
+    {
+      "seq_documento": null,
+      "cod_tipo": 0,
+      "tipo": "SUST. ORAL",
+      "url": "https://calendario-sessoes.web.stj.jus.br/api/sessoes-julgamento/2050236009/sustentacoes-orais"
+    }
+  ],
+  "total_itens": 18,
+  "total_sustentacoes": 15,
+  "itens": [
+    {
+      "item": 1,
+      "num_registro": "202502618272",
+      "registro_formatado": "2025/0261827-2",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2223487",
+      "numero_formatado": "2223487",
+      "uf": "RS",
+      "processo": "REsp 2.223.487/RS",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2223487 - RS (2025/0261827-2) - Tema Repetitivo n. 1427",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1427",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "",
+      "ministro_sessao": "Min. Teodoro Silva Santos",
+      "categoria": "Repetitivos",
+      "ind_categoria": "RP",
+      "assunto": "Redução de Alíquota IR/CSLL - Serviços Hospitalares",
+      "resultado_oficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "COSTA E SILVA SERVICOS ODONTOLOGICOS LTDA"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "MARCIEL MALISESKI JUNIOR - SC051454"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "KATELIN GONÇALVES DE SOUZA",
+          "partes": "COSTA E SILVA SERVICOS ODONTOLOGICOS LTDA"
+        },
+        {
+          "advogado": "Renato Cesar Guedes Grilo",
+          "partes": "FAZENDA NACIONAL"
+        }
+      ]
+    },
+    {
+      "item": 2,
+      "num_registro": "202500843101",
+      "registro_formatado": "2025/0084310-1",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2202212",
+      "numero_formatado": "2202212",
+      "uf": "RS",
+      "processo": "REsp 2.202.212/RS",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2202212 - RS (2025/0084310-1) - Tema Repetitivo n. 1427",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1427",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "",
+      "ministro_sessao": "Min. Teodoro Silva Santos",
+      "categoria": "Repetitivos",
+      "ind_categoria": "RP",
+      "assunto": "IRPJ/Imposto de Renda de Pessoa Jurídica",
+      "resultado_oficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "ODONTOTOP CAPANEMA LTDA"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "JOÃO CARLOS THOMAS JÚNIOR - SC025583"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "Renato Cesar Guedes Grilo",
+          "partes": "FAZENDA NACIONAL"
+        }
+      ]
+    },
+    {
+      "item": 3,
+      "num_registro": "202102789285",
+      "registro_formatado": "2021/0278928-5",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "1957818",
+      "numero_formatado": "1957818",
+      "uf": "SP",
+      "processo": "REsp 1.957.818/SP",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 1957818 - SP (2021/0278928-5) - Tema IAC n. 21",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema IAC n. 21",
+      "relator": "Min. Afrânio Vilela",
+      "vistor": "",
+      "ministro_sessao": "Min. Afrânio Vilela",
+      "categoria": "Repetitivos",
+      "ind_categoria": "RP",
+      "assunto": "Fornecimento de Gás",
+      "resultado_oficial": "ADIAMENTO DE JULGAMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "MINISTÉRIO PÚBLICO FEDERAL"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "AGENCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "PETRÓLEO BRASILEIRO S A PETROBRAS"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "PETRA ENERGIA S/A"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "BAYAR EMPREENDIMENTOS E PARTICIPACOES LTDA."
+        }
+      ],
+      "advogados": [
+        "RAFAEL DE MATOS GOMES DA SILVA - DF021428",
+        "PEDRO PAULO BARROS DE MAGALHAES - RJ087384",
+        "CESAR AUGUSTO DE ARRUDA MENDES JUNIOR - SP149876",
+        "GALILEU MARINHO DAS CHAGAS - SP098941",
+        "EURICO ROSAN FELICIO - SP269516",
+        "MARCOS ANTONIO DO AMARAL - SP145984",
+        "FLAVIO JOSE DI STEFANO FILHO - SP159304",
+        "MARCIO TERUO MATSUMOTO - SP133431",
+        "CLAUDIO JUSTINIANO DE ANDRADE - SP121387",
+        "ANTÔNIO ROMUALDO DOS SANTOS FILHO - SP024373",
+        "RAFAEL ECHEVERRIA LOPES - SP321174",
+        "DEFENSORIA PÚBLICA DA UNIÃO",
+        "JANAINA SANTOS CASTRO - DF046175",
+        "BIANCA DE FIGUEIREDO MELO VILLAS BÔAS - SP525488",
+        "JOSENI MELO DE ALMEIDA - PE011916",
+        "DEFENSORIA PÚBLICA DO ESTADO DE SÃO PAULO",
+        "CARLOS MARIO DA SILVA VELLOSO FILHO - DF006534",
+        "LUIZ ALBERTO BETTIOL - DF006157"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 4,
+      "num_registro": "202504411630",
+      "registro_formatado": "2025/0441163-0",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2244357",
+      "numero_formatado": "2244357",
+      "uf": "PR",
+      "processo": "REsp 2.244.357/PR",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2244357 - PR (2025/0441163-0) - Tema Repetitivo n. 1427",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1427",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "",
+      "ministro_sessao": "Min. Teodoro Silva Santos",
+      "categoria": "Repetitivos",
+      "ind_categoria": "RP",
+      "assunto": "Redução de Alíquota IR/CSLL - Serviços Hospitalares",
+      "resultado_oficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "ANB ODONTOLOGIA LTDA"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "JAMILE TROSDOLF AIDAR - PR065798"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "JAMILE TROSDOLF AIDAR",
+          "partes": "ANB ODONTOLOGIA LTDA"
+        },
+        {
+          "advogado": "Renato Cesar Guedes Grilo",
+          "partes": "FAZENDA NACIONAL"
+        }
+      ]
+    },
+    {
+      "item": 5,
+      "num_registro": "202403621553",
+      "registro_formatado": "2024/0362155-3",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2172434",
+      "numero_formatado": "2172434",
+      "uf": "SP",
+      "processo": "REsp 2.172.434/SP",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2172434 - SP (2024/0362155-3) - Tema Repetitivo n. 1362",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1362",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "",
+      "ministro_sessao": "Min. Teodoro Silva Santos",
+      "categoria": "Repetitivos",
+      "ind_categoria": "RP",
+      "assunto": "Contribuição Social sobre o Lucro Líquido",
+      "resultado_oficial": "DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "FAZENDA NACIONAL"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "CHEVRON ORONITE BRASIL LTDA"
+        }
+      ],
+      "advogados": [
+        "MARCELO SALLES ANNUNZIATA - SP130599"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "MARCELO SALLES ANNUNZIATA",
+          "partes": "CHEVRON ORONITE BRASIL LTDA"
+        },
+        {
+          "advogado": "LEONARDO LEAO LAMB",
+          "partes": "FAZENDA NACIONAL"
+        }
+      ]
+    },
+    {
+      "item": 6,
+      "num_registro": "202402331075",
+      "registro_formatado": "2024/0233107-5",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2153547",
+      "numero_formatado": "2153547",
+      "uf": "SP",
+      "processo": "REsp 2.153.547/SP",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2153547 - SP (2024/0233107-5) - Tema Repetitivo n. 1362",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1362",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "",
+      "ministro_sessao": "Min. Teodoro Silva Santos",
+      "categoria": "Repetitivos",
+      "ind_categoria": "RP",
+      "assunto": "IRPJ/Imposto de Renda de Pessoa Jurídica",
+      "resultado_oficial": "DEU PARCIAL PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "FAZENDA NACIONAL"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "SOGEFI SUSPENSION BRASIL LTDA."
+        }
+      ],
+      "advogados": [
+        "FERNANDO LOESER - SP120084"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "LEONARDO LEAO LAMB",
+          "partes": "FAZENDA NACIONAL"
+        },
+        {
+          "advogado": "CARLOS ANDRÉ FELIX MORAES",
+          "partes": "SOGEFI SUSPENSION BRASIL LTDA."
+        }
+      ]
+    },
+    {
+      "item": 7,
+      "num_registro": "202402349410",
+      "registro_formatado": "2024/0234941-0",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2153817",
+      "numero_formatado": "2153817",
+      "uf": "SP",
+      "processo": "REsp 2.153.817/SP",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2153817 - SP (2024/0234941-0) - Tema Repetitivo n. 1362",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1362",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "",
+      "ministro_sessao": "Min. Teodoro Silva Santos",
+      "categoria": "Repetitivos",
+      "ind_categoria": "RP",
+      "assunto": "IRPJ/Imposto de Renda de Pessoa Jurídica",
+      "resultado_oficial": "DEU PARCIAL PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "FAZENDA NACIONAL"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "CPIC BRASIL FIBRAS DE VIDRO LTDA."
+        }
+      ],
+      "advogados": [
+        "CRISTIANE ROMANO FARHAT FERRAZ - DF001503A"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "LEONARDO LEAO LAMB",
+          "partes": "FAZENDA NACIONAL"
+        },
+        {
+          "advogado": "DANIEL MONTEIRO PEIXOTO",
+          "partes": "CPIC BRASIL FIBRAS DE VIDRO LTDA."
+        }
+      ]
+    },
+    {
+      "item": 8,
+      "num_registro": "202402328152",
+      "registro_formatado": "2024/0232815-2",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2153492",
+      "numero_formatado": "2153492",
+      "uf": "SP",
+      "processo": "REsp 2.153.492/SP",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2153492 - SP (2024/0232815-2) - Tema Repetitivo n. 1362",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1362",
+      "relator": "Min. Teodoro Silva Santos",
+      "vistor": "",
+      "ministro_sessao": "Min. Teodoro Silva Santos",
+      "categoria": "Repetitivos",
+      "ind_categoria": "RP",
+      "assunto": "IRPJ/Imposto de Renda de Pessoa Jurídica",
+      "resultado_oficial": "DEU PARCIAL PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "FAZENDA NACIONAL"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "PLP - PRODUTOS PARA LINHAS PREFORMADOS LTDA"
+        }
+      ],
+      "advogados": [
+        "RONALDO RAYES - SP114521"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "LEONARDO LEAO LAMB",
+          "partes": "FAZENDA NACIONAL"
+        },
+        {
+          "advogado": "MARIA TERESA ZAMBOM GRAZI",
+          "partes": "PLP - PRODUTOS PARA LINHAS PREFORMADOS LTDA"
+        },
+        {
+          "advogado": "Maria Tersa Zambom Grazi",
+          "partes": "PLP - PRODUTOS PARA LINHAS PREFORMADOS LTDA"
+        }
+      ]
+    },
+    {
+      "item": 9,
+      "num_registro": "202503623059",
+      "registro_formatado": "2025/0362305-9",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2234270",
+      "numero_formatado": "2234270",
+      "uf": "PE",
+      "processo": "REsp 2.234.270/PE",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2234270 - PE (2025/0362305-9)",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "",
+      "relator": "Min. Afrânio Vilela",
+      "vistor": "",
+      "ministro_sessao": "Min. Afrânio Vilela",
+      "categoria": "Repetitivos",
+      "ind_categoria": "RP",
+      "assunto": "Inclusão de Dependente",
+      "resultado_oficial": "NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "UNIÃO"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "ANA PAULA BRANDAO DE SOUZA"
+        }
+      ],
+      "advogados": [
+        "LAÍS GASPAROTTO JALIL GUBIANI - RS079667"
+      ],
+      "sustentacoes_orais": [
+        {
+          "advogado": "ARIELLE REGO BARBOSA - Advogada da União (AGU) OAB 20218/PI",
+          "partes": "UNIÃO"
+        }
+      ]
+    },
+    {
+      "item": 10,
+      "num_registro": "201400132509",
+      "registro_formatado": "2014/0013250-9",
+      "sg_classe": "EDcl nos EDcl nos EREsp",
+      "classe_completa": "EDcl nos EDcl nos EREsp",
+      "num_proc_classe": "1431163",
+      "numero_formatado": "1431163",
+      "uf": "AL",
+      "processo": "EDcl nos EDcl nos EREsp 1.431.163/AL",
+      "cabecalho_pdf": "EDcl nos EDcl nos EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1431163 - AL (2014/0013250-9) - Tema Repetitivo n. 1299",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1299",
+      "relator": "Min. Regina Helena Costa",
+      "vistor": "",
+      "ministro_sessao": "Min. Regina Helena Costa",
+      "categoria": "Preferências de Julgamento",
+      "ind_categoria": "PJ",
+      "assunto": "Índice de 28,86% Lei 8.622/1993 e 8.627/1993",
+      "resultado_oficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "SINDIFISCO NACIONAL - SIND. NAC. DOS AUD. FISCAIS DA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "UNIÃO"
+        }
+      ],
+      "advogados": [
+        "ROQUE ANTÔNIO CARRAZZA - SP140204"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 11,
+      "num_registro": "202003308956",
+      "registro_formatado": "2020/0330895-6",
+      "sg_classe": "EDcl nos EDcl nos EREsp",
+      "classe_completa": "EDcl nos EDcl nos EREsp",
+      "num_proc_classe": "1910729",
+      "numero_formatado": "1910729",
+      "uf": "AL",
+      "processo": "EDcl nos EDcl nos EREsp 1.910.729/AL",
+      "cabecalho_pdf": "EDcl nos EDcl nos EMBARGOS DE DIVERGÊNCIA EM RESP Nº 1910729 - AL (2020/0330895-6) - Tema Repetitivo n. 1299",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1299",
+      "relator": "Min. Regina Helena Costa",
+      "vistor": "",
+      "ministro_sessao": "Min. Regina Helena Costa",
+      "categoria": "Preferências de Julgamento",
+      "ind_categoria": "PJ",
+      "assunto": "Índice de 28,86% Lei 8.622/1993 e 8.627/1993",
+      "resultado_oficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "SINDIFISCO NACIONAL - SIND. NAC. DOS AUD. FISCAIS DA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "UNIÃO"
+        }
+      ],
+      "advogados": [
+        "FERNANDO KASINSKI LOTTENBERG - SP074098",
+        "MARCOS HENRIQUE FEITOSA MACIEL - AL009528"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 12,
+      "num_registro": "202402148801",
+      "registro_formatado": "2024/0214880-1",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2150617",
+      "numero_formatado": "2150617",
+      "uf": "RS",
+      "processo": "REsp 2.150.617/RS",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2150617 - RS (2024/0214880-1) - Tema Repetitivo n. 1359",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1359",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "Min. Maria Thereza de Assis Moura",
+      "ministro_sessao": "Min. Maria Thereza de Assis Moura",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Ressarcimento do SUS",
+      "resultado_oficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "AGÊNCIA NACIONAL DE SAÚDE SUPLEMENTAR"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "PORTO ALEGRE CLINICAS LTDA."
+        }
+      ],
+      "advogados": [
+        "PEDRO MARTINS FILHO - RS088060",
+        "MARCOS VINICIUS BARROS OTTONI - DF016785"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 13,
+      "num_registro": "202402148938",
+      "registro_formatado": "2024/0214893-8",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2150622",
+      "numero_formatado": "2150622",
+      "uf": "RS",
+      "processo": "REsp 2.150.622/RS",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2150622 - RS (2024/0214893-8) - Tema Repetitivo n. 1359",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1359",
+      "relator": "Min. Sérgio Kukina",
+      "vistor": "Min. Maria Thereza de Assis Moura",
+      "ministro_sessao": "Min. Maria Thereza de Assis Moura",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Ressarcimento do SUS",
+      "resultado_oficial": "CONHECEU DO RECURSO E LHE DEU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "AGÊNCIA NACIONAL DE SAÚDE SUPLEMENTAR"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "PORTO ALEGRE CLINICAS LTDA."
+        }
+      ],
+      "advogados": [
+        "PEDRO MARTINS FILHO - RS088060",
+        "MARCOS VINICIUS BARROS OTTONI - DF016785"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 14,
+      "num_registro": "202402551530",
+      "registro_formatado": "2024/0255153-0",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2168455",
+      "numero_formatado": "2168455",
+      "uf": "SP",
+      "processo": "REsp 2.168.455/SP",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2168455 - SP (2024/0255153-0) - Tema Repetitivo n. 1341",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1341",
+      "relator": "Min. Afrânio Vilela",
+      "vistor": "Min. Sérgio Kukina",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Pensão por Morte (Art. 74/9)",
+      "resultado_oficial": "NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "ELIZETE VALENTINA BUCALON"
+        }
+      ],
+      "advogados": [
+        "GABRIELA GREGGIO MONTEVERDE - SP306794",
+        "JANE LÚCIA WILHELM BERWANGER - RS046917"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 15,
+      "num_registro": "202402501242",
+      "registro_formatado": "2024/0250124-2",
+      "sg_classe": "REsp",
+      "classe_completa": "REsp",
+      "num_proc_classe": "2168454",
+      "numero_formatado": "2168454",
+      "uf": "SP",
+      "processo": "REsp 2.168.454/SP",
+      "cabecalho_pdf": "RECURSO ESPECIAL Nº 2168454 - SP (2024/0250124-2) - Tema Repetitivo n. 1341",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1341",
+      "relator": "Min. Afrânio Vilela",
+      "vistor": "Min. Sérgio Kukina",
+      "ministro_sessao": "Min. Sérgio Kukina",
+      "categoria": "Votos-Vista",
+      "ind_categoria": "VV",
+      "assunto": "Pensão por Morte (Art. 74/9)",
+      "resultado_oficial": "NEGOU PROVIMENTO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Recorrente",
+          "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+        },
+        {
+          "papel": "Recorrido",
+          "nome": "JOSE ROBERTO PRIETO CANDIDO"
+        }
+      ],
+      "advogados": [
+        "LARISSA PIRES CORREA ANDRADE - SP247204",
+        "JANE LÚCIA WILHELM BERWANGER - RS046917"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 16,
+      "num_registro": "202403730220",
+      "registro_formatado": "2024/0373022-0",
+      "sg_classe": "REsp",
+      "classe_completa": "EDcl no REsp",
+      "num_proc_classe": "2174178",
+      "numero_formatado": "2174178",
+      "uf": "SC",
+      "processo": "EDcl no REsp 2.174.178/SC",
+      "cabecalho_pdf": "EDcl no RECURSO ESPECIAL Nº 2174178 - SC (2024/0373022-0) - Tema Repetitivo n. 1372",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1372",
+      "relator": "Min. Gurgel de Faria",
+      "vistor": "",
+      "ministro_sessao": "Min. Gurgel de Faria",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Cofins",
+      "resultado_oficial": "ACOLHEU PARCIALMENTE OS EMBARGOS DE DECLARAÇÃO SEM EFEITOS MODIFICATIVOS",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "KIRATEC SERVICOS ADMINISTRATIVOS LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "MARCIEL MALISESKI JUNIOR - SC051454"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 17,
+      "num_registro": "202400474520",
+      "registro_formatado": "2024/0047452-0",
+      "sg_classe": "REsp",
+      "classe_completa": "EDcl no REsp",
+      "num_proc_classe": "2177940",
+      "numero_formatado": "2177940",
+      "uf": "RS",
+      "processo": "EDcl no REsp 2.177.940/RS",
+      "cabecalho_pdf": "EDcl no RECURSO ESPECIAL Nº 2177940 - RS (2024/0047452-0) - Tema Repetitivo n. 1455",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1455",
+      "relator": "Min. Maria Thereza de Assis Moura",
+      "vistor": "",
+      "ministro_sessao": "Min. Maria Thereza de Assis Moura",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Substituição Tributária",
+      "resultado_oficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "LOLI COMERCIO DE ALIMENTOS LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "FAZENDA NACIONAL"
+        }
+      ],
+      "advogados": [
+        "MAURI NASCIMENTO - SC005938"
+      ],
+      "sustentacoes_orais": []
+    },
+    {
+      "item": 18,
+      "num_registro": "202402492707",
+      "registro_formatado": "2024/0249270-7",
+      "sg_classe": "REsp",
+      "classe_completa": "EDcl no REsp",
+      "num_proc_classe": "2175767",
+      "numero_formatado": "2175767",
+      "uf": "ES",
+      "processo": "EDcl no REsp 2.175.767/ES",
+      "cabecalho_pdf": "EDcl no RECURSO ESPECIAL Nº 2175767 - ES (2024/0249270-7) - Tema Repetitivo n. 1327",
+      "incidentes_pdf_multiplos": false,
+      "tema_repetitivo": "Tema Repetitivo n. 1327",
+      "relator": "Min. Paulo Sérgio Domingues",
+      "vistor": "",
+      "ministro_sessao": "Min. Paulo Sérgio Domingues",
+      "categoria": "Bloco",
+      "ind_categoria": "BL",
+      "assunto": "Multas e demais Sanções",
+      "resultado_oficial": "REJEITOU OS EMBARGOS DE DECLARAÇÃO",
+      "segredo_justica": false,
+      "partes": [
+        {
+          "papel": "Embargante",
+          "nome": "TRANSPORTADORA JOLIVAN LTDA"
+        },
+        {
+          "papel": "Embargado",
+          "nome": "AGENCIA NACIONAL DE TRANSPORTES TERRESTRES - ANTT"
+        }
+      ],
+      "advogados": [
+        "RICARDO BARROS BRUM - ES008793"
+      ],
+      "sustentacoes_orais": []
+    }
+  ]
+}
